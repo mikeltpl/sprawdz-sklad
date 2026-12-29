@@ -630,5 +630,161 @@
     "sources": [
       "cirqrt2025"
     ]
+  },
+  {
+    "inci": "CAPRYLYL/CAPRYL GLUCOSIDE",
+    "namePl": "Glukozyd kaprylowo-kaprylowy",
+    "descriptionPl": "Detergent z grupy alkiloglukozydów. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Alkiloglukozydy jako grupa bywają przyczyną uczuleń kontaktowych; dane dotyczą głównie innych glukozydów z tej grupy.",
+        "sources": [
+          "pmid42522363"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid24174472",
+      "pmid42522363",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM PALM KERNELATE",
+    "limited": true,
+    "namePl": "Mydło z oleju z ziaren palmy",
+    "descriptionPl": "Mydło z oleju z ziaren palmy.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1,
+        "evidence": "weak",
+        "textPl": "To klasyczne mydło; mydła zwykle drażnią bardziej niż łagodne detergenty syntetyczne.",
+        "sources": [
+          "pmid3608584"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025",
+      "pmid3608584"
+    ]
+  },
+  {
+    "inci": "SODIUM STEARATE",
+    "limited": true,
+    "namePl": "Stearynian sodu",
+    "descriptionPl": "Sól sodowa kwasu stearynowego (mydło). CIR: bezpieczny, gdy produkt nie drażni i nie uczula.",
+    "functions": [
+      "surfactant",
+      "thickener"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "To mydło; mydła zwykle drażnią bardziej niż łagodne detergenty syntetyczne.",
+        "sources": [
+          "pmid3608584"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025",
+      "pmid3608584"
+    ]
+  },
+  {
+    "inci": "TRIDECETH-10",
+    "namePl": "Trideceth-10",
+    "descriptionPl": "Substancja powierzchniowo czynna. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064774",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "TRIDECETH-6",
+    "namePl": "Trideceth-6",
+    "descriptionPl": "Substancja powierzchniowo czynna. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064774",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "COCAMIDE DEA",
+    "namePl": "Dietanoloamid kwasów kokosowych",
+    "descriptionPl": "Wzmacnia pianę i zagęszcza. CIR: bezpieczny, gdy nie drażni, ma mało wolnej dietanoloaminy i nie trafia do produktów, w których mogą powstać nitrozoaminy.",
+    "functions": [
+      "surfactant",
+      "thickener"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Uczula dość rzadko: w jednym ośrodku 1% badanych pacjentów, wszyscy z uszkodzoną barierą skóry.",
+        "sources": [
+          "pmid27144883"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid23696577",
+      "pmid27144883",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "DISODIUM COCOYL GLUTAMATE",
+    "namePl": "Kokoiloglutaminian disodowy",
+    "descriptionPl": "Detergent z grupy amidów aminokwasów. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid28553738",
+      "cirqrt2025"
+    ]
   }
 ]

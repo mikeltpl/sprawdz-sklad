@@ -281,6 +281,9 @@
     ],
     "sources": [
       "eu1223"
+    ],
+    "synonyms": [
+      "Alpha-Isomethyl Lonone"
     ]
   },
   {
@@ -815,7 +818,8 @@
     "inci": "LAVANDULA ANGUSTIFOLIA OIL",
     "lowDose": true,
     "synonyms": [
-      "Lavandula Angustifolia (Lavender) Oil"
+      "Lavandula Angustifolia (Lavender) Oil",
+      "Lavandula Oil/Extract"
     ],
     "namePl": "Olejek lawendowy",
     "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
@@ -1091,6 +1095,94 @@
     "inci": "AMYL SALICYLATE",
     "lowDose": true,
     "namePl": "Salicylan amylu",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ROSE KETONES",
+    "lowDose": true,
+    "namePl": "Ketony różane",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "EUCALYPTUS GLOBULUS LEAF OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Eucalyptus Globulus Oil",
+      "Eucalyptus Globulus Leaf/Twig Oil"
+    ],
+    "namePl": "Olejek eukaliptusowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "JUNIPERUS VIRGINIANA OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Juniperus Virginiana Wood Oil"
+    ],
+    "namePl": "Olejek z jałowca wirginijskiego",
     "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
     "functions": [
       "fragrance"
