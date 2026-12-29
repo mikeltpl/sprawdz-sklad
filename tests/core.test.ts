@@ -66,6 +66,13 @@ describe('ocena', () => {
     expect(r.items[1]!.rating).toBe('tradeoff');
     expect(r.verdict).toBe('very-good');
   });
+  it('filtr UV w produkcie na skórze to kompromis, z mniejszą karą niż w spłukiwanym', () => {
+    const list = match('Aqua, Ethylhexyl Methoxycinnamate, Glycerin');
+    const onSkin = rate(list, 'leave-on');
+    expect(onSkin.items[1]!.rating).toBe('tradeoff');
+    expect(onSkin.items[1]!.penalty).toBeLessThan(rate(list, 'rinse-off').items[1]!.penalty);
+    expect(onSkin.verdict).toBe('very-good');
+  });
   it('zapach nie jest „koniecznym złem”', () => {
     expect(run('Aqua, Glycerin, Parfum').items[2]!.rating).toBe('caution');
   });

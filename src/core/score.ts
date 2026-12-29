@@ -24,10 +24,11 @@ export interface Result {
 /** Funkcje, bez których produkt danego typu trudno sobie wyobrazić. */
 const EXPECTED: Record<Exposure, string[]> = {
   'rinse-off': ['surfactant', 'conditioning', 'preservative'],
-  'leave-on': ['emollient', 'conditioning', 'preservative'],
+  // filtr UV to sens kremu przeciwsłonecznego; w produktach spłukiwanych nie chroni skóry
+  'leave-on': ['emollient', 'conditioning', 'preservative', 'uv-filter'],
 };
 /** Ile „kosztu” danej funkcji uznajemy za nieunikniony. */
-const BASELINE: Record<string, number> = { surfactant: 0.5, preservative: 0.5, conditioning: 0.3, emollient: 0.3 };
+const BASELINE: Record<string, number> = { surfactant: 0.5, preservative: 0.5, 'uv-filter': 0.5, conditioning: 0.3, emollient: 0.3 };
 
 const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
 const RINSE_OFF: Record<Concern['type'], number> = {
