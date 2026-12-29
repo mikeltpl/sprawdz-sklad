@@ -90,6 +90,11 @@ describe('ocena', () => {
     expect(allergic.score!).toBeLessThan(general.score!);
     expect(allergic.items[2]!.profileHits).toEqual(['fragrance-allergy']);
   });
+  it('wazelina, parafina i olej mineralny obniżają wynik, ale nie ocenę składnika', () => {
+    const r = run('Aqua, Petrolatum, Paraffin, Paraffinum Liquidum');
+    expect(r.score).toBe(85);
+    expect(r.items.map((i) => i.rating)).toEqual(['ok', 'ok', 'ok', 'ok']);
+  });
   it('zakazany składnik daje słabą ocenę', () => {
     expect(run('Aqua, Glycerin, Zinc Pyrithione').verdict).toBe('poor');
   });

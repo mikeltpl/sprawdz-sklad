@@ -24,6 +24,8 @@ summary { display: flex; gap: .7rem; align-items: center; padding: .6rem 0; curs
 .badge.avoid { background: #a33326; }
 .name { min-width: 0; overflow-wrap: anywhere; }
 .name small { display: block; opacity: .7; }
+.list > li.marked { background: #b0409026; box-shadow: inset 4px 0 #b04090; padding-inline: .7rem; }
+.marked-summary { margin: .75rem 0 0; padding: .6rem .7rem; border-radius: .5rem; background: #b0409026; box-shadow: inset 4px 0 #b04090; font-weight: 600; }
 .body { padding: 0 0 .7rem; }
 .sources li { font-size: .85rem; margin-bottom: .3rem; }
 .note, footer { font-size: .85rem; opacity: .75; }

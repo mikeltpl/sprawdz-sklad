@@ -39,6 +39,9 @@ const RINSE_OFF: Record<Concern['type'], number> = {
   banned: 1,
 };
 export const MIN_COVERAGE = 0.7;
+/** Niechciane na życzenie użytkownika: obniżają wynik, ale nie zmieniają oceny bezpieczeństwa składnika. */
+export const UNWANTED: ReadonlySet<string> = new Set(['PETROLATUM', 'PARAFFIN', 'PARAFFINUM LIQUIDUM']);
+const UNWANTED_PENALTY = 5;
 const POINT = 12;
 const ALLERGEN_CAP = 15;
 
@@ -78,6 +81,7 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
       penalty = Math.min(penalty, ALLERGEN_CAP - allergenPenalty);
       allergenPenalty += penalty;
     }
+    if (UNWANTED.has(ing.inci)) penalty += UNWANTED_PENALTY;
     return { match, rating, concerns, profileHits: [...profileHits], penalty };
   });
 

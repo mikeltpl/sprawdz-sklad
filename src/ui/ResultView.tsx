@@ -1,6 +1,6 @@
 import { sources } from '../core/db';
 import type { Exposure } from '../core/types';
-import type { RatedIngredient, Rating, Result, Verdict } from '../core/score';
+import { UNWANTED, type RatedIngredient, type Rating, type Result, type Verdict } from '../core/score';
 
 const RATING: Record<Rating, string> = {
   ok: 'OK',
@@ -20,9 +20,10 @@ const EVIDENCE = { strong: 'mocne', moderate: 'umiarkowane', weak: 'słabe' };
 function Item({ item }: { item: RatedIngredient }) {
   const { match, rating, concerns } = item;
   const ing = match.ingredient;
+  const marked = !!ing && UNWANTED.has(ing.inci);
   const ids = ing ? [...new Set([...ing.sources, ...concerns.flatMap((c) => c.sources)])] : [];
   return (
-    <li>
+    <li class={marked ? 'marked' : undefined}>
       <details>
         <summary>
           <span class={`badge ${rating}`}>{RATING[rating]}</span>
@@ -37,6 +38,7 @@ function Item({ item }: { item: RatedIngredient }) {
         {ing ? (
           <div class="body">
             <p>{ing.descriptionPl}</p>
+            {marked && <p>Obniża wynik z Twojego wyboru, nie z powodu potwierdzonej szkodliwości.</p>}
             {concerns.map((c) => (
               <p key={c.textPl}>
                 {c.textPl} <em>Dowody: {EVIDENCE[c.evidence]}.</em>
@@ -86,6 +88,7 @@ export function ResultView({ result, exposure, detected, partial }: Props) {
   const { items, coverage, score, verdict } = result;
   if (!items.length) return <p>Nie znaleziono żadnych składników w tekście.</p>;
   const known = items.filter((i) => i.match.ingredient).length;
+  const marked = items.filter((i) => i.match.ingredient && UNWANTED.has(i.match.ingredient.inci));
   return (
     <section aria-live="polite">
       {verdict ? (
@@ -99,6 +102,7 @@ export function ResultView({ result, exposure, detected, partial }: Props) {
           <span>Rozpoznano mniej niż 70% składników.</span>
         </div>
       )}
+      {marked.length > 0 && <p class="marked-summary">Zawiera: {marked.map((i) => i.match.raw).join(', ')}</p>}
       {partial && (
         <p class="note">
           <strong>Ocena niepełna:</strong> dla tego rodzaju produktu aplikacja nie ma jeszcze dobrych kryteriów.
