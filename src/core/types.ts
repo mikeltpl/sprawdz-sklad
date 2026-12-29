@@ -25,6 +25,8 @@ export interface Ingredient {
   sources: string[];
   /** Dozwolone / typowe stężenie ≤1% – pozycja na liście przestaje mówić o ilości. */
   lowDose?: boolean;
+  /** Podstawa oceny to tylko wiersz tabeli, sam wykaz prawny lub dane o czymś pokrewnym – brak zastrzeżeń niewiele znaczy. */
+  limited?: boolean;
 }
 
 export interface Source {

@@ -10,4 +10,16 @@ Offline'owa ocena składu kosmetyków (dowolny kosmetyk; typ spłukiwany / pozos
 Baza: `data/ingredients/*.json`, źródła w `data/sources.json`. Zastrzeżenie bez źródła nie przechodzi walidacji.
 Źródła z PubMed przeczytano na poziomie streszczeń, raporty CIR w PDF – wnioski, a z tabeli CIR Quick Reference Table tylko wiersze danych składników.
 
-Stan: kroki 0–2 planu, w kroku 3 gotowe dwie partie (146 składników; bez źródła tylko woda i chlorek sodu). Dalej: kolejne partie, porównanie z rynkiem, profil użytkownika, PWA i publikacja.
+Wnioski SCCS przeczytano na stronach publikacji Komisji (bez pełnych PDF), teksty UE (załączniki II–VI) z wersji skonsolidowanej.
+
+Wpisy z `"limited": true` stoją tylko na wierszu tabeli CIR, samym wykazie prawnym albo danych pośrednich. Aplikacja opisuje je jako „słabo zweryfikowane”; ocena punktowa ich nie karze. Walidator wymaga tego oznaczenia dla wpisów opartych wyłącznie na tabeli lub rozporządzeniu bez zastrzeżeń.
+
+## Stan
+
+Kroki 0–2 planu, w kroku 3 trzy partie: 214 składników, z czego 36 słabo zweryfikowanych; bez źródła tylko woda i chlorek sodu.
+
+Pokrycie (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 273 produkty z listą co najmniej 5 pozycji): rozpoznanych 59,0% wystąpień składników (przed partią 3: 50,4%). Najczęstsze braki: mika i alkohol izopropylowy (brak czytelnego źródła o bezpieczeństwie), dalej m.in. siarczan i chlorek magnezu, ethylhexyl palmitate, kwas laurynowy.
+
+Filtry UV bez wpisu (poza unijnym wykazem nic nie przeczytano): Diethylhexyl Butamido Triazone, Drometrizole Trisiloxane, Terephthalylidene Dicamphor Sulfonic Acid i rzadsze.
+
+Dalej: kolejne partie, porównanie z rynkiem, profil użytkownika, PWA i publikacja.

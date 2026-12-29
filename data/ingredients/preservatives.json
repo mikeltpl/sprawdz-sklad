@@ -33,9 +33,24 @@
     "functions": [
       "preservative"
     ],
-    "concerns": [],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Rzadko uczula.",
+        "sources": [
+          "pmid33656744"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
     "sources": [
-      "eu1223"
+      "eu1223",
+      "pmid33656744"
     ]
   },
   {
@@ -223,7 +238,8 @@
     "concerns": [],
     "sources": [
       "eu1223"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "ZINC PYRITHIONE",
@@ -282,10 +298,25 @@
     "functions": [
       "preservative"
     ],
-    "concerns": [],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Rzadko uczula.",
+        "sources": [
+          "pmid33656744"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
     "sources": [
       "cirqrt2025",
-      "eu1223"
+      "eu1223",
+      "pmid33656744"
     ]
   },
   {

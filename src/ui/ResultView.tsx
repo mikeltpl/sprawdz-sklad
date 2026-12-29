@@ -30,6 +30,7 @@ function Item({ item }: { item: RatedIngredient }) {
             {match.raw}
             {ing && <small>{ing.namePl}</small>}
             {ing && !ing.sources.length && <small>bez źródła – niezweryfikowany</small>}
+            {ing?.limited && <small>słabo zweryfikowany</small>}
             {match.mayContain && <small>może zawierać</small>}
           </span>
         </summary>
@@ -41,7 +42,13 @@ function Item({ item }: { item: RatedIngredient }) {
                 {c.textPl} <em>Dowody: {EVIDENCE[c.evidence]}.</em>
               </p>
             ))}
-            {!concerns.length && ids.length > 0 && <p>Brak istotnych zastrzeżeń w podanych źródłach.</p>}
+            {ing.limited && (
+              <p class="note">
+                Słaba podstawa: źródła to np. sam wpis w tabeli lub w unijnym wykazie albo dane pośrednie. Brak zastrzeżeń
+                nie oznacza, że składnik dokładnie zbadano.
+              </p>
+            )}
+            {!concerns.length && !ing.limited && ids.length > 0 && <p>Brak istotnych zastrzeżeń w podanych źródłach.</p>}
             {ids.length ? (
               <ul class="sources">
                 {ids.map((id) => (

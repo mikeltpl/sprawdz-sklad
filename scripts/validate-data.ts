@@ -12,6 +12,9 @@ for (const ing of ingredients) {
     if (names.has(key)) errors.push(`${name}: powtórzona nazwa (także w ${names.get(key)})`);
     names.set(key, ing.inci);
   }
+  // sam wiersz tabeli CIR albo sam wykaz prawny to nie dowód, że składnik jest bez zarzutu
+  const bare = ing.sources.every((id) => id === 'cirqrt2025' || id === 'eu1223');
+  if (ing.sources.length && bare && !ing.concerns.length && !ing.limited) errors.push(`${ing.inci}: słabe źródła bez oznaczenia "limited"`);
   for (const c of ing.concerns) if (!c.sources.length) errors.push(`${ing.inci}: zastrzeżenie bez źródła`);
   for (const id of [...ing.sources, ...ing.concerns.flatMap((c) => c.sources)]) {
     used.add(id);

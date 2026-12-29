@@ -3,7 +3,8 @@
     "inci": "AQUA",
     "synonyms": [
       "Water",
-      "Eau"
+      "Eau",
+      "Purified Water"
     ],
     "namePl": "Woda",
     "descriptionPl": "Podstawa większości kosmetyków.",
@@ -222,7 +223,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE",
@@ -647,7 +649,8 @@
     "concerns": [],
     "sources": [
       "eu1223"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "TRIETHANOLAMINE",
@@ -693,14 +696,16 @@
   {
     "inci": "CARBOMER",
     "namePl": "Karbomer",
-    "descriptionPl": "Zagęstnik tworzący żele. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "descriptionPl": "Zagęstnik tworzący żele. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni. Osobnym problemem bywa karbomer wytwarzany z użyciem benzenu; z etykiety tego nie widać.",
     "functions": [
       "thickener"
     ],
     "concerns": [],
     "sources": [
-      "cirqrt2025"
-    ]
+      "cirqrt2025",
+      "pmid39009861"
+    ],
+    "limited": true
   },
   {
     "inci": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
@@ -712,7 +717,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025",
-      "pmid39187930"
+      "pmid39187930",
+      "pmid29025328"
     ]
   },
   {
@@ -725,7 +731,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "HYDROXYETHYLCELLULOSE",
@@ -737,7 +744,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "PROPANEDIOL",
@@ -863,7 +871,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "ISOPROPYL PALMITATE",
@@ -875,7 +884,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "CETEARYL GLUCOSIDE",
@@ -925,7 +935,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "POLYSORBATE 60",
@@ -937,7 +948,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "POLYSORBATE 80",
@@ -949,7 +961,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "PEG-40 HYDROGENATED CASTOR OIL",
@@ -961,7 +974,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "SORBITAN STEARATE",
@@ -999,7 +1013,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "SILICA",
@@ -1042,7 +1057,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "LECITHIN",
@@ -1064,13 +1080,14 @@
       "Cire Abeille"
     ],
     "namePl": "Wosk pszczeli",
-    "descriptionPl": "Natłuszcza i nadaje konsystencję. Uznany za bezpieczny, gdy produkt nie drażni.",
+    "descriptionPl": "Natłuszcza i nadaje konsystencję. Uznany za bezpieczny, gdy produkt nie drażni. Osoby uczulone na propolis rzadko reagują też na wosk, głównie w balsamach do ust.",
     "functions": [
       "emollient"
     ],
     "concerns": [],
     "sources": [
-      "cirqrt2025"
+      "cirqrt2025",
+      "pmid41663074"
     ]
   },
   {
@@ -1277,7 +1294,8 @@
     ],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "RETINOL",
@@ -1353,6 +1371,957 @@
     "sources": [
       "eu1223",
       "pmid36220974"
+    ]
+  },
+  {
+    "inci": "HYDRATED SILICA",
+    "namePl": "Uwodniona krzemionka",
+    "descriptionPl": "Ścierniwo w pastach i zagęstnik (krzemionka syntetyczna). Panel CIR uznał za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "abrasive",
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932354"
+    ]
+  },
+  {
+    "inci": "SODIUM SACCHARIN",
+    "namePl": "Sacharynian sodu",
+    "descriptionPl": "Słodzik w pastach do zębów. EFSA oceniła sacharyny jako dodatek do żywności (dzienne pobranie do 9 mg/kg); to ocena spożycia, nie kosmetyków.",
+    "functions": [
+      "flavour"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid39553702"
+    ]
+  },
+  {
+    "inci": "CELLULOSE GUM",
+    "namePl": "Guma celulozowa (CMC)",
+    "descriptionPl": "Zagęstnik z celulozy. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Opisano pojedyncze przypadki alergii.",
+        "sources": [
+          "pmid16800275"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025",
+      "pmid16800275"
+    ]
+  },
+  {
+    "inci": "C12-15 ALKYL BENZOATE",
+    "namePl": "Benzoesan alkilowy C12-15",
+    "descriptionPl": "Lekki emolient, częsty w kremach z filtrami. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23283706"
+    ]
+  },
+  {
+    "inci": "SODIUM FLUORIDE",
+    "namePl": "Fluorek sodu",
+    "descriptionPl": "Zapobiega próchnicy. W UE do 0,15% fluoru w produktach do jamy ustnej.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Wyższe stężenie fluoru lepiej chroni przed próchnicą, ale u małych dzieci zwiększa ryzyko fluorozy zębów. Stosuj ilość zalecaną dla wieku.",
+        "sources": [
+          "eu1223",
+          "pmid30829399"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "pmid38899538",
+      "pmid30829399"
+    ]
+  },
+  {
+    "inci": "PROPANE",
+    "namePl": "Propan",
+    "descriptionPl": "Gaz wypychający w aerozolach. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "propellant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38872413"
+    ]
+  },
+  {
+    "inci": "BUTANE",
+    "namePl": "Butan",
+    "descriptionPl": "Gaz wypychający w aerozolach. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "propellant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38872413"
+    ]
+  },
+  {
+    "inci": "ISOBUTANE",
+    "namePl": "Izobutan",
+    "descriptionPl": "Gaz wypychający w aerozolach. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "propellant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38872413"
+    ]
+  },
+  {
+    "inci": "OCTYLDODECANOL",
+    "limited": true,
+    "namePl": "Oktylododekanol",
+    "descriptionPl": "Tłuszczowy alkohol zmiękczający.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ALCOHOL",
+    "limited": true,
+    "namePl": "Alkohol (etanol)",
+    "descriptionPl": "Etanol. Raport CIR dotyczy alkoholu skażonego (Alcohol Denat.), stąd słabsza podstawa dla tej nazwy.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid18569160"
+    ]
+  },
+  {
+    "inci": "HYDROXYACETOPHENONE",
+    "namePl": "Hydroksyacetofenon",
+    "descriptionPl": "Przeciwutleniacz wspierający konserwację. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid42972972"
+    ]
+  },
+  {
+    "inci": "DISTEARDIMONIUM HECTORITE",
+    "namePl": "Hektoryt disteardimoniowy",
+    "descriptionPl": "Modyfikowana glinka utrzymująca zawiesiny. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335966"
+    ]
+  },
+  {
+    "inci": "TETRASODIUM GLUTAMATE DIACETATE",
+    "namePl": "GLDA (chelator)",
+    "descriptionPl": "Wiąże jony metali, wspiera konserwację. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid41104883"
+    ]
+  },
+  {
+    "inci": "DIPROPYLENE GLYCOL",
+    "limited": true,
+    "namePl": "Glikol dipropylenowy",
+    "descriptionPl": "Rozpuszczalnik i nawilżacz.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM LACTATE",
+    "limited": true,
+    "namePl": "Mleczan sodu",
+    "descriptionPl": "Nawilża i reguluje pH.",
+    "functions": [
+      "humectant",
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE",
+    "namePl": "Przeciwutleniacz fenolowy",
+    "descriptionPl": "Chroni składniki przed utlenianiem. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26362123",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ASCORBYL PALMITATE",
+    "namePl": "Palmitynian askorbylu",
+    "descriptionPl": "Rozpuszczalna w tłuszczach pochodna witaminy C. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid16154915",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MALTODEXTRIN",
+    "namePl": "Maltodekstryna",
+    "descriptionPl": "Cukrowy wypełniacz. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31170840",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BETAINE",
+    "namePl": "Betaina",
+    "descriptionPl": "Nawilża i łagodzi działanie detergentów. Panel CIR uznał za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29761731",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED CASTOR OIL",
+    "namePl": "Uwodorniony olej rycynowy",
+    "descriptionPl": "Tłuszcz nadający konsystencję. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932363"
+    ]
+  },
+  {
+    "inci": "XYLITOL",
+    "limited": true,
+    "namePl": "Ksylitol",
+    "descriptionPl": "Słodzik i nawilżacz.",
+    "functions": [
+      "humectant",
+      "flavour"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PROPYLENE CARBONATE",
+    "limited": true,
+    "namePl": "Węglan propylenu",
+    "descriptionPl": "Rozpuszczalnik.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BISABOLOL",
+    "namePl": "Bisabolol",
+    "descriptionPl": "Łagodzący składnik z rumianku lub syntetyczny.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Może uczulać, zwłaszcza osoby z atopią lub alergią na rośliny astrowate.",
+        "sources": [
+          "pmid20137740",
+          "pmid21504695"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid20137740",
+      "pmid21504695",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ARGININE",
+    "namePl": "Arginina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "conditioning",
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967"
+    ]
+  },
+  {
+    "inci": "ALOE BARBADENSIS LEAF EXTRACT",
+    "namePl": "Ekstrakt z liści aloesu",
+    "descriptionPl": "Łagodzi i nawilża. Bezpieczny, gdy zawartość antrachinonów jest ograniczona.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid17613130"
+    ]
+  },
+  {
+    "inci": "ALOE BARBADENSIS LEAF JUICE POWDER",
+    "limited": true,
+    "namePl": "Sproszkowany sok z aloesu",
+    "descriptionPl": "Łagodzi i nawilża. Bezpieczny, gdy zawartość antrachinonów jest ograniczona.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid17613130"
+    ]
+  },
+  {
+    "inci": "HEXYLENE GLYCOL",
+    "namePl": "Glikol heksylenowy",
+    "descriptionPl": "Rozpuszczalnik.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "W wysokich stężeniach w testach płatkowych rzadko drażni; możliwe są reakcje alergiczne.",
+        "sources": [
+          "pmid2529099"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid2529099",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SIMMONDSIA CHINENSIS SEED OIL",
+    "limited": true,
+    "synonyms": [
+      "Simmondsia Chinensis (Jojoba) Seed Oil",
+      "Jojoba Oil"
+    ],
+    "namePl": "Olej jojoba",
+    "descriptionPl": "Płynny wosk roślinny natłuszczający.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POTASSIUM HYDROXIDE",
+    "limited": true,
+    "namePl": "Wodorotlenek potasu",
+    "descriptionPl": "Reguluje pH; w gotowym produkcie jest zobojętniony. Dla części zastosowań UE ustala limity.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "GLYCERYL STEARATE CITRATE",
+    "limited": true,
+    "namePl": "Cytrynian stearynianu glicerolu",
+    "descriptionPl": "Emulgator.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "GLYCERYL STEARATE SE",
+    "limited": true,
+    "namePl": "Stearynian glicerolu (samoemulgujący)",
+    "descriptionPl": "Emulgator.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM GLUCONATE",
+    "namePl": "Glukonian sodu",
+    "descriptionPl": "Wiąże jony metali. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31170840",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SYNTHETIC FLUORPHLOGOPITE",
+    "namePl": "Syntetyczna mika",
+    "descriptionPl": "Połyskujący wypełniacz. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26684795"
+    ]
+  },
+  {
+    "inci": "STEARAMIDOPROPYL DIMETHYLAMINE",
+    "namePl": "Stearamidopropylodimetyloamina",
+    "descriptionPl": "Ułatwia rozczesywanie.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Może uczulać, częściowo przez zanieczyszczenia; CIR wymaga formuły, która nie uczula.",
+        "sources": [
+          "pmid31170841"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid31170841"
+    ]
+  },
+  {
+    "inci": "SODIUM SALICYLATE",
+    "namePl": "Salicylan sodu",
+    "descriptionPl": "Konserwant z grupy salicylanów. W UE limit 0,5% jako konserwant i zakaz w produktach dla dzieci poniżej 3 lat.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limit stężenia w UE; nie dla dzieci poniżej 3 lat.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid41243163",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ALUMINUM CHLOROHYDRATE",
+    "namePl": "Chlorohydrat glinu",
+    "descriptionPl": "Ogranicza pocenie.",
+    "functions": [
+      "antiperspirant"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "SCCS: bezpieczny do ustalonych stężeń; przy największym łącznym narażeniu na glin (także z żywności) limit bezpieczeństwa może być przekroczony.",
+        "sources": [
+          "sccs1662"
+        ]
+      }
+    ],
+    "sources": [
+      "sccs1662"
+    ]
+  },
+  {
+    "inci": "KAOLIN",
+    "namePl": "Kaolin (glinka biała)",
+    "descriptionPl": "Glinka pochłaniająca sebum. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "absorbent",
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid42313106"
+    ]
+  },
+  {
+    "inci": "TALC",
+    "namePl": "Talk",
+    "descriptionPl": "Puder mineralny.",
+    "functions": [
+      "absorbent",
+      "filler"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 1,
+        "evidence": "weak",
+        "textPl": "Stosowanie talku w okolicach intymnych wiązano w badaniach obserwacyjnych z nieco większym ryzykiem raka jajnika. Nie wdychaj pudru; trzymaj z dala od nosa i ust dzieci.",
+        "sources": [
+          "pmid38995135",
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid38995135",
+      "sccs1662",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "TIN OXIDE",
+    "namePl": "Tlenek cyny",
+    "descriptionPl": "Dodatek w pigmentach perłowych. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid25568164"
+    ]
+  },
+  {
+    "inci": "CI 42090",
+    "limited": true,
+    "namePl": "Błękit brylantowy (barwnik)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV). EFSA oceniła go jako dodatek do żywności; to ocena spożycia, nie kontaktu ze skórą.",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223",
+      "pmid42079524"
+    ]
+  },
+  {
+    "inci": "CI 19140",
+    "limited": true,
+    "namePl": "Tartrazyna (żółty barwnik)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 17200",
+    "limited": true,
+    "namePl": "Czerwony barwnik azowy",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 77491",
+    "limited": true,
+    "namePl": "Tlenek żelaza czerwony",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 77492",
+    "limited": true,
+    "namePl": "Tlenek żelaza żółty",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 77499",
+    "limited": true,
+    "namePl": "Tlenek żelaza czarny",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ETHYLHEXYL METHOXYCINNAMATE",
+    "synonyms": [
+      "Octinoxate",
+      "Octyl Methoxycinnamate"
+    ],
+    "namePl": "Metoksycynamonian etyloheksylu (filtr UVB)",
+    "descriptionPl": "Częsty filtr UVB; w UE do 10%. Ocena nie obejmuje wpływu na środowisko.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Wykazuje aktywność hormonalną w badaniach; SCCS (2025) uznał mimo to za bezpieczny do 10% w produktach przeciwsłonecznych, do twarzy, rąk i ust. Wchłania się do krwi.",
+        "sources": [
+          "sccs1671",
+          "pmid31961417"
+        ]
+      },
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Rzadko uczula, także pod wpływem światła.",
+        "sources": [
+          "pmid9412750"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "sccs1671",
+      "eu1223",
+      "pmid31961417",
+      "pmid9412750"
+    ]
+  },
+  {
+    "inci": "ETHYLHEXYL SALICYLATE",
+    "synonyms": [
+      "Octisalate",
+      "Octyl Salicylate"
+    ],
+    "namePl": "Salicylan etyloheksylu (filtr UVB)",
+    "descriptionPl": "Słaby filtr UVB i rozpuszczalnik filtrów; w UE do 5%. CIR wymaga formuły, która nie drażni i nie uczula. Wchłania się do krwi w niewielkiej ilości.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid41243163",
+      "pmid14617432",
+      "pmid31961417",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "HOMOSALATE",
+    "namePl": "Homosalan (filtr UVB)",
+    "descriptionPl": "Filtr UVB; w UE tylko w produktach do twarzy, do 7,34%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "SCCS (2021) nie uznał go za bezpieczny w stężeniu 10% z powodu możliwego działania hormonalnego (dowody niejednoznaczne). Stąd limit tylko dla twarzy.",
+        "sources": [
+          "sccs1622",
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "sccs1622",
+      "eu1223",
+      "pmid31961417"
+    ]
+  },
+  {
+    "inci": "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+    "limited": true,
+    "synonyms": [
+      "Bemotrizinol"
+    ],
+    "namePl": "Bemotrizinol (filtr UVA i UVB)",
+    "descriptionPl": "Nowszy filtr o szerokim zakresie; w UE do 10%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223",
+      "pmid22283432"
+    ]
+  },
+  {
+    "inci": "ETHYLHEXYL TRIAZONE",
+    "limited": true,
+    "namePl": "Triazon etyloheksylu (filtr UVB)",
+    "descriptionPl": "Nowszy filtr UVB; w UE do 5%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223",
+      "pmid22283432"
+    ]
+  },
+  {
+    "inci": "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+    "namePl": "DHHB (filtr UVA)",
+    "descriptionPl": "Filtr UVA; w UE do 10%. Jedna ocena ryzyka z 2026 r. wskazuje duży margines bezpieczeństwa.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid42694314",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PHENYLBENZIMIDAZOLE SULFONIC ACID",
+    "namePl": "Ensulizol (filtr UVB)",
+    "descriptionPl": "Rozpuszczalny w wodzie filtr UVB; w UE do 8%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Rzadko uczula pod wpływem światła.",
+        "sources": [
+          "pmid9412750",
+          "pmid9506215"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid9412750",
+      "pmid9506215",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BENZOPHENONE-4",
+    "namePl": "Benzofenon-4 (filtr UV)",
+    "descriptionPl": "Chroni skórę lub sam produkt przed światłem; w UE do 5%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "W testach płatkowych dodatni u ok. 1,6% badanych pacjentów dermatologicznych.",
+        "sources": [
+          "pmid36917534"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid36917534",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL",
+    "synonyms": [
+      "Bisoctrizole"
+    ],
+    "namePl": "Bisoktrizol (filtr UVA i UVB)",
+    "descriptionPl": "Filtr o szerokim zakresie; w UE do 10%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Opisano przypadki alergii, także pod wpływem światła.",
+        "sources": [
+          "pmid21504696"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid21504696",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ISOAMYL P-METHOXYCINNAMATE",
+    "synonyms": [
+      "Amiloxate"
+    ],
+    "namePl": "Metoksycynamonian izoamylu (filtr UVB)",
+    "descriptionPl": "Filtr UVB; w UE do 10%.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Może uczulać, częściej pod wpływem światła.",
+        "sources": [
+          "pmid9412750"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid9412750",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "4-METHYLBENZYLIDENE CAMPHOR",
+    "synonyms": [
+      "Enzacamene"
+    ],
+    "namePl": "4-MBC (dawny filtr UVB)",
+    "descriptionPl": "Dawny filtr UV.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w UE (załącznik II): od maja 2025 nie wolno wprowadzać, a od maja 2026 sprzedawać. Produkt jest stary.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
     ]
   }
 ]

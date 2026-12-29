@@ -3,7 +3,8 @@
     "inci": "PARFUM",
     "synonyms": [
       "Fragrance",
-      "Aroma"
+      "Aroma",
+      "Perfume"
     ],
     "lowDose": true,
     "namePl": "Kompozycja zapachowa",
@@ -457,6 +458,255 @@
         "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
         "sources": [
           "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "MENTHOL",
+    "lowDose": true,
+    "namePl": "Mentol",
+    "descriptionPl": "Daje uczucie chłodu.",
+    "functions": [
+      "fragrance",
+      "flavour"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES",
+    "lowDose": true,
+    "namePl": "Tetrametyloacetylooktahydronaftaleny",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "LINALYL ACETATE",
+    "lowDose": true,
+    "namePl": "Octan linalilu",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CITRUS AURANTIUM PEEL OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Citrus Aurantium Dulcis Peel Oil",
+      "Citrus Sinensis Peel Oil",
+      "Citrus Aurantium Amara Peel Oil"
+    ],
+    "namePl": "Olejek ze skórki pomarańczy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "VANILLIN",
+    "lowDose": true,
+    "namePl": "Wanilina",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PINENE",
+    "lowDose": true,
+    "namePl": "Pinen",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "TERPINEOL",
+    "lowDose": true,
+    "namePl": "Terpineol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "HEXAMETHYLINDANOPYRAN",
+    "lowDose": true,
+    "namePl": "Heksametyloindanopiran (piżmo)",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "AMYL CINNAMAL",
+    "lowDose": true,
+    "namePl": "Aldehyd amylocynamonowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
         ]
       }
     ],

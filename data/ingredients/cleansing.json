@@ -386,7 +386,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "PEG-150 DISTEARATE",
@@ -398,7 +399,8 @@
     "concerns": [],
     "sources": [
       "cirqrt2025"
-    ]
+    ],
+    "limited": true
   },
   {
     "inci": "PEG-7 GLYCERYL COCOATE",
@@ -411,6 +413,57 @@
     "concerns": [],
     "sources": [
       "pmid32975154"
+    ]
+  },
+  {
+    "inci": "LAURETH-4",
+    "namePl": "Laureth-4",
+    "descriptionPl": "Emulgator. Panel CIR uznał za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Może drażnić w źle skomponowanym produkcie.",
+        "sources": [
+          "pmid23064774"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid23064774",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM C14-16 OLEFIN SULFONATE",
+    "namePl": "Sulfonian olefinowy (detergent)",
+    "descriptionPl": "Mocno pieniący detergent bez siarczanu. Panel CIR uznał za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid37769698"
+    ]
+  },
+  {
+    "inci": "SODIUM SULFATE",
+    "namePl": "Siarczan sodu",
+    "descriptionPl": "Sól zagęszczająca. Panel CIR uznał za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid34259063"
     ]
   }
 ]

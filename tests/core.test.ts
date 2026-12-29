@@ -86,6 +86,19 @@ describe('ocena', () => {
   });
 });
 
+describe('baza', () => {
+  it('rozpoznaje popularne filtry UV i ich inne nazwy', () => {
+    const m = match('Ethylhexyl Methoxycinnamate, Octisalate, Homosalate, Bemotrizinol');
+    expect(m.every((x) => x.ingredient?.functions.includes('uv-filter'))).toBe(true);
+  });
+  it('zakazany filtr daje słabą ocenę', () => {
+    expect(run('Aqua, Glycerin, 4-Methylbenzylidene Camphor').verdict).toBe('poor');
+  });
+  it('wpisy tylko z wykazu lub tabeli są oznaczone jako słabe', () => {
+    expect(match('CI 19140')[0]!.ingredient?.limited).toBe(true);
+  });
+});
+
 describe('rozpoznawanie typu produktu', () => {
   const detect = (text: string) => detectExposure(match(text));
   it('detergent na początku listy oznacza produkt spłukiwany, także spoza bazy', () => {
