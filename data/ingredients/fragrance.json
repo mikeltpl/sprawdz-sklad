@@ -4,7 +4,10 @@
     "synonyms": [
       "Fragrance",
       "Aroma",
-      "Perfume"
+      "Perfume",
+      "Flavor",
+      "Flavour",
+      "Parfums"
     ],
     "lowDose": true,
     "namePl": "Kompozycja zapachowa",
@@ -58,6 +61,9 @@
     "sources": [
       "eu1223",
       "pmid34561893"
+    ],
+    "synonyms": [
+      "D-Limonene"
     ]
   },
   {
@@ -691,6 +697,400 @@
     "inci": "AMYL CINNAMAL",
     "lowDose": true,
     "namePl": "Aldehyd amylocynamonowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CITRUS LIMON PEEL OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Citrus Limon (Lemon) Peel Oil"
+    ],
+    "namePl": "Olejek ze skórki cytryny",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "MENTHA PIPERITA OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Mentha Piperita (Peppermint) Oil"
+    ],
+    "namePl": "Olejek z mięty pieprzowej",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "MENTHA VIRIDIS LEAF OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Mentha Viridis (Spearmint) Leaf Oil",
+      "Mentha Spicata Leaf Oil"
+    ],
+    "namePl": "Olejek z mięty zielonej",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "LAVANDULA ANGUSTIFOLIA OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Lavandula Angustifolia (Lavender) Oil"
+    ],
+    "namePl": "Olejek lawendowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "POGOSTEMON CABLIN OIL",
+    "lowDose": true,
+    "synonyms": [
+      "Pogostemon Cablin Leaf Oil"
+    ],
+    "namePl": "Olejek paczulowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "GERANYL ACETATE",
+    "lowDose": true,
+    "namePl": "Octan geranylu",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CARVONE",
+    "lowDose": true,
+    "namePl": "Karwon",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CINNAMAL",
+    "lowDose": true,
+    "namePl": "Aldehyd cynamonowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ACETYL CEDRENE",
+    "lowDose": true,
+    "namePl": "Acetylocedren",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CAMPHOR",
+    "lowDose": true,
+    "namePl": "Kamfora",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ANETHOLE",
+    "lowDose": true,
+    "namePl": "Anetol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BETA-CARYOPHYLLENE",
+    "lowDose": true,
+    "namePl": "Beta-kariofilen",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "DIMETHYL PHENETHYL ACETATE",
+    "lowDose": true,
+    "namePl": "Octan dimetylofenyloetylu",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "AMYL SALICYLATE",
+    "lowDose": true,
+    "namePl": "Salicylan amylu",
     "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
     "functions": [
       "fragrance"

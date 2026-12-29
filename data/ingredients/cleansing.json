@@ -23,6 +23,9 @@
     ],
     "sources": [
       "pmid9667441"
+    ],
+    "synonyms": [
+      "Sodium Lauryl Sulphate"
     ]
   },
   {
@@ -55,7 +58,8 @@
   {
     "inci": "SODIUM LAURETH SULFATE",
     "synonyms": [
-      "Sodium Lauryl Ether Sulfate"
+      "Sodium Lauryl Ether Sulfate",
+      "Sodium Laureth Sulphate"
     ],
     "namePl": "Sól sodowa siarczanu eteru laurylowego (SLES)",
     "descriptionPl": "Najpopularniejszy detergent w szamponach i żelach; łagodniejszy od SLS.",
@@ -464,6 +468,167 @@
     "concerns": [],
     "sources": [
       "pmid34259063"
+    ]
+  },
+  {
+    "inci": "SODIUM XYLENESULFONATE",
+    "namePl": "Ksylenosulfonian sodu",
+    "descriptionPl": "Pomaga rozpuścić i rozrzedzić detergenty. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid22247238",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM CETEARYL SULFATE",
+    "namePl": "Siarczan cetearylowy sodu",
+    "descriptionPl": "Emulgator i detergent. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid20448271",
+      "pmid21463896"
+    ]
+  },
+  {
+    "inci": "TEA-DODECYLBENZENESULFONATE",
+    "namePl": "Dodecylobenzenosulfonian TEA",
+    "descriptionPl": "Silny detergent.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Drażni podobnie jak inne detergenty, zależnie od stężenia i pH.",
+        "sources": [
+          "pmid21164075"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid21164075"
+    ]
+  },
+  {
+    "inci": "SODIUM STEAROYL GLUTAMATE",
+    "namePl": "Stearoiloglutaminian sodu",
+    "descriptionPl": "Łagodny emulgator z aminokwasu. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier",
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid28553738",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "STEARETH-2",
+    "namePl": "Steareth-2",
+    "descriptionPl": "Emulgator. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064774"
+    ]
+  },
+  {
+    "inci": "SODIUM COCO-SULFATE",
+    "namePl": "Siarczan kokosowy sodu",
+    "descriptionPl": "Detergent siarczanowy z oleju kokosowego.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1.5,
+        "evidence": "weak",
+        "textPl": "Może drażnić. Panel CIR ocenił go przez analogię do SLS, który skórę drażni; osobnych danych o drażnieniu nie czytano.",
+        "sources": [
+          "pmid20448271",
+          "pmid9667441"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid20448271",
+      "pmid21463896",
+      "pmid9667441"
+    ]
+  },
+  {
+    "inci": "SODIUM COCOYL GLUTAMATE",
+    "namePl": "Kokoiloglutaminian sodu",
+    "descriptionPl": "Łagodny detergent z aminokwasu. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid28553738"
+    ]
+  },
+  {
+    "inci": "SODIUM PALMATE",
+    "limited": true,
+    "namePl": "Palmitynian sodu (mydło palmowe)",
+    "descriptionPl": "Mydło z oleju palmowego.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1,
+        "evidence": "weak",
+        "textPl": "To klasyczne mydło; mydła zwykle drażnią i wysuszają bardziej niż łagodne detergenty syntetyczne.",
+        "sources": [
+          "pmid3608584"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025",
+      "pmid3608584"
+    ]
+  },
+  {
+    "inci": "SODIUM METHYL COCOYL TAURATE",
+    "limited": true,
+    "namePl": "Metylokokoilotaurynian sodu",
+    "descriptionPl": "Łagodny detergent. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
     ]
   }
 ]

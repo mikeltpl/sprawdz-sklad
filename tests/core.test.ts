@@ -24,6 +24,13 @@ describe('parser', () => {
   it('przyjmuje listę bez przecinków, po jednym w wierszu', () => {
     expect(names('Aqua\nGlycerin\nUrea')).toEqual(['Aqua', 'Glycerin', 'Urea']);
   });
+  it('nie dzieli nazwy w kilku językach w nawiasie', () => {
+    expect(names('Aqua (Water, Eau), Glycerin')).toEqual(['Aqua (Water, Eau)', 'Glycerin']);
+    expect(names('Water (Aqua, Eau), Paraffinum Liquidum (Mineral Oil, Huile Minérale)')).toHaveLength(2);
+    expect(parseList('Water (Aqua, Eau)').map((i) => matchItem(i, index).ingredient?.inci)).toEqual(['AQUA']);
+    // barwniki w nawiasie to osobne składniki
+    expect(names('Iron Oxides (CI 77491, CI 77492), Glycerin')).toHaveLength(3);
+  });
   it('oznacza „may contain”', () => {
     expect(parseList('Aqua, Glycerin, [+/- CI 77891]').at(-1)).toEqual({ raw: 'CI 77891', mayContain: true });
   });
@@ -113,6 +120,9 @@ describe('rozpoznawanie typu produktu', () => {
     expect(detect('Aqua, Sodium Lauroyl Sarcosinate, Glycerin')).toBe('rinse-off');
     for (const name of ['Sodium Lauroyl Glutamate', 'Disodium Cocoamphodiacetate', 'Cocamidopropyl Hydroxysultaine'])
       expect(detect(`Aqua, ${name}, Glycerin`)).toBe('rinse-off');
+  });
+  it('mydło w kostce to produkt spłukiwany', () => {
+    expect(detect('Sodium Palmate, Sodium Cocoate, Aqua, Glycerin')).toBe('rinse-off');
   });
   it('krem zostaje na skórze, także ze śladem detergentu na końcu', () => {
     expect(detect('Aqua, Glycerin, Cetearyl Alcohol, Cetearyl Glucoside, Phenoxyethanol')).toBe('leave-on');

@@ -94,6 +94,9 @@
     "concerns": [],
     "sources": [
       "pmid36177798"
+    ],
+    "synonyms": [
+      "D-Panthenol"
     ]
   },
   {
@@ -1106,7 +1109,8 @@
   {
     "inci": "TITANIUM DIOXIDE",
     "synonyms": [
-      "CI 77891"
+      "CI 77891",
+      "CL 77891"
     ],
     "namePl": "Dwutlenek tytanu",
     "descriptionPl": "Filtr UV i biały barwnik. Nanocząstki nie przenikają poza warstwę rogową; nie zaleca się form pylących i w aerozolu (ryzyko wdychania). Limit filtra w UE: 25%.",
@@ -1519,6 +1523,9 @@
     "concerns": [],
     "sources": [
       "pmid18569160"
+    ],
+    "synonyms": [
+      "Ethyl Alcohol"
     ]
   },
   {
@@ -1920,6 +1927,9 @@
     ],
     "sources": [
       "sccs1662"
+    ],
+    "synonyms": [
+      "Aluminium Chlorohydrate"
     ]
   },
   {
@@ -1985,6 +1995,9 @@
     "sources": [
       "eu1223",
       "pmid42079524"
+    ],
+    "synonyms": [
+      "CL 42090"
     ]
   },
   {
@@ -1998,6 +2011,9 @@
     "concerns": [],
     "sources": [
       "eu1223"
+    ],
+    "synonyms": [
+      "CL 19140"
     ]
   },
   {
@@ -2320,6 +2336,812 @@
         ]
       }
     ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "MICA",
+    "limited": true,
+    "namePl": "Mika",
+    "descriptionPl": "Mineralny wypełniacz dający połysk. Jedno badanie (mika z piasków rzecznych, króliki) nie wykazało drażnienia. Długie wdychanie pyłu miki w pracy może powodować pylicę.",
+    "functions": [
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40951932",
+      "pmid3890162"
+    ]
+  },
+  {
+    "inci": "ISOPROPYL ALCOHOL",
+    "synonyms": [
+      "Isopropanol"
+    ],
+    "namePl": "Alkohol izopropylowy",
+    "descriptionPl": "Rozpuszczalnik i środek odkażający.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Sam drażni słabo, ale częste stosowanie, zwłaszcza razem z detergentami, może naruszać barierę skóry.",
+        "sources": [
+          "pmid33063847"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      },
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Rzadko uczula.",
+        "sources": [
+          "pmid21679194"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid21679194",
+      "pmid33063847"
+    ]
+  },
+  {
+    "inci": "OLEA EUROPAEA FRUIT OIL",
+    "synonyms": [
+      "Olive Oil"
+    ],
+    "namePl": "Oliwa z oliwek",
+    "descriptionPl": "Roślinny olej natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "W małym badaniu kilkutygodniowe smarowanie oliwą osłabiało barierę skóry i dawało lekki rumień.",
+        "sources": [
+          "pmid22995032",
+          "pmid9034680"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ],
+        "leaveOnOnly": true
+      }
+    ],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025",
+      "pmid9034680",
+      "pmid22995032"
+    ]
+  },
+  {
+    "inci": "GLYCINE SOJA OIL",
+    "synonyms": [
+      "Glycine Soja (Soybean) Oil",
+      "Soybean Oil"
+    ],
+    "namePl": "Olej sojowy",
+    "descriptionPl": "Roślinny olej natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CHAMOMILLA RECUTITA FLOWER EXTRACT",
+    "synonyms": [
+      "Chamomilla Recutita (Matricaria) Flower Extract"
+    ],
+    "namePl": "Ekstrakt z kwiatów rumianku",
+    "descriptionPl": "Składnik łagodzący. CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Rzadko uczula; ostrożnie przy alergii na rośliny astrowate.",
+        "sources": [
+          "pmid12492516"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025",
+      "pmid12492516"
+    ]
+  },
+  {
+    "inci": "RICINUS COMMUNIS SEED OIL",
+    "synonyms": [
+      "Ricinus Communis (Castor) Seed Oil",
+      "Castor Oil"
+    ],
+    "namePl": "Olej rycynowy",
+    "descriptionPl": "Gęsty olej, częsty w pomadkach. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Uczula rzadko; częściej u osób z chorobami skóry.",
+        "sources": [
+          "pmid18080873"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid40932363",
+      "pmid18080873"
+    ]
+  },
+  {
+    "inci": "CAMELLIA SINENSIS LEAF EXTRACT",
+    "namePl": "Ekstrakt z liści herbaty",
+    "descriptionPl": "Przeciwutleniacz (np. zielona herbata). CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31840549"
+    ]
+  },
+  {
+    "inci": "MAGNESIUM CHLORIDE",
+    "limited": true,
+    "namePl": "Chlorek magnezu",
+    "descriptionPl": "Sól magnezu. Ocena opiera się na uwadze CIR, że sole magnezu nie uczulają, i badaniu na myszach.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29761729",
+      "pmid10552215"
+    ]
+  },
+  {
+    "inci": "DICAPRYLYL CARBONATE",
+    "limited": true,
+    "namePl": "Węglan dikaprylylu",
+    "descriptionPl": "Lekki emolient. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MAGNESIUM SULFATE",
+    "namePl": "Siarczan magnezu",
+    "descriptionPl": "Sól zagęszczająca i stabilizująca. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29761729"
+    ]
+  },
+  {
+    "inci": "ASCORBIC ACID",
+    "namePl": "Kwas askorbinowy (witamina C)",
+    "descriptionPl": "Przeciwutleniacz. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid16154915"
+    ]
+  },
+  {
+    "inci": "THEOBROMA CACAO SEED BUTTER",
+    "synonyms": [
+      "Theobroma Cacao (Cocoa) Seed Butter",
+      "Cocoa Butter"
+    ],
+    "namePl": "Masło kakaowe",
+    "descriptionPl": "Tłuszcz roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ETHYLHEXYL PALMITATE",
+    "namePl": "Palmitynian etyloheksylu",
+    "descriptionPl": "Lekki emolient. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26362120",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LAURIC ACID",
+    "limited": true,
+    "namePl": "Kwas laurynowy",
+    "descriptionPl": "Kwas tłuszczowy, składnik mydeł. CIR: bezpieczny, gdy produkt nie drażni i nie uczula.",
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "pmid21772024"
+    ]
+  },
+  {
+    "inci": "ALUMINUM HYDROXIDE",
+    "synonyms": [
+      "Aluminium Hydroxide"
+    ],
+    "namePl": "Wodorotlenek glinu",
+    "descriptionPl": "Reguluje pH, powleka pigmenty. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "ph",
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid27913785"
+    ]
+  },
+  {
+    "inci": "ISODODECANE",
+    "namePl": "Izododekan",
+    "descriptionPl": "Lotny, lekki rozpuszczalnik. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "solvent",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23283704"
+    ]
+  },
+  {
+    "inci": "MAGNESIUM NITRATE",
+    "limited": true,
+    "namePl": "Azotan magnezu",
+    "descriptionPl": "Stabilizator, często dodawany z konserwantami. Jedyna podstawa: uwaga CIR, że sole magnezu nie uczulają.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29761729"
+    ]
+  },
+  {
+    "inci": "SODIUM BICARBONATE",
+    "namePl": "Wodorowęglan sodu (soda)",
+    "descriptionPl": "Reguluje pH; ścierniwo w pastach. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "ph",
+      "abrasive"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932353"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED KERATIN",
+    "namePl": "Hydrolizowana keratyna",
+    "descriptionPl": "Białko kondycjonujące włosy i skórę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid34514894"
+    ]
+  },
+  {
+    "inci": "GLYCINE",
+    "namePl": "Glicyna",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning",
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POTASSIUM CETYL PHOSPHATE",
+    "namePl": "Cetylofosforan potasu",
+    "descriptionPl": "Emulgator. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31522649"
+    ]
+  },
+  {
+    "inci": "TRISODIUM ETHYLENEDIAMINE DISUCCINATE",
+    "namePl": "EDDS (chelator)",
+    "descriptionPl": "Wiąże jony metali. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid43010801"
+    ]
+  },
+  {
+    "inci": "BEHENYL ALCOHOL",
+    "namePl": "Alkohol behenylowy",
+    "descriptionPl": "Tłuszczowy alkohol zagęszczający. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient",
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirFattyAlcohols"
+    ]
+  },
+  {
+    "inci": "DICAPRYLYL ETHER",
+    "namePl": "Eter dikaprylylowy",
+    "descriptionPl": "Lekki emolient. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid41693072",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ALUMINA",
+    "namePl": "Tlenek glinu",
+    "descriptionPl": "Ścierniwo i wypełniacz. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "abrasive",
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid27913785"
+    ]
+  },
+  {
+    "inci": "ROSMARINUS OFFICINALIS LEAF EXTRACT",
+    "synonyms": [
+      "Rosmarinus Officinalis (Rosemary) Leaf Extract"
+    ],
+    "namePl": "Ekstrakt z liści rozmarynu",
+    "descriptionPl": "Przeciwutleniacz roślinny. CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Rzadko uczula; opisano przypadki po kosmetykach.",
+        "sources": [
+          "pmid23827646",
+          "pmid16334869"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025",
+      "pmid23827646",
+      "pmid16334869"
+    ]
+  },
+  {
+    "inci": "SODIUM LEVULINATE",
+    "namePl": "Lewulinian sodu",
+    "descriptionPl": "Kondycjonuje skórę, wspiera konserwację. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932362"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED WHEAT PROTEIN",
+    "namePl": "Hydrolizowane białko pszenicy",
+    "descriptionPl": "Białko kondycjonujące. CIR: bezpieczne przy średniej masie cząsteczek do 3500 Da – z etykiety tego nie widać.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Niektóre hydrolizaty (mydło w Japonii) wiązano z nabytą alergią na pszenicę.",
+        "sources": [
+          "pmid25040662",
+          "pmid29761728"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid29761728",
+      "pmid25040662"
+    ]
+  },
+  {
+    "inci": "CALENDULA OFFICINALIS FLOWER EXTRACT",
+    "namePl": "Ekstrakt z kwiatów nagietka",
+    "descriptionPl": "Składnik łagodzący. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid21164072"
+    ]
+  },
+  {
+    "inci": "ISOHEXADECANE",
+    "namePl": "Izoheksadekan",
+    "descriptionPl": "Lekki rozpuszczalnik i emolient. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "solvent",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23283704",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "COCO-CAPRYLATE/CAPRATE",
+    "namePl": "Estry kokosowo-kaprylowe",
+    "descriptionPl": "Lekki emolient. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26362120",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED STARCH HYDROLYSATE",
+    "limited": true,
+    "namePl": "Uwodorniony hydrolizat skrobi",
+    "descriptionPl": "Nawilżacz i słodzik. Przegląd dotyczy bezpieczeństwa jako żywności.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid8234920",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CALCIUM CARBONATE",
+    "namePl": "Węglan wapnia",
+    "descriptionPl": "Ścierniwo w pastach i wypełniacz. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "abrasive",
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid35531773",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PHOSPHORIC ACID",
+    "limited": true,
+    "namePl": "Kwas fosforowy",
+    "descriptionPl": "Reguluje pH. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HISTIDINE",
+    "namePl": "Histydyna",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning",
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ETHYLHEXYL STEARATE",
+    "namePl": "Stearynian etyloheksylu",
+    "descriptionPl": "Lekki emolient. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26362120",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM POLYACRYLATE",
+    "limited": true,
+    "namePl": "Poliakrylan sodu",
+    "descriptionPl": "Zagęstnik i substancja chłonna. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM PHYTATE",
+    "namePl": "Fitynian sodu",
+    "descriptionPl": "Roślinny chelator. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid39046084"
+    ]
+  },
+  {
+    "inci": "TRIMETHYLSILOXYSILICATE",
+    "namePl": "Żywica silikonowa",
+    "descriptionPl": "Tworzy trwały film. CIR: bezpieczny, gdy gotowy produkt nie drażni dróg oddechowych.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23696579"
+    ]
+  },
+  {
+    "inci": "AMINOMETHYL PROPANOL",
+    "namePl": "Aminometylopropanol",
+    "descriptionPl": "Reguluje pH. Panel CIR uznał za bezpieczny; nie powinien być łączony ze składnikami tworzącymi nitrozoaminy.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid19966147"
+    ]
+  },
+  {
+    "inci": "PARAFFIN",
+    "limited": true,
+    "namePl": "Parafina",
+    "descriptionPl": "Wosk z ropy naftowej.",
+    "functions": [
+      "emollient",
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CI 15985",
+    "limited": true,
+    "namePl": "Żółcień pomarańczowa (barwnik azowy)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 15850",
+    "limited": true,
+    "namePl": "Czerwony barwnik azowy (15850)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 47005",
+    "limited": true,
+    "namePl": "Żółcień chinolinowa",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CARAMEL",
+    "limited": true,
+    "namePl": "Karmel (barwnik)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 74160",
+    "limited": true,
+    "namePl": "Błękit ftalocyjaninowy",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 14700",
+    "limited": true,
+    "namePl": "Czerwony barwnik azowy (14700)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 16035",
+    "limited": true,
+    "namePl": "Czerwień Allura (barwnik azowy)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 77007",
+    "limited": true,
+    "namePl": "Ultramaryna",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 42051",
+    "limited": true,
+    "namePl": "Błękit patentowy V",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 77510",
+    "limited": true,
+    "namePl": "Błękit żelazowy",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 73360",
+    "limited": true,
+    "namePl": "Czerwony barwnik indygoidowy",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
     "sources": [
       "eu1223"
     ]
