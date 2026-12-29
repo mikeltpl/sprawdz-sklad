@@ -18,9 +18,9 @@ Filtry UV w produktach pozostających na skórze są traktowane jak konserwanty:
 
 ## Stan
 
-Kroki 0–2 planu, w kroku 3 pięć partii: 347 składników, z czego 75 słabo zweryfikowanych; bez źródła tylko woda i chlorek sodu.
+Kroki 0–2 planu, w kroku 3 sześć partii: 447 składników (w tym wszystkie alergeny zapachowe z załącznika III), z czego 88 słabo zweryfikowanych; bez źródła tylko woda i chlorek sodu.
 
-Pokrycie (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 261 produktów z listą co najmniej 5 pozycji): rozpoznanych 67,6% wystąpień składników (przed partią 5: 64,6%, przed partią 4: 59,0%, przed partią 3: 50,4%). Najczęstsze braki: Hydrogenated Palm Glycerides Citrate (brak czytelnego źródła), dalej m.in. Maris Sal, Bis-Diglyceryl Polyacyladipate-2, celuloza, seryna, Disodium Laureth Sulfosuccinate.
+Pokrycie (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 261 produktów z listą co najmniej 5 pozycji): rozpoznanych 70,0% wystąpień składników (przed partią 6: 67,6%, przed partią 5: 64,6%, przed partią 4: 59,0%, przed partią 3: 50,4%); co najmniej 70% listy rozpoznane, czyli ocenę dostaje ok. 63% produktów. Bez wpisu, bo nie znaleziono czytelnego źródła o bezpieczeństwie: Hydrogenated Palm Glycerides Citrate, Maris Sal, celuloza, chlorek wapnia, pantolakton, PEG-200 Hydrogenated Glyceryl Palmate.
 
 Filtry UV bez wpisu (poza unijnym wykazem nic nie przeczytano): Diethylhexyl Butamido Triazone, Drometrizole Trisiloxane, Terephthalylidene Dicamphor Sulfonic Acid i rzadsze.
 

@@ -1997,7 +1997,8 @@
       "pmid42079524"
     ],
     "synonyms": [
-      "CL 42090"
+      "CL 42090",
+      "Blue 1"
     ]
   },
   {
@@ -3807,6 +3808,714 @@
       "colorant"
     ],
     "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BIS-DIGLYCERYL POLYACYLADIPATE-2",
+    "namePl": "Bis-diglicerylowy poliacyloadypinian-2",
+    "descriptionPl": "Emolient zastępujący lanolinę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24174474",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SERINE",
+    "namePl": "Seryna",
+    "descriptionPl": "Aminokwas kondycjonujący. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CHARCOAL POWDER",
+    "limited": true,
+    "namePl": "Węgiel (proszek)",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "absorbent"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYBUTENE",
+    "namePl": "Polibuten",
+    "descriptionPl": "Syntetyczny polimer. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid19101833",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CHOLESTEROL",
+    "namePl": "Cholesterol",
+    "descriptionPl": "Emulgator. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emulsifier",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932360",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "EDTA",
+    "namePl": "EDTA (kwas wersenowy)",
+    "descriptionPl": "Wiąże metale. CIR: bezpieczny; może ułatwiać przenikanie innych substancji przez skórę.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12396676",
+      "pmid37772606",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED LECITHIN",
+    "namePl": "Uwodorniona lecytyna",
+    "descriptionPl": "Emulgator i składnik kondycjonujący. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emulsifier",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid32975152",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SUCRALOSE",
+    "namePl": "Sukraloza",
+    "descriptionPl": "Słodki cukier modyfikowany. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "flavour"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31170840",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MYRISTYL ALCOHOL",
+    "namePl": "Alkohol mirystylowy",
+    "descriptionPl": "Tłuszczowy alkohol. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient",
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirFattyAlcohols",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BEHENTRIMONIUM METHOSULFATE",
+    "namePl": "Metosiarczan behentrimonium",
+    "descriptionPl": "Kationowy składnik odżywek. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23283705",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "GLUTAMIC ACID",
+    "namePl": "Kwas glutaminowy",
+    "descriptionPl": "Aminokwas kondycjonujący. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-120 METHYL GLUCOSE DIOLEATE",
+    "limited": true,
+    "namePl": "Dioleinian PEG-120 metyloglukozy",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MACADAMIA TERNIFOLIA SEED OIL",
+    "synonyms": [
+      "Macadamia Ternifolia Oil"
+    ],
+    "namePl": "Olej makadamia",
+    "descriptionPl": "Olej roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYHYDROXYSTEARIC ACID",
+    "namePl": "Kwas polihydroksystearynowy",
+    "descriptionPl": "Pomaga rozproszyć cząstki. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid42493820",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PPG-15 STEARYL ETHER",
+    "namePl": "Eter stearylowy PPG-15",
+    "descriptionPl": "Kondycjonuje skórę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid11800052",
+      "pmid37767952",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SUCROSE",
+    "namePl": "Sacharoza",
+    "descriptionPl": "Cukier. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31170840",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MELALEUCA ALTERNIFOLIA LEAF OIL",
+    "synonyms": [
+      "Melaleuca Alternifolia (Tea Tree) Leaf Oil",
+      "Tea Tree Oil"
+    ],
+    "namePl": "Olejek z drzewa herbacianego",
+    "descriptionPl": "Olejek eteryczny. Panel CIR: bezpieczny, gdy produkt nie uczula. Utleniony olejek uczula silniej.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Częściej niż inne olejki eteryczne opisywany jako przyczyna alergii, zwłaszcza po utlenieniu; większość reakcji dotyczy czystego olejku.",
+        "sources": [
+          "pmid27173437"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid42389853",
+      "pmid27173437",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "OLEIC ACID",
+    "limited": true,
+    "namePl": "Kwas oleinowy",
+    "descriptionPl": "CIR: bezpieczny, gdy produkt nie drażni i nie uczula.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BUTYL ACETATE",
+    "limited": true,
+    "namePl": "Octan butylu",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "COPERNICIA CERIFERA CERA",
+    "limited": true,
+    "synonyms": [
+      "Copernicia Cerifera (Carnauba) Wax",
+      "Carnauba Wax"
+    ],
+    "namePl": "Wosk carnauba",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYGLYCERYL-3 DIISOSTEARATE",
+    "namePl": "Diizostearynian poliglicerylu-3",
+    "descriptionPl": "Emulgator. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid37279183",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYGLYCERYL-4 CAPRATE",
+    "namePl": "Kaprynian poliglicerylu-4",
+    "descriptionPl": "Substancja powierzchniowo czynna. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid37279183",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CETYL PEG/PPG-10/1 DIMETHICONE",
+    "limited": true,
+    "namePl": "Emulgator silikonowy (cetylowy)",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "NITROCELLULOSE",
+    "namePl": "Nitroceluloza",
+    "descriptionPl": "Składnik lakierów do paznokci. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid27383197",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CENTELLA ASIATICA EXTRACT",
+    "namePl": "Ekstrakt z wąkroty azjatyckiej",
+    "descriptionPl": "Kondycjonuje skórę. Panel CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid36812692",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "AVENA SATIVA KERNEL EXTRACT",
+    "synonyms": [
+      "Avena Sativa (Oat) Kernel Extract"
+    ],
+    "namePl": "Ekstrakt z ziarna owsa",
+    "descriptionPl": "Składnik pochodzący z owsa. Panel CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31840550",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED VEGETABLE OIL",
+    "namePl": "Uwodorniony olej roślinny",
+    "descriptionPl": "Tłuszcz roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGEN PEROXIDE",
+    "namePl": "Nadtlenek wodoru",
+    "descriptionPl": "Utleniacz i środek przeciwdrobnoustrojowy. Panel CIR uznał za bezpieczny. UE ogranicza stężenie, np. do 12% w produktach do włosów.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38469819",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PHYTOSPHINGOSINE",
+    "namePl": "Fitosfingozyna",
+    "descriptionPl": "Składnik kondycjonujący, oceniony przez CIR razem z ceramidami. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid33203269",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MAGNESIUM ALUMINUM SILICATE",
+    "limited": true,
+    "namePl": "Krzemian glinowo-magnezowy",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ETIDRONIC ACID",
+    "limited": true,
+    "namePl": "Kwas etydronowy",
+    "descriptionPl": "Panel CIR uznał za bezpieczny. UE ogranicza go w produktach do włosów (1,5%) i mydłach (0,2%).",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED HYALURONIC ACID",
+    "limited": true,
+    "namePl": "Hydrolizowany kwas hialuronowy",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PHENYL TRIMETHICONE",
+    "limited": true,
+    "namePl": "Fenylotrimetikon",
+    "descriptionPl": "Panel CIR uznał za bezpieczny, z wyjątkiem produktów, które można wdychać – tam brakuje danych.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM PHOSPHATE",
+    "namePl": "Fosforan sodu",
+    "descriptionPl": "Reguluje pH. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid34259064",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ALUMINUM STARCH OCTENYLSUCCINATE",
+    "namePl": "Oktenylobursztynian skrobi glinowej",
+    "descriptionPl": "Modyfikowana skrobia. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "absorbent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12042058",
+      "pmid37774506",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SORBITAN OLIVATE",
+    "namePl": "Oliwian sorbitanu",
+    "descriptionPl": "Emulgator. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12042063",
+      "pmid31522651",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ACETIC ACID",
+    "namePl": "Kwas octowy",
+    "descriptionPl": "Reguluje pH. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid22869894",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-45M",
+    "limited": true,
+    "namePl": "PEG-45M",
+    "descriptionPl": "Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SILICA SILYLATE",
+    "namePl": "Krzemionka sililowana",
+    "descriptionPl": "CIR: bezpieczny, gdy gotowy produkt nie drażni ani nie uczula dróg oddechowych.",
+    "functions": [
+      "thickener",
+      "filler"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23696579",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ACETYL TRIBUTYL CITRATE",
+    "namePl": "Acetylocytrynian tributylu",
+    "descriptionPl": "Plastyfikator, m.in. w produktach do paznokci. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "other"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12396673",
+      "pmid37776193",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PPG-5-CETETH-20",
+    "namePl": "PPG-5-ceteth-20",
+    "descriptionPl": "Emulgator. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid27383199",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED COCO-GLYCERIDES",
+    "namePl": "Uwodornione glicerydy kokosowe",
+    "descriptionPl": "Tłuszcz pochodzenia kokosowego. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid21772024",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CI 77266",
+    "limited": true,
+    "synonyms": [
+      "Carbon Black"
+    ],
+    "namePl": "Czerń węglowa",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV). W postaci nano niedozwolony w produktach, które można wdychać.",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CI 60725",
+    "limited": true,
+    "namePl": "Fiolet antrachinonowy (60725)",
+    "descriptionPl": "Barwnik dopuszczony w kosmetykach w UE (załącznik IV).",
+    "functions": [
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PENTASODIUM PENTETATE",
+    "namePl": "Pentetan pentasodowy (DTPA)",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PENTETIC ACID",
+    "namePl": "Kwas pentetowy (DTPA)",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CYCLOTETRASILOXANE",
+    "synonyms": [
+      "Octamethylcyclotetrasiloxane"
+    ],
+    "namePl": "Cyklotetrasiloksan (D4)",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "HYDROQUINONE",
+    "namePl": "Hydrochinon",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach. Wyjątek: profesjonalne systemy do sztucznych paznokci (0,02%).",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II), z wyjątkiem opisanym wyżej. Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
     "sources": [
       "eu1223"
     ]

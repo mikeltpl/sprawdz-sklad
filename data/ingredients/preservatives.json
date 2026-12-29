@@ -485,5 +485,100 @@
       "pmid32723119",
       "eu1223"
     ]
+  },
+  {
+    "inci": "ISOBUTYLPARABEN",
+    "lowDose": true,
+    "namePl": "Izobutyloparaben",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ISOPROPYLPARABEN",
+    "lowDose": true,
+    "namePl": "Izopropyloparaben",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "FORMALDEHYDE",
+    "namePl": "Formaldehyd",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "QUATERNIUM-15",
+    "lowDose": true,
+    "namePl": "Quaternium-15",
+    "descriptionPl": "Substancja z unijnej listy zakazanych w kosmetykach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": []
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
   }
 ]

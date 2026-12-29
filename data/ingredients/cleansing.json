@@ -786,5 +786,128 @@
       "pmid28553738",
       "cirqrt2025"
     ]
+  },
+  {
+    "inci": "DISODIUM LAURETH SULFOSUCCINATE",
+    "namePl": "Sulfobursztynian laurethu disodowy",
+    "descriptionPl": "Detergent. CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26362121",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM COCOATE",
+    "namePl": "Kokosan sodu (mydło kokosowe)",
+    "descriptionPl": "Mydło z oleju kokosowego. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1,
+        "evidence": "weak",
+        "textPl": "To klasyczne mydło; mydła zwykle drażnią bardziej niż łagodne detergenty syntetyczne.",
+        "sources": [
+          "pmid3608584"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid21772024",
+      "cirqrt2025",
+      "pmid3608584"
+    ]
+  },
+  {
+    "inci": "POLOXAMER 407",
+    "namePl": "Poloksamer 407",
+    "descriptionPl": "Substancja powierzchniowo czynna, polimer. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid18830866",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LAURETH-23",
+    "namePl": "Laureth-23",
+    "descriptionPl": "Substancja powierzchniowo czynna. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064774",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LAURETH-7",
+    "namePl": "Laureth-7",
+    "descriptionPl": "Substancja powierzchniowo czynna. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064774",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "COCAMIDE MIPA",
+    "namePl": "Izopropanoloamid kwasów kokosowych",
+    "descriptionPl": "Wzmacnia pianę i zagęszcza. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant",
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid39506456"
+    ]
+  },
+  {
+    "inci": "SODIUM ISETHIONATE",
+    "namePl": "Izetionian sodu",
+    "descriptionPl": "Sól kwasu izetionowego. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid28553736",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "DISODIUM STEAROYL GLUTAMATE",
+    "namePl": "Stearoiloglutaminian disodowy",
+    "descriptionPl": "Związek z grupy amidów aminokwasów. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier",
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid28553738",
+      "cirqrt2025"
+    ]
   }
 ]
