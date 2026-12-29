@@ -1,0 +1,458 @@
+[
+  {
+    "inci": "PHENOXYETHANOL",
+    "lowDose": true,
+    "namePl": "Fenoksyetanol",
+    "descriptionPl": "Konserwant uznawany za dobrze tolerowany (limit 1%); rzadko uczula.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31588615"
+    ]
+  },
+  {
+    "inci": "SODIUM BENZOATE",
+    "namePl": "Benzoesan sodu",
+    "descriptionPl": "Konserwant dozwolony w limitowanym stężeniu.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243541",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "POTASSIUM SORBATE",
+    "lowDose": true,
+    "namePl": "Sorbinian potasu",
+    "descriptionPl": "Konserwant dozwolony do 0,6% (jako kwas).",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BENZYL ALCOHOL",
+    "lowDose": true,
+    "namePl": "Alkohol benzylowy",
+    "descriptionPl": "Konserwant i składnik zapachowy (limit jako konserwant 1%).",
+    "functions": [
+      "preservative",
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid29243541",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "METHYLISOTHIAZOLINONE",
+    "lowDose": true,
+    "namePl": "Metyloizotiazolinon (MI)",
+    "descriptionPl": "Silny konserwant; w UE dozwolony tylko w produktach spłukiwanych.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Częsta przyczyna uczuleń kontaktowych.",
+        "sources": [
+          "pmid21777214",
+          "pmid30370565"
+        ],
+        "profiles": [
+          "eczema",
+          "sensitive"
+        ]
+      },
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w UE w produktach pozostających na skórze.",
+        "sources": [
+          "eu1223"
+        ],
+        "leaveOnOnly": true
+      }
+    ],
+    "sources": [
+      "pmid21777214",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "METHYLCHLOROISOTHIAZOLINONE",
+    "lowDose": true,
+    "namePl": "Metylochloroizotiazolinon (MCI)",
+    "descriptionPl": "Silny konserwant, stosowany razem z MI; w UE tylko w produktach spłukiwanych.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Mieszanina MCI/MI to jedna z częstszych przyczyn alergii na konserwanty.",
+        "sources": [
+          "pmid21777214",
+          "pmid30370565"
+        ],
+        "profiles": [
+          "eczema",
+          "sensitive"
+        ]
+      },
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w UE w produktach pozostających na skórze.",
+        "sources": [
+          "eu1223"
+        ],
+        "leaveOnOnly": true
+      }
+    ],
+    "sources": [
+      "pmid21777214",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "DMDM HYDANTOIN",
+    "lowDose": true,
+    "namePl": "DMDM hydantoina",
+    "descriptionPl": "Konserwant uwalniający formaldehyd.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 2.5,
+        "evidence": "strong",
+        "textPl": "Uwalnia formaldehyd, który może uczulać i zaostrzać stany zapalne skóry.",
+        "sources": [
+          "pmid35229319"
+        ],
+        "profiles": [
+          "eczema",
+          "sensitive"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid35229319",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "METHYLPARABEN",
+    "lowDose": true,
+    "namePl": "Metyloparaben",
+    "descriptionPl": "Paraben o dobrze zbadanym bezpieczeństwie w dozwolonych stężeniach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid32723119",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PROPYLPARABEN",
+    "lowDose": true,
+    "namePl": "Propyloparaben",
+    "descriptionPl": "Paraben z zaostrzonym limitem w UE.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "UE ogranicza stężenie i zakazuje w produktach niespłukiwanych na okolicę pieluszkową dzieci do 3 lat.",
+        "sources": [
+          "eu1223"
+        ],
+        "leaveOnOnly": true
+      }
+    ],
+    "sources": [
+      "pmid32723119",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "PIROCTONE OLAMINE",
+    "lowDose": true,
+    "namePl": "Pirokton olaminy",
+    "descriptionPl": "Składnik przeciwłupieżowy i konserwant z limitem w UE.",
+    "functions": [
+      "active",
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ZINC PYRITHIONE",
+    "namePl": "Pirytionian cynku",
+    "descriptionPl": "Dawniej popularny składnik przeciwłupieżowy.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II).",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BENZOIC ACID",
+    "namePl": "Kwas benzoesowy",
+    "descriptionPl": "Konserwant dozwolony w limitowanym stężeniu.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243541",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CHLORPHENESIN",
+    "lowDose": true,
+    "namePl": "Chlorfenezyna",
+    "descriptionPl": "Konserwant (w UE do 0,3%). Uznany przez panel CIR za bezpieczny.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24861369",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "SORBIC ACID",
+    "lowDose": true,
+    "namePl": "Kwas sorbowy",
+    "descriptionPl": "Konserwant (w UE do 0,6%). Uznany przez panel CIR za bezpieczny.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "DEHYDROACETIC ACID",
+    "lowDose": true,
+    "namePl": "Kwas dehydrooctowy",
+    "descriptionPl": "Konserwant (w UE do 0,6%, nie w aerozolach). Uznany przez panel CIR za bezpieczny.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38913451",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "SODIUM DEHYDROACETATE",
+    "lowDose": true,
+    "namePl": "Dehydrooctan sodu",
+    "descriptionPl": "Konserwant (w UE do 0,6%, nie w aerozolach). Uznany przez panel CIR za bezpieczny.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38913451",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "IMIDAZOLIDINYL UREA",
+    "lowDose": true,
+    "namePl": "Imidazolidynylomocznik",
+    "descriptionPl": "Konserwant uwalniający formaldehyd (w UE do 0,6%). CIR uznaje go za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "Uwalnia formaldehyd, który może uczulać. Powyżej 0,001% uwolnionego formaldehydu UE wymaga napisu „releases formaldehyde”.",
+        "sources": [
+          "pmid35229319",
+          "pmid3378427",
+          "eu1223"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid37776363",
+      "pmid35229319",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "DIAZOLIDINYL UREA",
+    "lowDose": true,
+    "namePl": "Diazolidynylomocznik",
+    "descriptionPl": "Konserwant uwalniający formaldehyd (w UE do 0,5%).",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 2,
+        "evidence": "strong",
+        "textPl": "Uwalnia formaldehyd, który może uczulać. Powyżej 0,001% uwolnionego formaldehydu UE wymaga napisu „releases formaldehyde”.",
+        "sources": [
+          "pmid35229319",
+          "pmid3378427",
+          "pmid16283905",
+          "eu1223"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid3378427",
+      "pmid16283905",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "IODOPROPYNYL BUTYLCARBAMATE",
+    "lowDose": true,
+    "namePl": "Butylokarbaminian jodopropynylu (IPBC)",
+    "descriptionPl": "Konserwant o bardzo niskim limicie w UE.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Może uczulać, choć należy do rzadszych alergenów.",
+        "sources": [
+          "pmid23869727"
+        ],
+        "profiles": [
+          "eczema"
+        ]
+      },
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limitowany w UE; zakazany m.in. w produktach do ust i jamy ustnej, z ograniczeniami dla małych dzieci.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid23869727",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ETHYLPARABEN",
+    "lowDose": true,
+    "namePl": "Etyloparaben",
+    "descriptionPl": "Paraben o dobrze zbadanym bezpieczeństwie w dozwolonych stężeniach.",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid19101832",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BUTYLPARABEN",
+    "lowDose": true,
+    "namePl": "Butyloparaben",
+    "descriptionPl": "Paraben z zaostrzonym limitem w UE (z propyloparabenem łącznie do 0,14%).",
+    "functions": [
+      "preservative"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "UE ogranicza stężenie i zakazuje w produktach niespłukiwanych na okolicę pieluszkową dzieci do 3 lat.",
+        "sources": [
+          "eu1223"
+        ],
+        "leaveOnOnly": true
+      }
+    ],
+    "sources": [
+      "pmid19101832",
+      "pmid32723119",
+      "eu1223"
+    ]
+  }
+]

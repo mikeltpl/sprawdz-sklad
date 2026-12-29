@@ -1,0 +1,467 @@
+[
+  {
+    "inci": "PARFUM",
+    "synonyms": [
+      "Fragrance",
+      "Aroma"
+    ],
+    "lowDose": true,
+    "namePl": "Kompozycja zapachowa",
+    "descriptionPl": "Mieszanina wielu substancji zapachowych, której skład nie jest ujawniany.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "Substancje zapachowe należą do najczęstszych alergenów kontaktowych.",
+        "sources": [
+          "pmid30370565"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema",
+          "sensitive"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid30370565"
+    ]
+  },
+  {
+    "inci": "LIMONENE",
+    "lowDose": true,
+    "namePl": "Limonen",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "strong",
+        "textPl": "Po utlenieniu na powietrzu często uczula osoby z zapaleniem skóry.",
+        "sources": [
+          "pmid34561893"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "pmid34561893"
+    ]
+  },
+  {
+    "inci": "LINALOOL",
+    "lowDose": true,
+    "namePl": "Linalol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "strong",
+        "textPl": "Po utlenieniu na powietrzu często uczula osoby z zapaleniem skóry.",
+        "sources": [
+          "pmid34561893"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "pmid34561893"
+    ]
+  },
+  {
+    "inci": "CITRAL",
+    "lowDose": true,
+    "namePl": "Cytral",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "GERANIOL",
+    "lowDose": true,
+    "namePl": "Geraniol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CITRONELLOL",
+    "lowDose": true,
+    "namePl": "Cytronelol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "COUMARIN",
+    "lowDose": true,
+    "namePl": "Kumaryna",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "HEXYL CINNAMAL",
+    "lowDose": true,
+    "namePl": "Aldehyd heksylocynamonowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BENZYL SALICYLATE",
+    "lowDose": true,
+    "namePl": "Salicylan benzylu",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ALPHA-ISOMETHYL IONONE",
+    "lowDose": true,
+    "namePl": "Alfa-izometylojonon",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "HYDROXYCITRONELLAL",
+    "lowDose": true,
+    "namePl": "Hydroksycytronelal",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BENZYL BENZOATE",
+    "lowDose": true,
+    "namePl": "Benzoesan benzylu",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "EUGENOL",
+    "lowDose": true,
+    "namePl": "Eugenol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ISOEUGENOL",
+    "lowDose": true,
+    "namePl": "Izoeugenol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CINNAMYL ALCOHOL",
+    "lowDose": true,
+    "namePl": "Alkohol cynamonowy",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "FARNESOL",
+    "lowDose": true,
+    "namePl": "Farnezol",
+    "descriptionPl": "Składnik zapachowy wymieniany osobno, bo należy do znanych alergenów.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "fragrance-allergen",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
+        "sources": [
+          "eu1223"
+        ],
+        "profiles": [
+          "fragrance-allergy",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BUTYLPHENYL METHYLPROPIONAL",
+    "lowDose": true,
+    "synonyms": [
+      "Lilial"
+    ],
+    "namePl": "Lilial (BMHCA)",
+    "descriptionPl": "Dawniej popularny składnik zapachowy.",
+    "functions": [
+      "fragrance"
+    ],
+    "concerns": [
+      {
+        "type": "banned",
+        "severity": 3,
+        "evidence": "strong",
+        "textPl": "Zakazany w kosmetykach w UE (załącznik II). Produkt może być stary.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223"
+    ]
+  }
+]

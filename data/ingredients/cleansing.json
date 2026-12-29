@@ -1,0 +1,416 @@
+[
+  {
+    "inci": "SODIUM LAURYL SULFATE",
+    "namePl": "Laurylosiarczan sodu (SLS)",
+    "descriptionPl": "Silny, dobrze pieniący detergent.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 2,
+        "evidence": "strong",
+        "textPl": "Drażni skórę – w badaniach dermatologicznych służy wręcz do wywoływania kontrolowanego podrażnienia. Przy spłukiwaniu ryzyko jest mniejsze.",
+        "sources": [
+          "pmid9667441"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid9667441"
+    ]
+  },
+  {
+    "inci": "AMMONIUM LAURYL SULFATE",
+    "namePl": "Laurylosiarczan amonu (ALS)",
+    "descriptionPl": "Silny detergent podobny do SLS.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 2,
+        "evidence": "moderate",
+        "textPl": "Detergent z tej samej grupy co SLS; może drażnić skórę.",
+        "sources": [
+          "pmid20448271",
+          "pmid9667441"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid20448271"
+    ]
+  },
+  {
+    "inci": "SODIUM LAURETH SULFATE",
+    "synonyms": [
+      "Sodium Lauryl Ether Sulfate"
+    ],
+    "namePl": "Sól sodowa siarczanu eteru laurylowego (SLES)",
+    "descriptionPl": "Najpopularniejszy detergent w szamponach i żelach; łagodniejszy od SLS.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "Może drażnić skórę i oczy. W gotowych, dobrze skomponowanych produktach rzadko sprawia kłopot; nie uczula.",
+        "sources": [
+          "pmid20634505"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid20634505"
+    ]
+  },
+  {
+    "inci": "AMMONIUM LAURETH SULFATE",
+    "namePl": "Sól amonowa siarczanu eteru laurylowego",
+    "descriptionPl": "Detergent bardzo zbliżony do SLES.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "Może drażnić skórę i oczy. W gotowych, dobrze skomponowanych produktach rzadko sprawia kłopot; nie uczula.",
+        "sources": [
+          "pmid20634505"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid20634505"
+    ]
+  },
+  {
+    "inci": "COCAMIDOPROPYL BETAINE",
+    "namePl": "Kokamidopropylobetaina",
+    "descriptionPl": "Łagodny detergent, często dodawany, by złagodzić działanie siarczanów.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Prawdziwe uczulenia są bardzo rzadkie; wiążą się głównie z zanieczyszczeniami surowca.",
+        "sources": [
+          "pmid22869896",
+          "pmid21392028"
+        ],
+        "profiles": [
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid22869896",
+      "pmid21392028"
+    ]
+  },
+  {
+    "inci": "DECYL GLUCOSIDE",
+    "namePl": "Glukozyd decylowy",
+    "descriptionPl": "Łagodny detergent pochodzenia roślinnego.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Mało drażni, ale coraz częściej opisywane są uczulenia kontaktowe.",
+        "sources": [
+          "pmid42522363"
+        ],
+        "profiles": [
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid24174472",
+      "pmid42522363"
+    ]
+  },
+  {
+    "inci": "COCO-GLUCOSIDE",
+    "namePl": "Glukozyd kokosowy",
+    "descriptionPl": "Łagodny detergent pochodzenia roślinnego.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Należy do grupy glukozydów alkilowych, które mogą uczulać (częściej opisywane dla decylowego i laurylowego).",
+        "sources": [
+          "pmid42522363"
+        ],
+        "profiles": [
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid24174472",
+      "pmid42522363"
+    ]
+  },
+  {
+    "inci": "LAURYL GLUCOSIDE",
+    "namePl": "Glukozyd laurylowy",
+    "descriptionPl": "Łagodny detergent pochodzenia roślinnego.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Mało drażni, ale może uczulać.",
+        "sources": [
+          "pmid42522363"
+        ],
+        "profiles": [
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid24174472",
+      "pmid42522363"
+    ]
+  },
+  {
+    "inci": "SODIUM COCOYL ISETHIONATE",
+    "namePl": "Kokoiloizetionian sodu",
+    "descriptionPl": "Łagodny detergent, częsty w produktach „bez siarczanów”.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid28553736"
+    ]
+  },
+  {
+    "inci": "COCAMIDE MEA",
+    "namePl": "Monoetanoloamid kwasów kokosowych",
+    "descriptionPl": "Stabilizuje pianę i zagęszcza. Uznany za bezpieczny, gdy nie łączy się go ze składnikami tworzącymi nitrozoaminy.",
+    "functions": [
+      "surfactant",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid26227889"
+    ]
+  },
+  {
+    "inci": "SODIUM CHLORIDE",
+    "namePl": "Chlorek sodu (sól)",
+    "descriptionPl": "Zagęszcza żele i szampony.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": []
+  },
+  {
+    "inci": "COCO-BETAINE",
+    "namePl": "Kokobetaina",
+    "descriptionPl": "Łagodny detergent. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29761731"
+    ]
+  },
+  {
+    "inci": "CETEARETH-20",
+    "namePl": "Ceteareth-20",
+    "descriptionPl": "Emulgator. Bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Może drażnić w źle skomponowanym produkcie.",
+        "sources": [
+          "pmid27383199"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid27383199"
+    ]
+  },
+  {
+    "inci": "CETEARETH-12",
+    "namePl": "Ceteareth-12",
+    "descriptionPl": "Emulgator. Bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Może drażnić w źle skomponowanym produkcie.",
+        "sources": [
+          "pmid27383199"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid27383199"
+    ]
+  },
+  {
+    "inci": "SODIUM LAUROYL SARCOSINATE",
+    "namePl": "Lauroilosarkozynian sodu",
+    "descriptionPl": "Łagodny detergent. Bezpieczny, gdy produkt nie drażni i nie mogą w nim powstawać nitrozoaminy.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid34225481",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM LAUROYL GLUTAMATE",
+    "namePl": "Lauroiloglutaminian sodu",
+    "descriptionPl": "Łagodny detergent; drażni wyraźnie mniej niż SLS.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid8033544",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "DISODIUM COCOAMPHODIACETATE",
+    "namePl": "Kokoamfodioctan disodowy",
+    "descriptionPl": "Jeden z łagodniejszych detergentów w badaniu porównawczym.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid20920412",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SODIUM COCOAMPHOACETATE",
+    "namePl": "Kokoamfooctan sodu",
+    "descriptionPl": "Łagodny detergent, częsty w produktach dla skóry wrażliwej. Opisano pojedynczy przypadek uczulenia.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "pmid17026699"
+    ]
+  },
+  {
+    "inci": "COCAMIDOPROPYL HYDROXYSULTAINE",
+    "namePl": "Kokamidopropylohydroksysultaina",
+    "descriptionPl": "Łagodny detergent wspomagający pianę. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38127844",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "GLYCOL DISTEARATE",
+    "namePl": "Distearynian glikolu",
+    "descriptionPl": "Daje perłowy wygląd i natłuszcza. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-150 DISTEARATE",
+    "namePl": "Distearynian PEG-150",
+    "descriptionPl": "Zagęszcza szampony i żele. Uznany przez panel CIR za bezpieczny z zastrzeżeniami dotyczącymi sposobu formulacji.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-7 GLYCERYL COCOATE",
+    "namePl": "Kokonian glicerolu PEG-7",
+    "descriptionPl": "Natłuszcza i łagodzi działanie detergentów. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient",
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid32975154"
+    ]
+  }
+]

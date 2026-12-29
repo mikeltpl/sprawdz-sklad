@@ -1,0 +1,92 @@
+import type { Match } from './match';
+import type { Concern, Exposure, Profile } from './types';
+
+export type Rating = 'ok' | 'tradeoff' | 'caution' | 'avoid' | 'unknown';
+export type Verdict = 'very-good' | 'good' | 'average' | 'poor';
+
+export interface RatedIngredient {
+  match: Match;
+  rating: Rating;
+  concerns: Concern[];
+  /** Czy trafność oceny podbija profil użytkownika. */
+  profileHits: Profile[];
+  penalty: number;
+}
+
+export interface Result {
+  items: RatedIngredient[];
+  coverage: number;
+  /** null, gdy rozpoznano za mało składników, by uczciwie ocenić całość. */
+  score: number | null;
+  verdict: Verdict | null;
+}
+
+/** Funkcje, bez których produkt danego typu trudno sobie wyobrazić. */
+const EXPECTED: Record<Exposure, string[]> = {
+  'rinse-off': ['surfactant', 'conditioning', 'preservative'],
+  'leave-on': ['emollient', 'conditioning', 'preservative'],
+};
+/** Ile „kosztu” danej funkcji uznajemy za nieunikniony. */
+const BASELINE: Record<string, number> = { surfactant: 0.5, preservative: 0.5, conditioning: 0.3, emollient: 0.3 };
+
+const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
+const RINSE_OFF: Record<Concern['type'], number> = {
+  irritation: 0.6,
+  sensitisation: 0.7,
+  'fragrance-allergen': 0.6,
+  restricted: 0.7,
+  banned: 1,
+};
+export const MIN_COVERAGE = 0.7;
+const POINT = 12;
+const ALLERGEN_CAP = 15;
+
+export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = []): Result {
+  let lowDoseSeen = false;
+  let allergenPenalty = 0;
+
+  const items = matches.map((match): RatedIngredient => {
+    const ing = match.ingredient;
+    if (!ing) return { match, rating: 'unknown', concerns: [], profileHits: [], penalty: 0 };
+    if (ing.lowDose) lowDoseSeen = true;
+    const concerns = ing.concerns.filter((c) => !(c.leaveOnOnly && exposure === 'rinse-off'));
+    const profileHits = new Set<Profile>();
+    let points = 0;
+    let allergenOnly = concerns.length > 0;
+    for (const c of concerns) {
+      let p = c.severity * EVIDENCE[c.evidence] * (exposure === 'rinse-off' ? RINSE_OFF[c.type] : 1);
+      const hits = (c.profiles ?? []).filter((x) => profile.includes(x));
+      if (hits.length) {
+        p *= 2;
+        hits.forEach((h) => profileHits.add(h));
+      }
+      if (c.type !== 'fragrance-allergen') allergenOnly = false;
+      points += p;
+    }
+
+    const banned = concerns.some((c) => c.type === 'banned');
+    const role = ing.functions.find((f) => EXPECTED[exposure].includes(f));
+    let rating: Rating = 'ok';
+    if (banned || points >= 2) rating = 'avoid';
+    else if (points > 0) rating = role ? 'tradeoff' : points >= 0.4 ? 'caution' : 'tradeoff';
+
+    const excess = role && rating !== 'avoid' ? Math.max(0, points - (BASELINE[role] ?? 0)) : points;
+    // kolejność na liście mówi o ilości tylko powyżej ok. 1%
+    let penalty = excess * POINT * (lowDoseSeen && !ing.lowDose ? 0.7 : 1);
+    if (allergenOnly) {
+      penalty = Math.min(penalty, ALLERGEN_CAP - allergenPenalty);
+      allergenPenalty += penalty;
+    }
+    return { match, rating, concerns, profileHits: [...profileHits], penalty };
+  });
+
+  const coverage = items.length ? items.filter((i) => i.match.ingredient).length / items.length : 0;
+  if (coverage < MIN_COVERAGE) return { items, coverage, score: null, verdict: null };
+
+  let score = 100 - items.reduce((sum, i) => sum + i.penalty, 0);
+  if (items.some((i) => i.concerns.some((c) => c.type === 'banned'))) score = Math.min(score, 30);
+  else if (items.some((i) => i.rating === 'avoid')) score = Math.min(score, 65);
+  score = Math.round(Math.max(0, score));
+  const verdict: Verdict = score >= 85 ? 'very-good' : score >= 70 ? 'good' : score >= 50 ? 'average' : 'poor';
+  return { items, coverage, score, verdict };
+}

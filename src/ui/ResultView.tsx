@@ -1,0 +1,115 @@
+import { sources } from '../core/db';
+import type { Exposure } from '../core/types';
+import type { RatedIngredient, Rating, Result, Verdict } from '../core/score';
+
+const RATING: Record<Rating, string> = {
+  ok: 'OK',
+  tradeoff: 'Kompromis',
+  caution: 'Ostrożnie',
+  avoid: 'Unikaj',
+  unknown: 'Nieoceniony',
+};
+const VERDICT: Record<Verdict, string> = {
+  'very-good': 'Bardzo dobry',
+  good: 'Dobry',
+  average: 'Przeciętny',
+  poor: 'Słaby',
+};
+const EVIDENCE = { strong: 'mocne', moderate: 'umiarkowane', weak: 'słabe' };
+
+function Item({ item }: { item: RatedIngredient }) {
+  const { match, rating, concerns } = item;
+  const ing = match.ingredient;
+  const ids = ing ? [...new Set([...ing.sources, ...concerns.flatMap((c) => c.sources)])] : [];
+  return (
+    <li>
+      <details>
+        <summary>
+          <span class={`badge ${rating}`}>{RATING[rating]}</span>
+          <span class="name">
+            {match.raw}
+            {ing && <small>{ing.namePl}</small>}
+            {ing && !ing.sources.length && <small>bez źródła – niezweryfikowany</small>}
+            {match.mayContain && <small>może zawierać</small>}
+          </span>
+        </summary>
+        {ing ? (
+          <div class="body">
+            <p>{ing.descriptionPl}</p>
+            {concerns.map((c) => (
+              <p key={c.textPl}>
+                {c.textPl} <em>Dowody: {EVIDENCE[c.evidence]}.</em>
+              </p>
+            ))}
+            {!concerns.length && ids.length > 0 && <p>Brak istotnych zastrzeżeń w podanych źródłach.</p>}
+            {ids.length ? (
+              <ul class="sources">
+                {ids.map((id) => (
+                  <li key={id}>
+                    <a href={sources[id]!.url} target="_blank" rel="noreferrer">
+                      {sources[id]!.title} ({sources[id]!.year})
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p class="note">Tej pozycji nie zweryfikowano jeszcze w źródłach.</p>
+            )}
+          </div>
+        ) : (
+          <div class="body">
+            <p>Tego składnika nie ma jeszcze w bazie, więc nie wpływa na ocenę.</p>
+            {match.suggestion && <p>Może chodzi o: {match.suggestion}? Popraw pisownię i sprawdź ponownie.</p>}
+          </div>
+        )}
+      </details>
+    </li>
+  );
+}
+
+interface Props {
+  result: Result;
+  exposure: Exposure;
+  detected: boolean;
+  /** Produkt, dla którego brakuje osobnych zasad. */
+  partial: boolean;
+}
+
+export function ResultView({ result, exposure, detected, partial }: Props) {
+  const { items, coverage, score, verdict } = result;
+  if (!items.length) return <p>Nie znaleziono żadnych składników w tekście.</p>;
+  const known = items.filter((i) => i.match.ingredient).length;
+  return (
+    <section aria-live="polite">
+      {verdict ? (
+        <div class={`verdict ${verdict}`}>
+          <strong>{VERDICT[verdict]}</strong>
+          <span>{score}/100</span>
+        </div>
+      ) : (
+        <div class="verdict none">
+          <strong>Za mało danych na ocenę</strong>
+          <span>Rozpoznano mniej niż 70% składników.</span>
+        </div>
+      )}
+      {partial && (
+        <p class="note">
+          <strong>Ocena niepełna:</strong> dla tego rodzaju produktu aplikacja nie ma jeszcze dobrych kryteriów.
+        </p>
+      )}
+      <p class="note">
+        Oceniono jako produkt {exposure === 'rinse-off' ? 'spłukiwany' : 'pozostający na skórze'}
+        {detected && ' (rozpoznane z listy; jeśli to błąd, wybierz rodzaj produktu i sprawdź ponownie)'}.
+      </p>
+      <p class="note">
+        Rozpoznano {known} z {items.length} składników ({Math.round(coverage * 100)}%). Ocena jest szacunkiem: z
+        etykiety nie wynikają dokładne stężenia. Dotknij składnika, by zobaczyć uzasadnienie.
+      </p>
+      <ul class="list">
+        {items.map((item, i) => (
+          <Item key={`${i}-${item.match.raw}`} item={item} />
+        ))}
+      </ul>
+    </section>
+  );
+}

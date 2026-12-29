@@ -1,0 +1,101 @@
+import { describe, expect, it } from 'vitest';
+import { index } from '../src/core/db';
+import { detectExposure } from '../src/core/detect';
+import { matchItem } from '../src/core/match';
+import { parseList } from '../src/core/parse';
+import { rate } from '../src/core/score';
+import type { Profile } from '../src/core/types';
+
+const match = (text: string) => parseList(text).map((i) => matchItem(i, index));
+const run = (text: string, profile: Profile[] = []) => rate(match(text), detectExposure(match(text)), profile);
+const names = (text: string) => parseList(text).map((i) => i.raw);
+
+describe('parser', () => {
+  it('usuwa nagłówek i kropkę', () => {
+    expect(names('Ingredients: Aqua, Glycerin.')).toEqual(['Aqua', 'Glycerin']);
+    expect(names('Skład (INCI): Aqua, Urea')).toEqual(['Aqua', 'Urea']);
+  });
+  it('nie dzieli 1,2-Hexanediol', () => {
+    expect(names('Aqua, 1,2-Hexanediol, Glycerin')).toEqual(['Aqua', '1,2-Hexanediol', 'Glycerin']);
+  });
+  it('skleja nazwy przełamane w wierszach', () => {
+    expect(names('Aqua, Sodium Laureth\nSulfate, Gly-\ncerin')).toEqual(['Aqua', 'Sodium Laureth Sulfate', 'Glycerin']);
+  });
+  it('przyjmuje listę bez przecinków, po jednym w wierszu', () => {
+    expect(names('Aqua\nGlycerin\nUrea')).toEqual(['Aqua', 'Glycerin', 'Urea']);
+  });
+  it('oznacza „may contain”', () => {
+    expect(parseList('Aqua, Glycerin, [+/- CI 77891]').at(-1)).toEqual({ raw: 'CI 77891', mayContain: true });
+  });
+});
+
+describe('dopasowanie', () => {
+  it('rozpoznaje warianty zapisu', () => {
+    const m = match('Aqua/Water/Eau, Butyrospermum Parkii (Shea) Butter, PARFUM (Fragrance)');
+    expect(m.map((x) => x.ingredient?.inci)).toEqual(['AQUA', 'BUTYROSPERMUM PARKII BUTTER', 'PARFUM']);
+  });
+  it('przy literówce tylko podpowiada', () => {
+    const [m] = match('Glycerln');
+    expect(m!.ingredient).toBeUndefined();
+    expect(m!.suggestion).toBe('GLYCERIN');
+  });
+});
+
+const mild = {
+  shampoo: 'Aqua, Sodium Cocoyl Isethionate, Cocamidopropyl Betaine, Glycerin, Sodium Benzoate, Citric Acid',
+  conditioner: 'Aqua, Cetearyl Alcohol, Behentrimonium Chloride, Glycerin, Phenoxyethanol, Citric Acid',
+  'shower-gel': 'Aqua, Coco-Glucoside, Cocamidopropyl Betaine, Glycerin, Sodium Benzoate',
+  'body-lotion': 'Aqua, Glycerin, Butyrospermum Parkii Butter, Cetearyl Alcohol, Phenoxyethanol',
+};
+const harsh = {
+  shampoo: 'Aqua, Sodium Lauryl Sulfate, Parfum, DMDM Hydantoin, Methylisothiazolinone, Limonene',
+  conditioner: 'Aqua, Cetearyl Alcohol, Parfum, DMDM Hydantoin, Methylisothiazolinone, Linalool',
+  'shower-gel': 'Aqua, Sodium Lauryl Sulfate, Parfum, Methylchloroisothiazolinone, Methylisothiazolinone',
+  'body-lotion': 'Aqua, Paraffinum Liquidum, Parfum, Methylisothiazolinone, Limonene, Linalool',
+};
+
+describe('ocena', () => {
+  for (const kind of Object.keys(mild) as (keyof typeof mild)[]) {
+    it(`${kind}: łagodny produkt wypada lepiej niż ostry`, () => {
+      expect(run(mild[kind]).score).toBeGreaterThanOrEqual(85);
+      expect(run(harsh[kind]).score).toBeLessThan(70);
+    });
+  }
+  it('SLS w szamponie to kompromis, nie dyskwalifikacja', () => {
+    const r = run('Aqua, Sodium Lauryl Sulfate, Glycerin');
+    expect(r.items[1]!.rating).toBe('tradeoff');
+    expect(r.verdict).toBe('very-good');
+  });
+  it('zapach nie jest „koniecznym złem”', () => {
+    expect(run('Aqua, Glycerin, Parfum').items[2]!.rating).toBe('caution');
+  });
+  it('profil obniża ocenę i wskazuje powód', () => {
+    const list = 'Aqua, Glycerin, Parfum';
+    const general = run(list);
+    const allergic = run(list, ['fragrance-allergy']);
+    expect(allergic.score!).toBeLessThan(general.score!);
+    expect(allergic.items[2]!.profileHits).toEqual(['fragrance-allergy']);
+  });
+  it('zakazany składnik daje słabą ocenę', () => {
+    expect(run('Aqua, Glycerin, Zinc Pyrithione').verdict).toBe('poor');
+  });
+  it('nie ocenia całości przy zbyt wielu nieznanych', () => {
+    const r = run('Aqua, Foo Extract, Bar Oil');
+    expect(r.score).toBeNull();
+    expect(r.items[1]!.rating).toBe('unknown');
+  });
+});
+
+describe('rozpoznawanie typu produktu', () => {
+  const detect = (text: string) => detectExposure(match(text));
+  it('detergent na początku listy oznacza produkt spłukiwany, także spoza bazy', () => {
+    expect(detect('Aqua, Sodium Laureth Sulfate, Glycerin')).toBe('rinse-off');
+    expect(detect('Aqua, Sodium Lauroyl Sarcosinate, Glycerin')).toBe('rinse-off');
+    for (const name of ['Sodium Lauroyl Glutamate', 'Disodium Cocoamphodiacetate', 'Cocamidopropyl Hydroxysultaine'])
+      expect(detect(`Aqua, ${name}, Glycerin`)).toBe('rinse-off');
+  });
+  it('krem zostaje na skórze, także ze śladem detergentu na końcu', () => {
+    expect(detect('Aqua, Glycerin, Cetearyl Alcohol, Cetearyl Glucoside, Phenoxyethanol')).toBe('leave-on');
+    expect(detect('Aqua, Glycerin, Cetyl Alcohol, Urea, Petrolatum, Dimethicone, Coco-Glucoside')).toBe('leave-on');
+  });
+});

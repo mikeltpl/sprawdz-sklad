@@ -1,0 +1,1358 @@
+[
+  {
+    "inci": "AQUA",
+    "synonyms": [
+      "Water",
+      "Eau"
+    ],
+    "namePl": "Woda",
+    "descriptionPl": "Podstawa większości kosmetyków.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": []
+  },
+  {
+    "inci": "GLYCERIN",
+    "synonyms": [
+      "Glycerol",
+      "Glycerine"
+    ],
+    "namePl": "Gliceryna",
+    "descriptionPl": "Nawilża – wiąże wodę w skórze i włosach.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31840548"
+    ]
+  },
+  {
+    "inci": "PROPYLENE GLYCOL",
+    "namePl": "Glikol propylenowy",
+    "descriptionPl": "Nawilżacz i rozpuszczalnik.",
+    "functions": [
+      "humectant",
+      "solvent"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "weak",
+        "textPl": "Nie uczula w stosowanych stężeniach, ale bywa drażniący.",
+        "sources": [
+          "pmid23064775"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid23064775"
+    ]
+  },
+  {
+    "inci": "UREA",
+    "namePl": "Mocznik",
+    "descriptionPl": "Nawilża, w wyższych stężeniach zmiękcza i złuszcza.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "W wyższym stężeniu może szczypać i piec.",
+        "sources": [
+          "pmid16422263"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid16422263"
+    ]
+  },
+  {
+    "inci": "PANTHENOL",
+    "namePl": "Pantenol (prowitamina B5)",
+    "descriptionPl": "Nawilża i kondycjonuje.",
+    "functions": [
+      "humectant",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid36177798"
+    ]
+  },
+  {
+    "inci": "CETEARYL ALCOHOL",
+    "namePl": "Alkohol cetearylowy",
+    "descriptionPl": "Tłuszczowy alkohol zmiękczający; nie wysusza jak etanol.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirFattyAlcohols"
+    ]
+  },
+  {
+    "inci": "CETYL ALCOHOL",
+    "namePl": "Alkohol cetylowy",
+    "descriptionPl": "Tłuszczowy alkohol zmiękczający.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirFattyAlcohols"
+    ]
+  },
+  {
+    "inci": "STEARYL ALCOHOL",
+    "namePl": "Alkohol stearylowy",
+    "descriptionPl": "Tłuszczowy alkohol zmiękczający.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirStearylAlcohol"
+    ]
+  },
+  {
+    "inci": "DIMETHICONE",
+    "namePl": "Dimetikon (silikon)",
+    "descriptionPl": "Wygładza i zmniejsza puszenie; nie wchłania się przez skórę.",
+    "functions": [
+      "conditioning",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid14555417"
+    ]
+  },
+  {
+    "inci": "AMODIMETHICONE",
+    "namePl": "Amodimetikon (silikon)",
+    "descriptionPl": "Silikon osiadający głównie na uszkodzonych partiach włosa.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid14555417"
+    ]
+  },
+  {
+    "inci": "CYCLOPENTASILOXANE",
+    "namePl": "Cyklopentasiloksan (silikon lotny)",
+    "descriptionPl": "Daje lekkie, „jedwabiste” wykończenie. Ocena dotyczy zdrowia, nie wpływu na środowisko.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid22247236"
+    ]
+  },
+  {
+    "inci": "BEHENTRIMONIUM CHLORIDE",
+    "namePl": "Chlorek behentrymonium",
+    "descriptionPl": "Ułatwia rozczesywanie i wygładza włosy. Limit w UE zależy od rodzaju produktu.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23283705",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CETRIMONIUM CHLORIDE",
+    "namePl": "Chlorek cetrymonium",
+    "descriptionPl": "Antystatyk i odżywka.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Bezpieczny, gdy produkt jest tak skomponowany, by nie drażnił; w większych stężeniach może podrażniać.",
+        "sources": [
+          "pmid23283705"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid23283705",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "POLYQUATERNIUM-10",
+    "namePl": "Poliquaternium-10",
+    "descriptionPl": "Polimer ułatwiający rozczesywanie.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE",
+    "namePl": "Kationowa guma guar",
+    "descriptionPl": "Pochodna gumy guar o działaniu kondycjonującym.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirGalactomannans"
+    ]
+  },
+  {
+    "inci": "PARAFFINUM LIQUIDUM",
+    "synonyms": [
+      "Mineral Oil"
+    ],
+    "namePl": "Olej mineralny",
+    "descriptionPl": "Tworzy warstwę ograniczającą ucieczkę wody; rafinowany nie uczula.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31588613"
+    ]
+  },
+  {
+    "inci": "PETROLATUM",
+    "namePl": "Wazelina",
+    "descriptionPl": "Silnie zabezpiecza przed utratą wody; rafinowana nie uczula.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31588613"
+    ]
+  },
+  {
+    "inci": "BUTYROSPERMUM PARKII BUTTER",
+    "synonyms": [
+      "Shea Butter",
+      "Butyrospermum Parkii"
+    ],
+    "namePl": "Masło shea",
+    "descriptionPl": "Natłuszcza i zmiękcza.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38166445"
+    ]
+  },
+  {
+    "inci": "TOCOPHEROL",
+    "namePl": "Tokoferol (witamina E)",
+    "descriptionPl": "Chroni tłuszcze przed jełczeniem.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid30235959"
+    ]
+  },
+  {
+    "inci": "CITRIC ACID",
+    "namePl": "Kwas cytrynowy",
+    "descriptionPl": "Reguluje pH.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24861367"
+    ]
+  },
+  {
+    "inci": "DISODIUM EDTA",
+    "namePl": "Wersenian disodowy",
+    "descriptionPl": "Wiąże metale i poprawia trwałość produktu. Przez skórę się nie wchłania.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12396676"
+    ]
+  },
+  {
+    "inci": "TETRASODIUM EDTA",
+    "namePl": "Wersenian tetrasodowy",
+    "descriptionPl": "Wiąże metale i poprawia trwałość produktu.",
+    "functions": [
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12396676"
+    ]
+  },
+  {
+    "inci": "SALICYLIC ACID",
+    "namePl": "Kwas salicylowy",
+    "descriptionPl": "Złuszcza; stosowany przy łupieżu i skórze trądzikowej.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limitowany w UE, z ograniczeniami dotyczącymi dzieci poniżej 3 lat.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid41243163",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "XANTHAN GUM",
+    "namePl": "Guma ksantanowa",
+    "descriptionPl": "Zagęstnik pochodzenia mikrobiologicznego. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid27383198"
+    ]
+  },
+  {
+    "inci": "CAPRYLYL GLYCOL",
+    "namePl": "Glikol kaprylowy",
+    "descriptionPl": "Nawilża i wspiera konserwację. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064773"
+    ]
+  },
+  {
+    "inci": "1,2-HEXANEDIOL",
+    "namePl": "1,2-heksanodiol",
+    "descriptionPl": "Nawilża i wspiera konserwację. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant",
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064773"
+    ]
+  },
+  {
+    "inci": "PENTYLENE GLYCOL",
+    "namePl": "Glikol pentylenowy",
+    "descriptionPl": "Nawilża i wspiera konserwację. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant",
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23064773"
+    ]
+  },
+  {
+    "inci": "ETHYLHEXYLGLYCERIN",
+    "namePl": "Etyloheksylogliceryna",
+    "descriptionPl": "Zmiękcza skórę i wspomaga działanie konserwantów. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24174475"
+    ]
+  },
+  {
+    "inci": "GLYCERYL STEARATE",
+    "namePl": "Stearynian glicerolu",
+    "descriptionPl": "Emulgator i składnik natłuszczający. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid33203266"
+    ]
+  },
+  {
+    "inci": "GLYCERYL OLEATE",
+    "namePl": "Oleinian glicerolu",
+    "descriptionPl": "Natłuszcza i łączy wodę z tłuszczami. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid33203266"
+    ]
+  },
+  {
+    "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+    "namePl": "Trójglicerydy kaprylowo-kaprynowe",
+    "descriptionPl": "Lekki olej natłuszczający. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid36189772"
+    ]
+  },
+  {
+    "inci": "ALCOHOL DENAT.",
+    "synonyms": [
+      "SD Alcohol"
+    ],
+    "namePl": "Alkohol skażony",
+    "descriptionPl": "Etanol. Daje uczucie lekkości i pomaga rozpuszczać składniki.",
+    "functions": [
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid18569160"
+    ]
+  },
+  {
+    "inci": "HELIANTHUS ANNUUS SEED OIL",
+    "synonyms": [
+      "Helianthus Annuus (Sunflower) Seed Oil",
+      "Sunflower Seed Oil"
+    ],
+    "namePl": "Olej słonecznikowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid36994824",
+      "pmid29243540"
+    ]
+  },
+  {
+    "inci": "PRUNUS AMYGDALUS DULCIS OIL",
+    "synonyms": [
+      "Sweet Almond Oil"
+    ],
+    "namePl": "Olej ze słodkich migdałów",
+    "descriptionPl": "Olej roślinny natłuszczający. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540"
+    ]
+  },
+  {
+    "inci": "PERSEA GRATISSIMA OIL",
+    "synonyms": [
+      "Avocado Oil"
+    ],
+    "namePl": "Olej awokado",
+    "descriptionPl": "Olej roślinny natłuszczający. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540"
+    ]
+  },
+  {
+    "inci": "ALOE BARBADENSIS LEAF JUICE",
+    "namePl": "Sok z liści aloesu",
+    "descriptionPl": "Łagodzi i nawilża. Bezpieczny, gdy zawartość antrachinonów jest ograniczona.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid17613130"
+    ]
+  },
+  {
+    "inci": "NIACINAMIDE",
+    "namePl": "Niacynamid (witamina B3)",
+    "descriptionPl": "Nie drażni w istotny sposób i nie uczula.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid16596767"
+    ]
+  },
+  {
+    "inci": "SODIUM HYALURONATE",
+    "namePl": "Hialuronian sodu",
+    "descriptionPl": "Wiąże wodę w skórze. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid19636067"
+    ]
+  },
+  {
+    "inci": "HYALURONIC ACID",
+    "namePl": "Kwas hialuronowy",
+    "descriptionPl": "Wiąże wodę w skórze. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid19636067"
+    ]
+  },
+  {
+    "inci": "CERAMIDE NP",
+    "namePl": "Ceramid NP",
+    "descriptionPl": "Uzupełnia barierę skóry i włosa. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid33203269"
+    ]
+  },
+  {
+    "inci": "CERAMIDE AP",
+    "namePl": "Ceramid AP",
+    "descriptionPl": "Uzupełnia barierę skóry i włosa. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid33203269"
+    ]
+  },
+  {
+    "inci": "CERAMIDE EOP",
+    "namePl": "Ceramid EOP",
+    "descriptionPl": "Uzupełnia barierę skóry i włosa. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid33203269"
+    ]
+  },
+  {
+    "inci": "ALLANTOIN",
+    "namePl": "Alantoina",
+    "descriptionPl": "Łagodzi skórę. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid20448269"
+    ]
+  },
+  {
+    "inci": "SODIUM CITRATE",
+    "namePl": "Cytrynian sodu",
+    "descriptionPl": "Reguluje pH. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "ph",
+      "chelator"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24861367"
+    ]
+  },
+  {
+    "inci": "TRIETHYL CITRATE",
+    "namePl": "Cytrynian trietylu",
+    "descriptionPl": "Rozpuszczalnik i składnik dezodorantów. Uznany za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24861367"
+    ]
+  },
+  {
+    "inci": "SODIUM HYDROXIDE",
+    "namePl": "Wodorotlenek sodu",
+    "descriptionPl": "Reguluje pH; w gotowym produkcie jest zobojętniony. Dla części zastosowań UE ustala limity.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [],
+    "sources": [
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "TRIETHANOLAMINE",
+    "namePl": "Trietanoloamina",
+    "descriptionPl": "Reguluje pH.",
+    "functions": [
+      "ph"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Bezpieczna, gdy produkt nie drażni; UE ogranicza stężenie i zabrania łączenia ze składnikami tworzącymi nitrozoaminy.",
+        "sources": [
+          "pmid23696578",
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid23696578",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BHT",
+    "lowDose": true,
+    "synonyms": [
+      "Butylated Hydroxytoluene"
+    ],
+    "namePl": "BHT (przeciwutleniacz)",
+    "descriptionPl": "Chroni tłuszcze przed utlenianiem; w małych stężeniach nie wykazano istotnego drażnienia ani uczulania.",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid12396675",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "CARBOMER",
+    "namePl": "Karbomer",
+    "descriptionPl": "Zagęstnik tworzący żele. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
+    "namePl": "Kopolimer akrylanów (zagęstnik)",
+    "descriptionPl": "Zagęszcza i stabilizuje emulsje. Uczulenia bardzo rzadkie. CIR zaznacza brak danych dla wersji polimeryzowanej w benzenie.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "pmid39187930"
+    ]
+  },
+  {
+    "inci": "ACRYLATES COPOLYMER",
+    "namePl": "Kopolimer akrylanów",
+    "descriptionPl": "Polimer zagęszczający lub tworzący film. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROXYETHYLCELLULOSE",
+    "namePl": "Hydroksyetyloceluloza",
+    "descriptionPl": "Zagęstnik z celulozy. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PROPANEDIOL",
+    "synonyms": [
+      "1,3-Propanediol"
+    ],
+    "namePl": "Propanodiol (1,3-propanodiol)",
+    "descriptionPl": "Nawilżacz i rozpuszczalnik. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant",
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid38174390",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BUTYLENE GLYCOL",
+    "synonyms": [
+      "1,3-Butylene Glycol"
+    ],
+    "namePl": "Glikol butylenowy",
+    "descriptionPl": "Nawilżacz i rozpuszczalnik, dobrze tolerowany. Opisywano pojedyncze przypadki uczulenia.",
+    "functions": [
+      "humectant",
+      "solvent"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "pmid25182293"
+    ]
+  },
+  {
+    "inci": "TOCOPHERYL ACETATE",
+    "synonyms": [
+      "Tocopherol Acetate",
+      "Vitamin E Acetate"
+    ],
+    "namePl": "Octan tokoferylu (witamina E)",
+    "descriptionPl": "Trwalsza forma witaminy E. Dodatnie testy płatkowe na witaminę E są rzadkie (ok. 0,9% badanych pacjentów dermatologicznych).",
+    "functions": [
+      "antioxidant"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "pmid34238818"
+    ]
+  },
+  {
+    "inci": "SORBITOL",
+    "namePl": "Sorbitol",
+    "descriptionPl": "Nawilżacz. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid39555956"
+    ]
+  },
+  {
+    "inci": "SODIUM PCA",
+    "namePl": "Sól sodowa PCA",
+    "descriptionPl": "Nawilżacz. Bezpieczny; nie powinien występować tam, gdzie mogą powstawać nitrozoaminy.",
+    "functions": [
+      "humectant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31522652"
+    ]
+  },
+  {
+    "inci": "SQUALANE",
+    "namePl": "Skwalan",
+    "descriptionPl": "Lekki emolient. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid37752766"
+    ]
+  },
+  {
+    "inci": "STEARIC ACID",
+    "namePl": "Kwas stearynowy",
+    "descriptionPl": "Kwas tłuszczowy; natłuszcza i stabilizuje emulsje. Bezpieczny, gdy produkt nie drażni i nie uczula.",
+    "functions": [
+      "emollient",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "cirFattyAcids"
+    ]
+  },
+  {
+    "inci": "PALMITIC ACID",
+    "namePl": "Kwas palmitynowy",
+    "descriptionPl": "Kwas tłuszczowy o działaniu natłuszczającym. Bezpieczny, gdy produkt nie drażni i nie uczula.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025",
+      "cirFattyAcids"
+    ]
+  },
+  {
+    "inci": "ISOPROPYL MYRISTATE",
+    "namePl": "Mirystynian izopropylu",
+    "descriptionPl": "Lekki emolient. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ISOPROPYL PALMITATE",
+    "namePl": "Palmitynian izopropylu",
+    "descriptionPl": "Lekki emolient. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CETEARYL GLUCOSIDE",
+    "namePl": "Glukozyd cetearylowy",
+    "descriptionPl": "Emulgator pochodzenia roślinnego.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Uczula rzadko (rzadziej niż glukozyd decylowy i laurylowy).",
+        "sources": [
+          "pmid43198593"
+        ],
+        "profiles": [
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025",
+      "pmid43198593"
+    ]
+  },
+  {
+    "inci": "PEG-100 STEARATE",
+    "namePl": "Stearynian PEG-100",
+    "descriptionPl": "Emulgator. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932355"
+    ]
+  },
+  {
+    "inci": "POLYSORBATE 20",
+    "namePl": "Polisorbat 20",
+    "descriptionPl": "Emulgator i solubilizator. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYSORBATE 60",
+    "namePl": "Polisorbat 60",
+    "descriptionPl": "Emulgator. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYSORBATE 80",
+    "namePl": "Polisorbat 80",
+    "descriptionPl": "Emulgator i solubilizator. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-40 HYDROGENATED CASTOR OIL",
+    "namePl": "Uwodorniony olej rycynowy PEG-40",
+    "descriptionPl": "Solubilizator, rozpuszcza zapachy w wodzie. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SORBITAN STEARATE",
+    "namePl": "Stearynian sorbitanu",
+    "descriptionPl": "Emulgator. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31522651"
+    ]
+  },
+  {
+    "inci": "GLYCERYL CAPRYLATE",
+    "namePl": "Kaprylan glicerolu",
+    "descriptionPl": "Emolient wspierający konserwację. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid15513825",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYQUATERNIUM-7",
+    "namePl": "Poliquaternium-7",
+    "descriptionPl": "Polimer wygładzający włosy i skórę. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SILICA",
+    "namePl": "Krzemionka",
+    "descriptionPl": "Matuje, zagęszcza lub lekko ściera. Syntetyczna bezpostaciowa uznana za bezpieczną, gdy produkt nie drażni.",
+    "functions": [
+      "thickener"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid40932354"
+    ]
+  },
+  {
+    "inci": "COCOS NUCIFERA OIL",
+    "synonyms": [
+      "Coconut Oil",
+      "Cocos Nucifera (Coconut) Oil"
+    ],
+    "namePl": "Olej kokosowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid21772024"
+    ]
+  },
+  {
+    "inci": "ARGANIA SPINOSA KERNEL OIL",
+    "synonyms": [
+      "Argan Oil"
+    ],
+    "namePl": "Olej arganowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LECITHIN",
+    "namePl": "Lecytyna",
+    "descriptionPl": "Fosfolipid; emulguje i kondycjonuje. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "emulsifier",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid32975152"
+    ]
+  },
+  {
+    "inci": "CERA ALBA",
+    "synonyms": [
+      "Beeswax",
+      "Cire Abeille"
+    ],
+    "namePl": "Wosk pszczeli",
+    "descriptionPl": "Natłuszcza i nadaje konsystencję. Uznany za bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "DIMETHICONOL",
+    "namePl": "Dimetikonol (silikon)",
+    "descriptionPl": "Silikon wygładzający włosy i skórę. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
+    "functions": [
+      "conditioning",
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243542"
+    ]
+  },
+  {
+    "inci": "TITANIUM DIOXIDE",
+    "synonyms": [
+      "CI 77891"
+    ],
+    "namePl": "Dwutlenek tytanu",
+    "descriptionPl": "Filtr UV i biały barwnik. Nanocząstki nie przenikają poza warstwę rogową; nie zaleca się form pylących i w aerozolu (ryzyko wdychania). Limit filtra w UE: 25%.",
+    "functions": [
+      "uv-filter",
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31588611",
+      "pmid36279254",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "ZINC OXIDE",
+    "synonyms": [
+      "CI 77947"
+    ],
+    "namePl": "Tlenek cynku",
+    "descriptionPl": "Filtr UV i biały barwnik; nie opisano uczuleń. UE: do 25% jako filtr, nie w formach, które można wdychać.",
+    "functions": [
+      "uv-filter",
+      "colorant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31596227",
+      "pmid36279254",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BENZOPHENONE-3",
+    "synonyms": [
+      "Oxybenzone"
+    ],
+    "namePl": "Benzofenon-3 (oksybenzon)",
+    "descriptionPl": "Organiczny filtr UV.",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 2,
+        "evidence": "moderate",
+        "textPl": "Najczęściej opisywany filtr UV wywołujący alergię kontaktową i fotoalergię.",
+        "sources": [
+          "pmid36279254"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      },
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "UE ogranicza stężenie (zależnie od rodzaju produktu) i wymaga ostrzeżenia na etykiecie.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid36279254",
+      "pmid41903515",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "OCTOCRYLENE",
+    "namePl": "Oktokrylen",
+    "descriptionPl": "Organiczny filtr UV (w UE do 10%, w aerozolach 9%).",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Rzadko uczula; fotoalergia dotyczy głównie osób, które wcześniej stosowały ketoprofen na skórę.",
+        "sources": [
+          "pmid24628344",
+          "pmid31588614"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid31588614",
+      "pmid24628344",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "BUTYL METHOXYDIBENZOYLMETHANE",
+    "synonyms": [
+      "Avobenzone"
+    ],
+    "namePl": "Awobenzon",
+    "descriptionPl": "Organiczny filtr UVA (w UE do 5%).",
+    "functions": [
+      "uv-filter"
+    ],
+    "concerns": [
+      {
+        "type": "sensitisation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "Może wywołać fotoalergię; należy do częstszych fotoalergenów, choć takie reakcje są rzadkie.",
+        "sources": [
+          "pmid41903515"
+        ],
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      }
+    ],
+    "sources": [
+      "pmid41903515",
+      "eu1223"
+    ]
+  },
+  {
+    "inci": "GLYCOLIC ACID",
+    "namePl": "Kwas glikolowy",
+    "descriptionPl": "Złuszcza (kwas AHA). CIR: bezpieczny do 10% przy pH co najmniej 3,5 i z ochroną przeciwsłoneczną.",
+    "functions": [
+      "active",
+      "ph"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1.5,
+        "evidence": "moderate",
+        "textPl": "Zwiększa wrażliwość skóry na słońce (badano 10%); stosuj ochronę UV. Może drażnić.",
+        "sources": [
+          "pmid19411163",
+          "pmid12713551",
+          "cirqrt2025"
+        ],
+        "leaveOnOnly": true,
+        "profiles": [
+          "sensitive"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025",
+      "pmid19411163",
+      "pmid12713551"
+    ]
+  },
+  {
+    "inci": "LACTIC ACID",
+    "namePl": "Kwas mlekowy",
+    "descriptionPl": "W małej ilości reguluje pH, w większej złuszcza (kwas AHA). CIR: bezpieczny do 10% przy pH co najmniej 3,5.",
+    "functions": [
+      "ph",
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 0.5,
+        "evidence": "moderate",
+        "textPl": "W stężeniach złuszczających może zwiększać wrażliwość na słońce.",
+        "sources": [
+          "cirqrt2025"
+        ],
+        "leaveOnOnly": true,
+        "profiles": [
+          "sensitive"
+        ]
+      }
+    ],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "RETINOL",
+    "lowDose": true,
+    "namePl": "Retinol",
+    "descriptionPl": "Pochodna witaminy A. UE: do 0,05% ekwiwalentu retinolu w balsamach do ciała i 0,3% w innych produktach.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Retinoidy mogą podrażniać skórę.",
+        "sources": [
+          "pmid36220974"
+        ],
+        "leaveOnOnly": true,
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      },
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limitowany w UE; etykieta musi informować, że produkt zawiera witaminę A.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "pmid36220974"
+    ]
+  },
+  {
+    "inci": "RETINYL PALMITATE",
+    "lowDose": true,
+    "namePl": "Palmitynian retinylu",
+    "descriptionPl": "Pochodna witaminy A. UE: do 0,05% ekwiwalentu retinolu w balsamach do ciała i 0,3% w innych produktach.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [
+      {
+        "type": "irritation",
+        "severity": 1,
+        "evidence": "moderate",
+        "textPl": "Retinoidy mogą podrażniać skórę.",
+        "sources": [
+          "pmid36220974"
+        ],
+        "leaveOnOnly": true,
+        "profiles": [
+          "sensitive",
+          "eczema"
+        ]
+      },
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limitowany w UE; etykieta musi informować, że produkt zawiera witaminę A.",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "pmid36220974"
+    ]
+  }
+]
