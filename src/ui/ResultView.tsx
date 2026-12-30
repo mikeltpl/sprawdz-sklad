@@ -59,10 +59,6 @@ export function ResultView({ result, exposure, detected, partial, profile }: Pro
   const known = items.filter((i) => i.match.ingredient).length;
   const marked = items.filter(isMarked);
   const scented = items.filter((i) => i.concerns.some((c) => c.type === 'fragrance-allergen'));
-  const watch = items
-    .map((item, i) => ({ item, i }))
-    .filter(({ item }) => item.rating === 'avoid' || item.rating === 'caution')
-    .sort((a, b) => ORDER.indexOf(a.item.rating) - ORDER.indexOf(b.item.rating) || b.item.penalty - a.item.penalty);
 
   return (
     <section aria-live="polite">
@@ -115,16 +111,6 @@ export function ResultView({ result, exposure, detected, partial, profile }: Pro
         Rozpoznano {known} z {items.length} składników ({Math.round(coverage * 100)}%). Ocena jest szacunkiem: z
         etykiety nie wynikają dokładne stężenia. Dotknij składnika, by zobaczyć uzasadnienie.
       </p>
-      {watch.length > 0 && (
-        <>
-          <h2>Na co zwrócić uwagę</h2>
-          <ul class="list">
-            {watch.map(({ item, i }) => (
-              <Row key={i} item={item} onOpen={() => show(i)} />
-            ))}
-          </ul>
-        </>
-      )}
       <h2>Cały skład</h2>
       <ul class="list">
         {items.map((item, i) => (
