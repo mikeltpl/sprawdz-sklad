@@ -38,7 +38,6 @@ function Item({ item }: { item: RatedIngredient }) {
         {ing ? (
           <div class="body">
             <p>{ing.descriptionPl}</p>
-            {marked && <p>Obniża wynik z Twojego wyboru, nie z powodu potwierdzonej szkodliwości.</p>}
             {concerns.map((c) => (
               <p key={c.textPl}>
                 {c.textPl} <em>Dowody: {EVIDENCE[c.evidence]}.</em>
