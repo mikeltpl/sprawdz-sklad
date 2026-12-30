@@ -16,8 +16,22 @@ export function App() {
   const chosen = checked && exposureOf(checked.category);
   const exposure = chosen ?? detectExposure(items);
 
+  const goHome = () => {
+    setText('');
+    setCategory('auto');
+    setChecked(undefined);
+    window.scrollTo(0, 0);
+  };
+
   return (
     <main>
+      {checked && (
+        <nav>
+          <button type="button" class="home" onClick={goHome}>
+            ← Strona główna
+          </button>
+        </nav>
+      )}
       <h1>Sprawdź skład</h1>
       <form
         onSubmit={(e) => {

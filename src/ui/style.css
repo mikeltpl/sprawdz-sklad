@@ -8,6 +8,8 @@ select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 textarea { box-sizing: border-box; width: 100%; font: inherit; padding: .7rem; border-radius: .5rem; border: 1px solid var(--line); resize: vertical; }
 button { margin-top: .6rem; width: 100%; font: inherit; font-weight: 600; padding: .7rem; border: 0; border-radius: .5rem; background: var(--accent); color: #fff; cursor: pointer; }
 button:disabled { opacity: .5; cursor: default; }
+nav { position: sticky; top: 0; z-index: 1; margin: -1rem -1rem 0; padding: .5rem 1rem; background: Canvas; border-bottom: 1px solid var(--line); }
+button.home { width: auto; margin: 0; padding: .4rem .8rem; background: none; border: 1px solid var(--accent); color: inherit; }
 .verdict { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.25rem; padding: 1rem; border-radius: .6rem; color: #fff; font-size: 1.15rem; }
 .verdict.very-good { background: #1e7a46; }
 .verdict.good { background: #4c7a1e; }
