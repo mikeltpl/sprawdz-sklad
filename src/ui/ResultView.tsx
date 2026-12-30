@@ -3,8 +3,8 @@ import type { Exposure } from '../core/types';
 import { UNWANTED, type RatedIngredient, type Rating, type Result, type Verdict } from '../core/score';
 
 const RATING: Record<Rating, string> = {
-  ok: 'OK',
-  tradeoff: 'Kompromis',
+  ok: 'Dobry',
+  tradeoff: 'W porządku',
   caution: 'Ostrożnie',
   avoid: 'Unikaj',
   unknown: 'Nieoceniony',

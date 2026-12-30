@@ -15,6 +15,9 @@ describe('parser', () => {
     expect(names('Ingredients: Aqua, Glycerin.')).toEqual(['Aqua', 'Glycerin']);
     expect(names('Skład (INCI): Aqua, Urea')).toEqual(['Aqua', 'Urea']);
   });
+  it('usuwa nagłówek także w środku listy', () => {
+    expect(names('Parfum. INGREDIENTS: AQUA, Glycerin')).toEqual(['Parfum', 'AQUA', 'Glycerin']);
+  });
   it('nie dzieli 1,2-Hexanediol', () => {
     expect(names('Aqua, 1,2-Hexanediol, Glycerin')).toEqual(['Aqua', '1,2-Hexanediol', 'Glycerin']);
   });
@@ -68,10 +71,18 @@ describe('ocena', () => {
       expect(run(harsh[kind]).score).toBeLessThan(70);
     });
   }
-  it('SLS w szamponie to kompromis, nie dyskwalifikacja', () => {
+  it('SLS w szamponie to „ostrożnie”, ale nie dyskwalifikacja', () => {
     const r = run('Aqua, Sodium Lauryl Sulfate, Glycerin');
-    expect(r.items[1]!.rating).toBe('tradeoff');
+    expect(r.items[1]!.rating).toBe('caution');
     expect(r.verdict).toBe('very-good');
+  });
+  it('w produkcie spłukiwanym Coco-Sulfate jest dobry, SLES w porządku; wrażliwa skóra obniża o stopień', () => {
+    const item = (name: string, profile: Profile[] = []) => run(`Aqua, ${name}, Glycerin`, profile).items[1]!;
+    expect(item('Sodium Coco-Sulfate')).toMatchObject({ rating: 'ok', penalty: 0 });
+    expect(item('Sodium Coco-Sulfate', ['sensitive']).rating).toBe('tradeoff');
+    expect(item('Sodium Laureth Sulfate').rating).toBe('tradeoff');
+    expect(item('Sodium Laureth Sulfate').penalty).toBeGreaterThan(0);
+    expect(item('Sodium Laureth Sulfate', ['sensitive']).rating).toBe('caution');
   });
   it('filtr UV w produkcie na skórze to kompromis, z mniejszą karą niż w spłukiwanym', () => {
     const list = match('Aqua, Ethylhexyl Methoxycinnamate, Glycerin');

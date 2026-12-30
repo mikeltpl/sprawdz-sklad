@@ -31,7 +31,7 @@ export function App() {
             <option value="auto">Rozpoznaj automatycznie</option>
             {CATEGORY_GROUPS.map((group) => (
               <optgroup key={group.label} label={group.label}>
-                {group.items.map(([id, label]) => (
+                {[...group.items].sort(([, a], [, b]) => a.localeCompare(b, 'pl')).map(([id, label]) => (
                   <option key={id} value={id}>{label}</option>
                 ))}
               </optgroup>

@@ -30,6 +30,12 @@ const EXPECTED: Record<Exposure, string[]> = {
 /** Ile „kosztu” danej funkcji uznajemy za nieunikniony. */
 const BASELINE: Record<string, number> = { surfactant: 0.5, preservative: 0.5, 'uv-filter': 0.5, conditioning: 0.3, emollient: 0.3 };
 
+/**
+ * Detergent w produkcie spłukiwanym porównujemy z innymi detergentami, nie z zerem: każdy skuteczny trochę drażni.
+ * Łagodne (także Coco-Sulfate) są „Dobre”, poziom SLES to „W porządku”, powyżej (SLS) – „Ostrożnie”.
+ */
+const DETERGENT_GOOD = 0.5;
+const DETERGENT_FINE = 0.65;
 const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
 const RINSE_OFF: Record<Concern['type'], number> = {
   irritation: 0.6,
@@ -56,9 +62,11 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
     const concerns = ing.concerns.filter((c) => !(c.leaveOnOnly && exposure === 'rinse-off'));
     const profileHits = new Set<Profile>();
     let points = 0;
+    let basePoints = 0;
     let allergenOnly = concerns.length > 0;
     for (const c of concerns) {
       let p = c.severity * EVIDENCE[c.evidence] * (exposure === 'rinse-off' ? RINSE_OFF[c.type] : 1);
+      basePoints += p;
       const hits = (c.profiles ?? []).filter((x) => profile.includes(x));
       if (hits.length) {
         p *= 2;
@@ -70,13 +78,19 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
 
     const banned = concerns.some((c) => c.type === 'banned');
     const role = ing.functions.find((f) => EXPECTED[exposure].includes(f));
+    const detergent = exposure === 'rinse-off' && ing.functions.includes('surfactant');
+    const goodDetergent = detergent && basePoints <= DETERGENT_GOOD;
     let rating: Rating = 'ok';
     if (banned || points >= 2) rating = 'avoid';
+    // przy wrażliwej skórze lub egzemie (profil) dobry detergent spada o stopień
+    else if (goodDetergent) rating = profileHits.size ? 'tradeoff' : 'ok';
+    else if (detergent) rating = basePoints <= DETERGENT_FINE && !profileHits.size ? 'tradeoff' : 'caution';
     else if (points > 0) rating = role ? 'tradeoff' : points >= 0.4 ? 'caution' : 'tradeoff';
 
     const excess = role && rating !== 'avoid' ? Math.max(0, points - (BASELINE[role] ?? 0)) : points;
     // kolejność na liście mówi o ilości tylko powyżej ok. 1%
     let penalty = excess * POINT * (lowDoseSeen && !ing.lowDose ? 0.7 : 1);
+    if (goodDetergent && !profileHits.size) penalty = 0;
     if (allergenOnly) {
       penalty = Math.min(penalty, ALLERGEN_CAP - allergenPenalty);
       allergenPenalty += penalty;

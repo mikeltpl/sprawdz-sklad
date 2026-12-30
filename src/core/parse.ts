@@ -36,6 +36,8 @@ export function parseList(text: string): ParsedItem[] {
       mayContain = true;
       part = part.replace(marker, '');
     }
+    // nagłówek bywa też w środku listy (zestawy, etykiety wielojęzyczne)
+    part = part.replace(HEADER, '');
     const raw = part.replaceAll(COMMA, ',').replace(/\*+/g, '').replace(/\s+/g, ' ').replace(/^[\s\[\]:]+|[\s\[\].:]+$/g, '');
     if (/\p{L}/u.test(raw)) items.push({ raw, mayContain });
   }

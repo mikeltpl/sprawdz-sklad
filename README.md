@@ -14,6 +14,8 @@ Wnioski SCCS przeczytano na stronach publikacji Komisji (bez pełnych PDF), teks
 
 Wpisy z `"limited": true` stoją tylko na wierszu tabeli CIR, samym wykazie prawnym albo danych pośrednich. Aplikacja opisuje je jako „słabo zweryfikowane”; ocena punktowa ich nie karze.
 
+Etykiety: Dobry / W porządku / Ostrożnie / Unikaj. Detergent w produkcie spłukiwanym porównywany jest z innymi detergentami: łagodne i Sodium Coco-Sulfate „Dobry” bez kary, SLES „W porządku” z małą karą, SLS „Ostrożnie”.
+
 Filtry UV w produktach pozostających na skórze są traktowane jak konserwanty: to funkcja oczekiwana, karana tylko powyżej progu. Walidator wymaga tego oznaczenia dla wpisów opartych wyłącznie na tabeli lub rozporządzeniu bez zastrzeżeń.
 
 ## Stan
@@ -24,4 +26,4 @@ Pokrycie (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 261 produktów z
 
 Filtry UV bez wpisu (poza unijnym wykazem nic nie przeczytano): Diethylhexyl Butamido Triazone, Drometrizole Trisiloxane, Terephthalylidene Dicamphor Sulfonic Acid i rzadsze.
 
-Dalej: kolejne partie, porównanie z rynkiem, profil użytkownika, PWA i publikacja.
+Dalej: kolejne partie, profil użytkownika, PWA i publikacja.

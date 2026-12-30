@@ -560,10 +560,11 @@
         "type": "irritation",
         "severity": 1.5,
         "evidence": "weak",
-        "textPl": "Może drażnić. Panel CIR ocenił go przez analogię do SLS, który skórę drażni; osobnych danych o drażnieniu nie czytano.",
+        "textPl": "Może drażnić. Panel CIR ocenił go przez analogię do SLS, który skórę drażni; osobnych badań drażnienia tego składnika nie czytano. Przegląd siarczanów alkilowych nie przewiduje podrażnień u konsumentów.",
         "sources": [
           "pmid20448271",
-          "pmid9667441"
+          "pmid9667441",
+          "pmid21463896"
         ],
         "profiles": [
           "sensitive",
