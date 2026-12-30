@@ -32,3 +32,5 @@ summary { display: flex; gap: .7rem; align-items: center; padding: .6rem 0; curs
 .sources li { font-size: .85rem; margin-bottom: .3rem; }
 .note, footer { font-size: .85rem; opacity: .75; }
 footer { margin-top: 2rem; }
+.update { position: fixed; z-index: 2; left: 1rem; right: 1rem; bottom: max(1rem, env(safe-area-inset-bottom)); max-width: 38rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 1rem; border-radius: .6rem; border: 1px solid var(--accent); background: Canvas; box-shadow: 0 4px 16px #0004; }
+.update button { width: auto; margin: 0; }

@@ -26,4 +26,14 @@ Pokrycie (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 261 produktów z
 
 Filtry UV bez wpisu (poza unijnym wykazem nic nie przeczytano): Diethylhexyl Butamido Triazone, Drometrizole Trisiloxane, Terephthalylidene Dicamphor Sulfonic Acid i rzadsze.
 
-Dalej: kolejne partie, profil użytkownika, PWA i publikacja.
+Dalej: kolejne partie, profil użytkownika.
+
+## Publikacja
+
+Aplikacja instaluje się na telefonie i komputerze (PWA) i działa bez internetu. Każde wypchnięcie gałęzi `master` uruchamia testy, kontrolę bazy i publikację na GitHub Pages (`.github/workflows/deploy.yml`). Nową wersję zainstalowana aplikacja pobiera w tle i pokazuje przycisk „Odśwież”.
+
+Ikony: źródła w `public/icon.svg` i `assets/icon-square.svg`, pliki PNG w `public/` są z nich wyrenderowane.
+
+## Źródła i licencje
+
+Baza nie zawiera danych produktów z [Open Beauty Facts](https://world.openbeautyfacts.org/) (licencja ODbL); ich eksport posłużył tylko do policzenia pokrycia i wyboru, które składniki opisać. Opisy składników napisano własnymi słowami, a źródła podano jako tytuły i odnośniki. Licencje dołączonych bibliotek: `public/licenses.txt`.

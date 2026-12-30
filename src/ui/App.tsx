@@ -6,6 +6,7 @@ import { matchItem } from '../core/match';
 import { parseList } from '../core/parse';
 import { rate } from '../core/score';
 import { ResultView } from './ResultView';
+import { UpdateBar } from './UpdateBar';
 
 export function App() {
   const [text, setText] = useState('');
@@ -69,6 +70,7 @@ export function App() {
         To informacja, nie porada medyczna. Przy alergii lub chorobie skóry porozmawiaj z dermatologiem. Baza w
         budowie: {ingredients.length} składników.
       </footer>
+      <UpdateBar />
     </main>
   );
 }
