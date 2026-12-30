@@ -32,11 +32,13 @@ const BASELINE: Record<string, number> = { surfactant: 0.5, preservative: 0.5, '
 
 /**
  * Detergent w produkcie spłukiwanym porównujemy z innymi detergentami, nie z zerem: każdy skuteczny trochę drażni.
- * Łagodne (także Coco-Sulfate) są „Dobre”, SLES i SLS – „Ostrożnie”, z tą samą karą.
+ * Łagodne (także Coco-Sulfate) są „Dobre”, SLES i SLS – „Ostrożnie”, SLES z minimalnie mniejszą karą.
  */
 const DETERGENT_GOOD = 0.5;
-/** Mocne detergenty (SLES, SLS) traktujemy tak samo – decyzja użytkownika: żel z którymkolwiek wychodzi ok. 65. Przy wrażliwej skórze kosztują więcej. */
-const DETERGENT_COST = { general: 35, sensitive: 45 };
+/** Do tej wartości mocny detergent jest na poziomie SLES, powyżej – SLS. */
+const DETERGENT_FINE = 0.65;
+/** Decyzja użytkownika: żel na SLES ok. 55, na SLS (odrobinę gorszy) ok. 50. Przy wrażliwej skórze o 10 więcej. */
+const DETERGENT_COST = { sles: 45, sls: 50, sensitive: 10 };
 const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
 const RINSE_OFF: Record<Concern['type'], number> = {
   irritation: 0.6,
@@ -96,7 +98,7 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
     if (goodDetergent && !profileHits.size) penalty = 0;
     if (detergent && !goodDetergent && !banned) {
       // liczy się najmocniejszy detergent, kilka się nie sumuje
-      const cost = (profileHits.size ? DETERGENT_COST.sensitive : DETERGENT_COST.general) * position;
+      const cost = ((basePoints <= DETERGENT_FINE ? DETERGENT_COST.sles : DETERGENT_COST.sls) + (profileHits.size ? DETERGENT_COST.sensitive : 0)) * position;
       penalty = Math.max(0, cost - detergentCharged);
       detergentCharged = Math.max(detergentCharged, cost);
     }

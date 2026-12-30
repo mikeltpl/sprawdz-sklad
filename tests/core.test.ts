@@ -74,13 +74,13 @@ describe('ocena', () => {
   it('SLS w szamponie to „ostrożnie” i przeciętna ocena', () => {
     const r = run('Aqua, Sodium Lauryl Sulfate, Glycerin');
     expect(r.items[1]!.rating).toBe('caution');
-    expect(r.score).toBe(65);
+    expect(r.score).toBe(50);
     expect(r.verdict).toBe('average');
   });
-  it('SLES kosztuje tyle co SLS, a kilka mocnych detergentów się nie sumuje', () => {
-    expect(run('Aqua, Sodium Laureth Sulfate, Glycerin').score).toBe(65);
-    expect(run('Aqua, Sodium Laureth Sulfate, Ammonium Laureth Sulfate, Glycerin').score).toBe(65);
-    expect(run('Aqua, Sodium Laureth Sulfate, Sodium Lauryl Sulfate, Glycerin').score).toBe(65);
+  it('SLES kosztuje odrobinę mniej niż SLS, a kilka mocnych detergentów się nie sumuje', () => {
+    expect(run('Aqua, Sodium Laureth Sulfate, Glycerin').score).toBe(55);
+    expect(run('Aqua, Sodium Laureth Sulfate, Ammonium Laureth Sulfate, Glycerin').score).toBe(55);
+    expect(run('Aqua, Sodium Laureth Sulfate, Sodium Lauryl Sulfate, Glycerin').score).toBe(50);
   });
   it('w produkcie spłukiwanym Coco-Sulfate jest dobry, SLES to „ostrożnie”', () => {
     const item = (name: string, profile: Profile[] = []) => run(`Aqua, ${name}, Glycerin`, profile).items[1]!;

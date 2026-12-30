@@ -14,7 +14,7 @@ Wnioski SCCS przeczytano na stronach publikacji Komisji (bez pełnych PDF), teks
 
 Wpisy z `"limited": true` stoją tylko na wierszu tabeli CIR, samym wykazie prawnym albo danych pośrednich. Aplikacja opisuje je jako „słabo zweryfikowane”; ocena punktowa ich nie karze.
 
-Etykiety: Dobry / W porządku / Ostrożnie / Unikaj. Detergent w produkcie spłukiwanym porównywany jest z innymi detergentami: łagodne i Sodium Coco-Sulfate „Dobry” bez kary, SLES i SLS „Ostrożnie” z tą samą karą (−35 pkt, żel wychodzi ok. 65, czyli „Przeciętny”); liczy się tylko najmocniejszy detergent.
+Etykiety: Dobry / W porządku / Ostrożnie / Unikaj. Detergent w produkcie spłukiwanym porównywany jest z innymi detergentami: łagodne i Sodium Coco-Sulfate „Dobry” bez kary, SLES i SLS „Ostrożnie”, a produkt z nimi jest „Przeciętny” (żel na SLES ok. 55, na SLS ok. 50); liczy się tylko najmocniejszy detergent.
 
 Substancje zapachowe (Parfum i alergeny) nie obniżają wyniku: składnik dostaje „W porządku”, a nad listą pojawia się uwaga, że reakcja zależy od osoby.
 
