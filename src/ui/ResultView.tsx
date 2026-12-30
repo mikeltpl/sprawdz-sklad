@@ -1,76 +1,30 @@
-import { sources } from '../core/db';
+import { useEffect, useState } from 'preact/hooks';
+import { UNWANTED, type RatedIngredient, type Rating, type Result } from '../core/score';
 import type { Exposure } from '../core/types';
-import { UNWANTED, type RatedIngredient, type Rating, type Result, type Verdict } from '../core/score';
+import { Detail } from './Detail';
+import { RATING, VERDICT, functionsPl } from './labels';
 
-const RATING: Record<Rating, string> = {
-  ok: 'Dobry',
-  tradeoff: 'W porządku',
-  caution: 'Ostrożnie',
-  avoid: 'Unikaj',
-  unknown: 'Nieoceniony',
-};
-const VERDICT: Record<Verdict, string> = {
-  'very-good': 'Bardzo dobry',
-  good: 'Dobry',
-  average: 'Przeciętny',
-  poor: 'Słaby',
-};
-const EVIDENCE = { strong: 'mocne', moderate: 'umiarkowane', weak: 'słabe' };
+const ORDER: Rating[] = ['avoid', 'caution', 'tradeoff', 'ok', 'unknown'];
+const isMarked = (i: RatedIngredient) => !!i.match.ingredient && UNWANTED.has(i.match.ingredient.inci);
 
-function Item({ item }: { item: RatedIngredient }) {
-  const { match, rating, concerns } = item;
+function Row({ item, onOpen }: { item: RatedIngredient; onOpen: () => void }) {
+  const { match, rating } = item;
   const ing = match.ingredient;
-  const marked = !!ing && UNWANTED.has(ing.inci);
-  const ids = ing ? [...new Set([...ing.sources, ...concerns.flatMap((c) => c.sources)])] : [];
   return (
-    <li class={marked ? 'marked' : undefined}>
-      <details>
-        <summary>
-          <span class={`badge ${rating}`}>{RATING[rating]}</span>
-          <span class="name">
-            {match.raw}
-            {ing && <small>{ing.namePl}</small>}
-            {ing && !ing.sources.length && <small>bez źródła – niezweryfikowany</small>}
-            {ing?.limited && <small>słabo zweryfikowany</small>}
-            {match.mayContain && <small>może zawierać</small>}
-          </span>
-        </summary>
-        {ing ? (
-          <div class="body">
-            <p>{ing.descriptionPl}</p>
-            {concerns.map((c) => (
-              <p key={c.textPl}>
-                {c.textPl} <em>Dowody: {EVIDENCE[c.evidence]}.</em>
-              </p>
-            ))}
-            {ing.limited && (
-              <p class="note">
-                Słaba podstawa: źródła to np. sam wpis w tabeli lub w unijnym wykazie albo dane pośrednie. Brak zastrzeżeń
-                nie oznacza, że składnik dokładnie zbadano.
-              </p>
-            )}
-            {!concerns.length && !ing.limited && ids.length > 0 && <p>Brak istotnych zastrzeżeń w podanych źródłach.</p>}
-            {ids.length ? (
-              <ul class="sources">
-                {ids.map((id) => (
-                  <li key={id}>
-                    <a href={sources[id]!.url} target="_blank" rel="noreferrer">
-                      {sources[id]!.title} ({sources[id]!.year})
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p class="note">Tej pozycji nie zweryfikowano jeszcze w źródłach.</p>
-            )}
-          </div>
-        ) : (
-          <div class="body">
-            <p>Tego składnika nie ma jeszcze w bazie, więc nie wpływa na ocenę.</p>
-            {match.suggestion && <p>Może chodzi o: {match.suggestion}? Popraw pisownię i sprawdź ponownie.</p>}
-          </div>
-        )}
-      </details>
+    <li class={isMarked(item) ? 'marked' : undefined}>
+      <button type="button" class="row" onClick={onOpen}>
+        <span class={`badge ${rating}`}>{RATING[rating]}</span>
+        <span class="name">
+          {match.raw}
+          {ing && <small>{functionsPl(ing.functions)}</small>}
+          {ing && !ing.sources.length && <small>bez źródła – niezweryfikowany</small>}
+          {ing?.limited && <small>słabo zweryfikowany</small>}
+          {match.mayContain && <small>może zawierać</small>}
+        </span>
+        <span class="chevron" aria-hidden="true">
+          ›
+        </span>
+      </button>
     </li>
   );
 }
@@ -81,27 +35,66 @@ interface Props {
   detected: boolean;
   /** Produkt, dla którego brakuje osobnych zasad. */
   partial: boolean;
+  /** Włączone opcje profilu, po polsku. */
+  profile: string[];
 }
 
-export function ResultView({ result, exposure, detected, partial }: Props) {
+export function ResultView({ result, exposure, detected, partial, profile }: Props) {
   const { items, coverage, score, verdict } = result;
+  const [open, setOpen] = useState<number>();
+
+  // „wstecz” w telefonie ma zamykać szczegóły, a nie aplikację
+  useEffect(() => {
+    const close = () => setOpen(undefined);
+    window.addEventListener('popstate', close);
+    return () => window.removeEventListener('popstate', close);
+  }, []);
+  const show = (i: number) => {
+    history.pushState({ detail: true }, '');
+    setOpen(i);
+  };
+  const hide = () => (history.state?.detail ? history.back() : setOpen(undefined));
+
   if (!items.length) return <p>Nie znaleziono żadnych składników w tekście.</p>;
   const known = items.filter((i) => i.match.ingredient).length;
-  const marked = items.filter((i) => i.match.ingredient && UNWANTED.has(i.match.ingredient.inci));
+  const marked = items.filter(isMarked);
   const scented = items.filter((i) => i.concerns.some((c) => c.type === 'fragrance-allergen'));
+  const watch = items
+    .map((item, i) => ({ item, i }))
+    .filter(({ item }) => item.rating === 'avoid' || item.rating === 'caution')
+    .sort((a, b) => ORDER.indexOf(a.item.rating) - ORDER.indexOf(b.item.rating) || b.item.penalty - a.item.penalty);
+
   return (
     <section aria-live="polite">
       {verdict ? (
         <div class={`verdict ${verdict}`}>
-          <strong>{VERDICT[verdict]}</strong>
-          <span>{score}/100</span>
+          <div class="ring" style={{ '--score': score! }}>
+            <span>{score}</span>
+          </div>
+          <div>
+            <strong>{VERDICT[verdict]}</strong>
+            <span>ocena w skali 0–100</span>
+          </div>
         </div>
       ) : (
         <div class="verdict none">
-          <strong>Za mało danych na ocenę</strong>
-          <span>Rozpoznano mniej niż 70% składników.</span>
+          <div>
+            <strong>Za mało danych na ocenę</strong>
+            <span>Rozpoznano mniej niż 70% składników.</span>
+          </div>
         </div>
       )}
+      <ul class="counts">
+        {ORDER.map((rating) => {
+          const n = items.filter((i) => i.rating === rating).length;
+          return n ? (
+            <li key={rating} class={`badge ${rating}`}>
+              {n} × {RATING[rating]}
+            </li>
+          ) : null;
+        })}
+      </ul>
+      {profile.length > 0 && <p class="note">Ocena z Twoim profilem: {profile.join(', ').toLowerCase()}.</p>}
       {marked.length > 0 && <p class="marked-summary">Zawiera: {marked.map((i) => i.match.raw).join(', ')}</p>}
       {scented.length > 0 && (
         <p class="scent-summary">
@@ -122,11 +115,23 @@ export function ResultView({ result, exposure, detected, partial }: Props) {
         Rozpoznano {known} z {items.length} składników ({Math.round(coverage * 100)}%). Ocena jest szacunkiem: z
         etykiety nie wynikają dokładne stężenia. Dotknij składnika, by zobaczyć uzasadnienie.
       </p>
+      {watch.length > 0 && (
+        <>
+          <h2>Na co zwrócić uwagę</h2>
+          <ul class="list">
+            {watch.map(({ item, i }) => (
+              <Row key={i} item={item} onOpen={() => show(i)} />
+            ))}
+          </ul>
+        </>
+      )}
+      <h2>Cały skład</h2>
       <ul class="list">
         {items.map((item, i) => (
-          <Item key={`${i}-${item.match.raw}`} item={item} />
+          <Row key={`${i}-${item.match.raw}`} item={item} onOpen={() => show(i)} />
         ))}
       </ul>
+      {open !== undefined && items[open] && <Detail key={open} item={items[open]} onClose={hide} />}
     </section>
   );
 }

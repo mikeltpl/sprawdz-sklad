@@ -28,7 +28,7 @@ Pokrycie po partii 6 (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 261 
 
 Filtry UV bez wpisu (poza unijnym wykazem nic nie przeczytano): Diethylhexyl Butamido Triazone, Drometrizole Trisiloxane, Terephthalylidene Dicamphor Sulfonic Acid i rzadsze.
 
-Dalej: kolejne partie, profil użytkownika.
+Jest profil (skóra wrażliwa, egzema; zapisany na urządzeniu) i pełnoekranowy widok składnika. Dalej: kolejne partie.
 
 ## Publikacja
 
