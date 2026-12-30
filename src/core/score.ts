@@ -39,6 +39,8 @@ const DETERGENT_GOOD = 0.5;
 const DETERGENT_FINE = 0.65;
 /** Decyzja użytkownika: żel na SLES ok. 55, na SLS (odrobinę gorszy) ok. 50. Przy wrażliwej skórze o 10 więcej. */
 const DETERGENT_COST = { sles: 45, sls: 50, sensitive: 10 };
+/** Decyzja użytkownika: dezodorant z solą glinu ma wyjść „Przeciętny” (ok. 60). */
+const ANTIPERSPIRANT_COST = 40;
 const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
 const RINSE_OFF: Record<Concern['type'], number> = {
   irritation: 0.6,
@@ -56,6 +58,7 @@ const POINT = 12;
 export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = []): Result {
   let lowDoseSeen = false;
   let detergentCharged = 0;
+  let antiperspirantCharged = false;
 
   const items = matches.map((match): RatedIngredient => {
     const ing = match.ingredient;
@@ -101,6 +104,11 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
       const cost = ((basePoints <= DETERGENT_FINE ? DETERGENT_COST.sles : DETERGENT_COST.sls) + (profileHits.size ? DETERGENT_COST.sensitive : 0)) * position;
       penalty = Math.max(0, cost - detergentCharged);
       detergentCharged = Math.max(detergentCharged, cost);
+    }
+    if (exposure === 'leave-on' && ing.functions.includes('antiperspirant') && !banned) {
+      // jak przy detergentach: kilka soli glinu się nie sumuje, a pozycja na liście nie ma znaczenia
+      penalty = antiperspirantCharged ? 0 : ANTIPERSPIRANT_COST;
+      antiperspirantCharged = true;
     }
     if (UNWANTED.has(ing.inci)) penalty += UNWANTED_PENALTY;
     return { match, rating, concerns, profileHits: [...profileHits], penalty };

@@ -16,13 +16,15 @@ Wpisy z `"limited": true` stoją tylko na wierszu tabeli CIR, samym wykazie praw
 
 Etykiety: Dobry / W porządku / Ostrożnie / Unikaj. Detergent w produkcie spłukiwanym porównywany jest z innymi detergentami: łagodne i Sodium Coco-Sulfate „Dobry” bez kary, SLES i SLS „Ostrożnie”, a produkt z nimi jest „Przeciętny” (żel na SLES ok. 55, na SLS ok. 50); liczy się tylko najmocniejszy detergent.
 
+Sole glinu i glinowo-cyrkonowe (antyperspiranty, także ałun) są „Ostrożnie”, a dezodorant z nimi jest „Przeciętny” (ok. 60); liczy się tylko jedna taka sól. Wypełniaczy i barwników zawierających glin to nie dotyczy.
+
 Substancje zapachowe (Parfum i alergeny) nie obniżają wyniku: składnik dostaje „W porządku”, a nad listą pojawia się uwaga, że reakcja zależy od osoby.
 
 Filtry UV w produktach pozostających na skórze są traktowane jak konserwanty: to funkcja oczekiwana, karana tylko powyżej progu. Walidator wymaga tego oznaczenia dla wpisów opartych wyłącznie na tabeli lub rozporządzeniu bez zastrzeżeń.
 
 ## Stan
 
-Kroki 0–2 planu, w kroku 3 siedem partii: 519 składników (w tym wszystkie alergeny zapachowe z załącznika III), z czego 93 słabo zweryfikowanych; bez źródła tylko woda i chlorek sodu.
+Kroki 0–2 planu, w kroku 3 siedem partii i sole glinu: 524 składników (w tym wszystkie alergeny zapachowe z załącznika III), z czego 98 słabo zweryfikowanych; bez źródła tylko woda i chlorek sodu.
 
 Pokrycie po partii 6 (pełny eksport CSV Open Beauty Facts z 29.12.2026, 25 261 produktów z listą co najmniej 5 pozycji): rozpoznanych 70,0% wystąpień składników (przed partią 6: 67,6%, przed partią 5: 64,6%, przed partią 4: 59,0%, przed partią 3: 50,4%); co najmniej 70% listy rozpoznane, czyli ocenę dostaje ok. 63% produktów. Bez wpisu, bo nie znaleziono czytelnego źródła o bezpieczeństwie: Hydrogenated Palm Glycerides Citrate, Maris Sal, celuloza, chlorek wapnia, pantolakton, PEG-200 Hydrogenated Glyceryl Palmate.
 

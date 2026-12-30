@@ -125,6 +125,13 @@ describe('ocena', () => {
 });
 
 describe('baza', () => {
+  it('dezodorant z solą glinu jest przeciętny, kilka soli się nie sumuje', () => {
+    for (const salt of ['Aluminum Chlorohydrate', 'Potassium Alum', 'Aluminum Zirconium Tetrachlorohydrex GLY, Aluminum Chloride']) {
+      const r = run(`Aqua, ${salt}, Glycerin`);
+      expect(r.score).toBe(60);
+      expect(r.items[1]!.rating).toBe('caution');
+    }
+  });
   it('rozpoznaje popularne filtry UV i ich inne nazwy', () => {
     const m = match('Ethylhexyl Methoxycinnamate, Octisalate, Homosalate, Bemotrizinol');
     expect(m.every((x) => x.ingredient?.functions.includes('uv-filter'))).toBe(true);

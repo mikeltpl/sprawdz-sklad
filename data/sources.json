@@ -1246,5 +1246,29 @@
     "year": 2006,
     "url": "https://pubmed.ncbi.nlm.nih.gov/17090480/",
     "checked": "2026-12-30"
+  },
+  "eu2026909": {
+    "title": "Rozporządzenie (UE) 2026/909: limity składników z glinem (załącznik III, poz. 379)",
+    "year": 2026,
+    "url": "http://publications.europa.eu/resource/celex/32026R0909",
+    "checked": "2026-12-30"
+  },
+  "pmid38923071": {
+    "title": "Zirconium and aluminum-containing granulomas from antiperspirant (opis przypadku, abstract)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38923071/",
+    "checked": "2026-12-30"
+  },
+  "pmid19953218": {
+    "title": "Aluminium chloride antiperspirant: efficacy and tolerability, 20 patients (abstract)",
+    "year": 2010,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19953218/",
+    "checked": "2026-12-30"
+  },
+  "pmid2449022": {
+    "title": "Axillary hyperhidrosis: aluminium chloride 25%, irritation (abstract)",
+    "year": 1988,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2449022/",
+    "checked": "2026-12-30"
   }
 }

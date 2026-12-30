@@ -1916,7 +1916,7 @@
   {
     "inci": "ALUMINUM CHLOROHYDRATE",
     "namePl": "Chlorohydrat glinu",
-    "descriptionPl": "Ogranicza pocenie.",
+    "descriptionPl": "Sól glinu, ogranicza pocenie. Związku z rakiem piersi ani chorobą Alzheimera nie udowodniono.",
     "functions": [
       "antiperspirant"
     ],
@@ -1925,17 +1925,176 @@
         "type": "restricted",
         "severity": 0.5,
         "evidence": "strong",
-        "textPl": "SCCS: bezpieczny do ustalonych stężeń; przy największym łącznym narażeniu na glin (także z żywności) limit bezpieczeństwa może być przekroczony.",
+        "textPl": "SCCS: związki glinu są bezpieczne do ustalonych stężeń; przy największym łącznym narażeniu (także z żywności) limit bezpieczeństwa może być przekroczony. Unijny limit w dezodorantach i antyperspirantach: 7,73% glinu (w aerozolu 3,24%).",
         "sources": [
-          "sccs1662"
+          "sccs1662",
+          "eu2026909"
         ]
       }
     ],
     "sources": [
-      "sccs1662"
+      "sccs1662",
+      "eu2026909"
     ],
     "synonyms": [
       "Aluminium Chlorohydrate"
+    ]
+  },
+  {
+    "inci": "ALUMINUM SESQUICHLOROHYDRATE",
+    "synonyms": [
+      "Aluminium Sesquichlorohydrate"
+    ],
+    "namePl": "Seskwichlorohydrat glinu",
+    "limited": true,
+    "descriptionPl": "Sól glinu, ogranicza pocenie.",
+    "functions": [
+      "antiperspirant"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "SCCS: związki glinu są bezpieczne do ustalonych stężeń; przy największym łącznym narażeniu (także z żywności) limit bezpieczeństwa może być przekroczony. Unijny limit w dezodorantach i antyperspirantach: 7,73% glinu (w aerozolu 3,24%).",
+        "sources": [
+          "sccs1662",
+          "eu2026909"
+        ]
+      }
+    ],
+    "sources": [
+      "sccs1662",
+      "eu2026909"
+    ]
+  },
+  {
+    "inci": "ALUMINUM CHLORIDE",
+    "synonyms": [
+      "Aluminium Chloride"
+    ],
+    "namePl": "Chlorek glinu",
+    "limited": true,
+    "descriptionPl": "Silna sól glinu, stosowana także przy nadmiernej potliwości. W małych badaniach z wysokim stężeniem bywała drażniąca.",
+    "functions": [
+      "antiperspirant"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "SCCS: związki glinu są bezpieczne do ustalonych stężeń; przy największym łącznym narażeniu (także z żywności) limit bezpieczeństwa może być przekroczony. Unijny limit w dezodorantach i antyperspirantach: 7,73% glinu (w aerozolu 3,24%).",
+        "sources": [
+          "sccs1662",
+          "eu2026909",
+          "pmid19953218",
+          "pmid2449022"
+        ]
+      }
+    ],
+    "sources": [
+      "sccs1662",
+      "eu2026909",
+      "pmid19953218",
+      "pmid2449022"
+    ]
+  },
+  {
+    "inci": "POTASSIUM ALUM",
+    "synonyms": [
+      "Alum",
+      "Potassium Aluminum Sulfate",
+      "Potassium Aluminium Sulfate",
+      "Ammonium Alum"
+    ],
+    "namePl": "Ałun",
+    "limited": true,
+    "descriptionPl": "Sól glinu z dezodorantów „w krysztale”: to także produkt z glinem.",
+    "functions": [
+      "antiperspirant"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "SCCS: związki glinu są bezpieczne do ustalonych stężeń; przy największym łącznym narażeniu (także z żywności) limit bezpieczeństwa może być przekroczony. Unijny limit w dezodorantach i antyperspirantach: 7,73% glinu (w aerozolu 3,24%).",
+        "sources": [
+          "sccs1662",
+          "eu2026909"
+        ]
+      }
+    ],
+    "sources": [
+      "sccs1662",
+      "eu2026909"
+    ]
+  },
+  {
+    "inci": "ALUMINUM ZIRCONIUM TETRACHLOROHYDREX GLY",
+    "synonyms": [
+      "Aluminium Zirconium Tetrachlorohydrex Gly",
+      "Aluminum Zirconium Trichlorohydrex Gly",
+      "Aluminum Zirconium Pentachlorohydrex Gly",
+      "Aluminum Zirconium Octachlorohydrex Gly"
+    ],
+    "namePl": "Kompleks glinowo-cyrkonowy z glicyną",
+    "limited": true,
+    "descriptionPl": "Sól glinu i cyrkonu, ogranicza pocenie. Opisano rzadkie przypadki ziarniniaków pod pachami.",
+    "functions": [
+      "antiperspirant"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "W UE tylko w antyperspirantach, nie w aerozolu, do 20%; nie nakładać na podrażnioną lub uszkodzoną skórę. Zawiera glin.",
+        "sources": [
+          "eu1223",
+          "sccs1662",
+          "pmid38923071"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "sccs1662",
+      "pmid38923071"
+    ]
+  },
+  {
+    "inci": "ALUMINUM ZIRCONIUM PENTACHLOROHYDRATE",
+    "synonyms": [
+      "Aluminium Zirconium Pentachlorohydrate",
+      "Aluminum Zirconium Tetrachlorohydrate",
+      "Aluminum Zirconium Trichlorohydrate",
+      "Aluminum Zirconium Octachlorohydrate"
+    ],
+    "namePl": "Kompleks glinowo-cyrkonowy",
+    "limited": true,
+    "descriptionPl": "Sól glinu i cyrkonu, ogranicza pocenie. Opisano rzadkie przypadki ziarniniaków pod pachami.",
+    "functions": [
+      "antiperspirant"
+    ],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "W UE tylko w antyperspirantach, nie w aerozolu, do 20%; nie nakładać na podrażnioną lub uszkodzoną skórę. Zawiera glin.",
+        "sources": [
+          "eu1223",
+          "sccs1662",
+          "pmid38923071"
+        ]
+      }
+    ],
+    "sources": [
+      "eu1223",
+      "sccs1662",
+      "pmid38923071"
     ]
   },
   {
