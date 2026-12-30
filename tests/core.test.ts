@@ -91,15 +91,17 @@ describe('ocena', () => {
     expect(onSkin.items[1]!.penalty).toBeLessThan(rate(list, 'rinse-off').items[1]!.penalty);
     expect(onSkin.verdict).toBe('very-good');
   });
-  it('zapach nie jest „koniecznym złem”', () => {
-    expect(run('Aqua, Glycerin, Parfum').items[2]!.rating).toBe('caution');
+  it('zapach nie obniża wyniku, ale składnik nie jest po prostu „dobry”', () => {
+    const r = run('Aqua, Glycerin, Parfum, Limonene, Linalool');
+    expect(r.score).toBe(100);
+    expect(r.items.slice(2).map((i) => i.rating)).toEqual(['tradeoff', 'tradeoff', 'tradeoff']);
   });
   it('profil obniża ocenę i wskazuje powód', () => {
-    const list = 'Aqua, Glycerin, Parfum';
+    const list = 'Aqua, Glycerin, Urea';
     const general = run(list);
-    const allergic = run(list, ['fragrance-allergy']);
-    expect(allergic.score!).toBeLessThan(general.score!);
-    expect(allergic.items[2]!.profileHits).toEqual(['fragrance-allergy']);
+    const sensitive = run(list, ['sensitive']);
+    expect(sensitive.score!).toBeLessThan(general.score!);
+    expect(sensitive.items[2]!.profileHits).toEqual(['sensitive']);
   });
   it('wazelina, parafina i olej mineralny obniżają wynik, ale nie ocenę składnika', () => {
     const r = run('Aqua, Petrolatum, Paraffin, Paraffinum Liquidum');

@@ -88,6 +88,7 @@ export function ResultView({ result, exposure, detected, partial }: Props) {
   if (!items.length) return <p>Nie znaleziono żadnych składników w tekście.</p>;
   const known = items.filter((i) => i.match.ingredient).length;
   const marked = items.filter((i) => i.match.ingredient && UNWANTED.has(i.match.ingredient.inci));
+  const scented = items.filter((i) => i.concerns.some((c) => c.type === 'fragrance-allergen'));
   return (
     <section aria-live="polite">
       {verdict ? (
@@ -102,6 +103,12 @@ export function ResultView({ result, exposure, detected, partial }: Props) {
         </div>
       )}
       {marked.length > 0 && <p class="marked-summary">Zawiera: {marked.map((i) => i.match.raw).join(', ')}</p>}
+      {scented.length > 0 && (
+        <p class="scent-summary">
+          Substancje zapachowe: {scented.map((i) => i.match.raw).join(', ')}. Nie obniżają oceny, ale część osób na nie
+          reaguje – to zależy od osoby.
+        </p>
+      )}
       {partial && (
         <p class="note">
           <strong>Ocena niepełna:</strong> dla tego rodzaju produktu aplikacja nie ma jeszcze dobrych kryteriów.

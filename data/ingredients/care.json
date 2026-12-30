@@ -272,7 +272,9 @@
     "inci": "BUTYROSPERMUM PARKII BUTTER",
     "synonyms": [
       "Shea Butter",
-      "Butyrospermum Parkii"
+      "Butyrospermum Parkii",
+      "Butyrospermum Parki Butter",
+      "Butyrospermum Parki (Shea) Butter"
     ],
     "namePl": "Masło shea",
     "descriptionPl": "Natłuszcza i zmiękcza.",
@@ -475,7 +477,10 @@
     "inci": "HELIANTHUS ANNUUS SEED OIL",
     "synonyms": [
       "Helianthus Annuus (Sunflower) Seed Oil",
-      "Sunflower Seed Oil"
+      "Sunflower Seed Oil",
+      "Helianthus Annuus Hybrid Oil",
+      "Helianthus Annuus (Sunflower) Hybrid Oil",
+      "Helianthus Annus Seed Oil"
     ],
     "namePl": "Olej słonecznikowy",
     "descriptionPl": "Olej roślinny natłuszczający. Uznany za bezpieczny w stosowanych stężeniach.",
@@ -970,15 +975,15 @@
   {
     "inci": "PEG-40 HYDROGENATED CASTOR OIL",
     "namePl": "Uwodorniony olej rycynowy PEG-40",
-    "descriptionPl": "Solubilizator, rozpuszcza zapachy w wodzie. Uznany przez panel CIR za bezpieczny, gdy produkt nie drażni.",
+    "descriptionPl": "Emulgator z oleju rycynowego. Panel CIR: bezpieczny, gdy produkt nie drażni.",
     "functions": [
       "emulsifier"
     ],
     "concerns": [],
     "sources": [
+      "pmid25163475",
       "cirqrt2025"
-    ],
-    "limited": true
+    ]
   },
   {
     "inci": "SORBITAN STEARATE",
@@ -1050,7 +1055,8 @@
   {
     "inci": "ARGANIA SPINOSA KERNEL OIL",
     "synonyms": [
-      "Argan Oil"
+      "Argan Oil",
+      "Argania Spinosa Oil"
     ],
     "namePl": "Olej arganowy",
     "descriptionPl": "Olej roślinny natłuszczający. Uznany przez panel CIR za bezpieczny w stosowanych stężeniach.",
@@ -1059,9 +1065,9 @@
     ],
     "concerns": [],
     "sources": [
+      "pmid29243540",
       "cirqrt2025"
-    ],
-    "limited": true
+    ]
   },
   {
     "inci": "LECITHIN",
@@ -2401,30 +2407,16 @@
   {
     "inci": "OLEA EUROPAEA FRUIT OIL",
     "synonyms": [
-      "Olive Oil"
+      "Olive Oil",
+      "Olea Europaea Oil",
+      "Olea Europaea (Olive) Fruit Oil"
     ],
     "namePl": "Oliwa z oliwek",
-    "descriptionPl": "Roślinny olej natłuszczający. Panel CIR uznał za bezpieczny.",
+    "descriptionPl": "Roślinny olej natłuszczający. Panel CIR uznał za bezpieczny. W jednym małym badaniu kilkutygodniowe smarowanie czystą oliwą osłabiało barierę skóry.",
     "functions": [
       "emollient"
     ],
-    "concerns": [
-      {
-        "type": "irritation",
-        "severity": 0.5,
-        "evidence": "weak",
-        "textPl": "W małym badaniu kilkutygodniowe smarowanie oliwą osłabiało barierę skóry i dawało lekki rumień.",
-        "sources": [
-          "pmid22995032",
-          "pmid9034680"
-        ],
-        "profiles": [
-          "sensitive",
-          "eczema"
-        ],
-        "leaveOnOnly": true
-      }
-    ],
+    "concerns": [],
     "sources": [
       "pmid29243540",
       "cirqrt2025",
@@ -2486,25 +2478,11 @@
       "Castor Oil"
     ],
     "namePl": "Olej rycynowy",
-    "descriptionPl": "Gęsty olej, częsty w pomadkach. Panel CIR uznał za bezpieczny.",
+    "descriptionPl": "Gęsty olej, częsty w pomadkach. Panel CIR uznał za bezpieczny. Uczula rzadko, częściej osoby z chorobami skóry.",
     "functions": [
       "emollient"
     ],
-    "concerns": [
-      {
-        "type": "sensitisation",
-        "severity": 0.5,
-        "evidence": "weak",
-        "textPl": "Uczula rzadko; częściej u osób z chorobami skóry.",
-        "sources": [
-          "pmid18080873"
-        ],
-        "profiles": [
-          "sensitive",
-          "eczema"
-        ]
-      }
-    ],
+    "concerns": [],
     "sources": [
       "pmid40932363",
       "pmid18080873"
@@ -3412,13 +3390,24 @@
     "inci": "TETRASODIUM ETIDRONATE",
     "limited": true,
     "namePl": "Etydronian tetrasodowy",
-    "descriptionPl": "Panel CIR uznał za bezpieczny. UE ogranicza kwas etydronowy i jego sole w produktach do włosów (1,5%) i mydłach (0,2%).",
+    "descriptionPl": "Wiąże metale. Panel CIR uznał za bezpieczny.",
     "functions": [
       "chelator"
     ],
-    "concerns": [],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limitowany w UE: w produktach do włosów do 1,5%, w mydłach do 0,2% (jako kwas etydronowy).",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
     "sources": [
-      "cirqrt2025"
+      "cirqrt2025",
+      "eu1223"
     ]
   },
   {
@@ -4240,13 +4229,24 @@
     "inci": "ETIDRONIC ACID",
     "limited": true,
     "namePl": "Kwas etydronowy",
-    "descriptionPl": "Panel CIR uznał za bezpieczny. UE ogranicza go w produktach do włosów (1,5%) i mydłach (0,2%).",
+    "descriptionPl": "Wiąże metale. Panel CIR uznał za bezpieczny.",
     "functions": [
       "chelator"
     ],
-    "concerns": [],
+    "concerns": [
+      {
+        "type": "restricted",
+        "severity": 0.5,
+        "evidence": "strong",
+        "textPl": "Limitowany w UE: w produktach do włosów do 1,5%, w mydłach do 0,2% (jako kwas etydronowy).",
+        "sources": [
+          "eu1223"
+        ]
+      }
+    ],
     "sources": [
-      "cirqrt2025"
+      "cirqrt2025",
+      "eu1223"
     ]
   },
   {
@@ -4518,6 +4518,1077 @@
     ],
     "sources": [
       "eu1223"
+    ]
+  },
+  {
+    "inci": "ROSA CANINA FRUIT OIL",
+    "synonyms": [
+      "Rosehip Oil",
+      "Rosa Canina (Rosehip) Fruit Oil"
+    ],
+    "namePl": "Olej z owoców dzikiej róży",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SESAMUM INDICUM SEED OIL",
+    "synonyms": [
+      "Sesamum Indicum (Sesame) Seed Oil",
+      "Sesame Oil",
+      "Sesame Seed Oil"
+    ],
+    "namePl": "Olej sezamowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CARTHAMUS TINCTORIUS SEED OIL",
+    "synonyms": [
+      "Carthamus Tinctorius (Safflower) Seed Oil",
+      "Safflower Oil",
+      "Safflower Seed Oil"
+    ],
+    "namePl": "Olej krokoszowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CANOLA OIL",
+    "namePl": "Olej canola (rzepakowy)",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BRASSICA CAMPESTRIS SEED OIL",
+    "synonyms": [
+      "Brassica Campestris (Rapeseed) Seed Oil",
+      "Rapeseed Oil"
+    ],
+    "namePl": "Olej rzepakowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LINUM USITATISSIMUM SEED OIL",
+    "synonyms": [
+      "Linum Usitatissimum (Linseed) Seed Oil",
+      "Linseed Oil",
+      "Flaxseed Oil"
+    ],
+    "namePl": "Olej lniany",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "OENOTHERA BIENNIS OIL",
+    "synonyms": [
+      "Oenothera Biennis (Evening Primrose) Oil",
+      "Oenothera Biennis Seed Oil",
+      "Evening Primrose Oil"
+    ],
+    "namePl": "Olej z wiesiołka",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BORAGO OFFICINALIS SEED OIL",
+    "synonyms": [
+      "Borago Officinalis (Borage) Seed Oil",
+      "Borage Seed Oil"
+    ],
+    "namePl": "Olej z ogórecznika",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MANGIFERA INDICA SEED BUTTER",
+    "synonyms": [
+      "Mangifera Indica (Mango) Seed Butter",
+      "Mango Butter"
+    ],
+    "namePl": "Masło mango",
+    "descriptionPl": "Roślinne masło natłuszczające. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MANGIFERA INDICA SEED OIL",
+    "synonyms": [
+      "Mangifera Indica (Mango) Seed Oil"
+    ],
+    "namePl": "Olej mango",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ASTROCARYUM MURUMURU SEED BUTTER",
+    "synonyms": [
+      "Murumuru Seed Butter"
+    ],
+    "namePl": "Masło murumuru",
+    "descriptionPl": "Roślinne masło natłuszczające. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ORBIGNYA OLEIFERA SEED OIL",
+    "synonyms": [
+      "Orbignya Oleifera (Babassu) Seed Oil",
+      "Babassu Oil"
+    ],
+    "namePl": "Olej babassu",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LIMNANTHES ALBA SEED OIL",
+    "synonyms": [
+      "Limnanthes Alba (Meadowfoam) Seed Oil",
+      "Meadowfoam Seed Oil"
+    ],
+    "namePl": "Olej z meadowfoam (limnantes)",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "AVENA SATIVA KERNEL OIL",
+    "synonyms": [
+      "Avena Sativa (Oat) Kernel Oil"
+    ],
+    "namePl": "Olej owsiany",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ZEA MAYS OIL",
+    "synonyms": [
+      "Zea Mays (Corn) Oil",
+      "Corn Oil"
+    ],
+    "namePl": "Olej kukurydziany",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ZEA MAYS GERM OIL",
+    "synonyms": [
+      "Zea Mays (Corn) Germ Oil",
+      "Corn Germ Oil"
+    ],
+    "namePl": "Olej z zarodków kukurydzy",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MACADAMIA INTEGRIFOLIA SEED OIL",
+    "synonyms": [
+      "Macadamia Integrifolia Oil"
+    ],
+    "namePl": "Olej makadamia",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CAMELLIA OLEIFERA SEED OIL",
+    "namePl": "Olej z kamelii oleistej",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CAMELLIA JAPONICA SEED OIL",
+    "namePl": "Olej z kamelii japońskiej",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SCLEROCARYA BIRREA SEED OIL",
+    "synonyms": [
+      "Marula Oil"
+    ],
+    "namePl": "Olej marula",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MORINGA OLEIFERA SEED OIL",
+    "synonyms": [
+      "Moringa Oil"
+    ],
+    "namePl": "Olej moringa",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ADANSONIA DIGITATA SEED OIL",
+    "synonyms": [
+      "Baobab Seed Oil"
+    ],
+    "namePl": "Olej z baobabu",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PUNICA GRANATUM SEED OIL",
+    "synonyms": [
+      "Pomegranate Seed Oil"
+    ],
+    "namePl": "Olej z pestek granatu",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "RUBUS IDAEUS SEED OIL",
+    "synonyms": [
+      "Rubus Idaeus (Raspberry) Seed Oil",
+      "Raspberry Seed Oil"
+    ],
+    "namePl": "Olej z pestek malin",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "GOSSYPIUM HERBACEUM SEED OIL",
+    "synonyms": [
+      "Gossypium Herbaceum (Cotton) Seed Oil",
+      "Cottonseed Oil"
+    ],
+    "namePl": "Olej bawełniany",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HIPPOPHAE RHAMNOIDES OIL",
+    "synonyms": [
+      "Hippophae Rhamnoides Fruit Oil",
+      "Sea Buckthorn Oil"
+    ],
+    "namePl": "Olej z rokitnika",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CORYLUS AVELLANA SEED OIL",
+    "synonyms": [
+      "Corylus Avellana (Hazel) Seed Oil",
+      "Hazelnut Oil"
+    ],
+    "namePl": "Olej z orzecha laskowego",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ELAEIS GUINEENSIS OIL",
+    "synonyms": [
+      "Elaeis Guineensis (Palm) Oil",
+      "Palm Oil"
+    ],
+    "namePl": "Olej palmowy",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "THEOBROMA GRANDIFLORUM SEED BUTTER",
+    "synonyms": [
+      "Cupuacu Butter"
+    ],
+    "namePl": "Masło cupuaçu",
+    "descriptionPl": "Roślinne masło natłuszczające. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PASSIFLORA EDULIS SEED OIL",
+    "synonyms": [
+      "Passion Fruit Seed Oil"
+    ],
+    "namePl": "Olej z marakui",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CUCURBITA PEPO SEED OIL",
+    "synonyms": [
+      "Pumpkin Seed Oil"
+    ],
+    "namePl": "Olej z pestek dyni",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "JUGLANS REGIA SEED OIL",
+    "synonyms": [
+      "Walnut Seed Oil"
+    ],
+    "namePl": "Olej z orzecha włoskiego",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "VEGETABLE OIL",
+    "synonyms": [
+      "Olus Oil"
+    ],
+    "namePl": "Olej roślinny",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED RAPESEED OIL",
+    "namePl": "Uwodorniony olej rzepakowy",
+    "descriptionPl": "Utwardzony olej roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED SOYBEAN OIL",
+    "namePl": "Uwodorniony olej sojowy",
+    "descriptionPl": "Utwardzony olej roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED COCONUT OIL",
+    "namePl": "Uwodorniony olej kokosowy",
+    "descriptionPl": "Utwardzony olej roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED PALM OIL",
+    "namePl": "Uwodorniony olej palmowy",
+    "descriptionPl": "Utwardzony olej roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED OLIVE OIL UNSAPONIFIABLES",
+    "namePl": "Uwodornione niezmydlające się składniki oliwy",
+    "descriptionPl": "Frakcja oliwy, natłuszcza. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ORYZA SATIVA BRAN OIL",
+    "synonyms": [
+      "Oryza Sativa (Rice) Bran Oil",
+      "Rice Bran Oil"
+    ],
+    "namePl": "Olej z otrębów ryżowych",
+    "descriptionPl": "Olej roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid17090480",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROGENATED JOJOBA OIL",
+    "limited": true,
+    "namePl": "Uwodorniony olej jojoba",
+    "descriptionPl": "Utwardzony wosk roślinny. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ASPARTIC ACID",
+    "namePl": "Kwas asparaginowy",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LEUCINE",
+    "namePl": "Leucyna",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ALANINE",
+    "namePl": "Alanina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "LYSINE",
+    "namePl": "Lizyna",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "TYROSINE",
+    "namePl": "Tyrozyna",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PHENYLALANINE",
+    "namePl": "Fenyloalanina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "THREONINE",
+    "namePl": "Treonina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PROLINE",
+    "namePl": "Prolina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "VALINE",
+    "namePl": "Walina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ISOLEUCINE",
+    "namePl": "Izoleucyna",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "METHIONINE",
+    "namePl": "Metionina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "CYSTEINE",
+    "namePl": "Cysteina",
+    "descriptionPl": "Aminokwas. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid24335967",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED LUPINE PROTEIN",
+    "namePl": "Hydrolizowane białko łubinu",
+    "descriptionPl": "Białko kondycjonujące włosy i skórę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid35604030",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED BARLEY PROTEIN",
+    "namePl": "Hydrolizowane białko jęczmienia",
+    "descriptionPl": "Białko kondycjonujące włosy i skórę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid35604030",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED SWEET ALMOND PROTEIN",
+    "namePl": "Hydrolizowane białko migdałów",
+    "descriptionPl": "Białko kondycjonujące włosy i skórę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid35604030",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED EXTENSIN",
+    "namePl": "Hydrolizowana ekstensyna (białko roślinne)",
+    "descriptionPl": "Białko kondycjonujące włosy i skórę. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid35604030",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "HYDROLYZED RICE PROTEIN",
+    "namePl": "Hydrolizowane białko ryżu",
+    "descriptionPl": "Białko kondycjonujące. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid17090480",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "TRITICUM VULGARE PROTEIN",
+    "limited": true,
+    "synonyms": [
+      "Triticum Vulgare (Wheat) Protein",
+      "Wheat Protein"
+    ],
+    "namePl": "Białko pszenicy",
+    "descriptionPl": "Białko kondycjonujące. Panel CIR (2025) uznał dane za niewystarczające, by ocenić bezpieczeństwo. Uwaga przy alergii na pszenicę: niektóre hydrolizaty pszenicy wiązano z nabytą alergią.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "COPPER TRIPEPTIDE-1",
+    "limited": true,
+    "namePl": "Tripeptyd miedziowy-1",
+    "descriptionPl": "Peptyd. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "TRIPEPTIDE-1",
+    "limited": true,
+    "namePl": "Tripeptyd-1",
+    "descriptionPl": "Peptyd. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PALMITOYL PENTAPEPTIDE-4",
+    "limited": true,
+    "namePl": "Palmitoilowy pentapeptyd-4",
+    "descriptionPl": "Peptyd. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "ACETYL HEXAPEPTIDE-8",
+    "limited": true,
+    "synonyms": [
+      "Acetyl Hexapeptide-8 Amide"
+    ],
+    "namePl": "Acetylowy heksapeptyd-8 (argirelina)",
+    "descriptionPl": "Peptyd. Panel CIR (dla formy „amide”): bezpieczny do stężenia 0,005%; powyżej brakuje danych. Z etykiety stężenia nie widać.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "SACCHAROMYCES CEREVISIAE EXTRACT",
+    "limited": true,
+    "namePl": "Ekstrakt z drożdży",
+    "descriptionPl": "Składnik z drożdży piekarskich. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "STEARTRIMONIUM CHLORIDE",
+    "namePl": "Chlorek steartrimonium",
+    "descriptionPl": "Kationowy składnik odżywek. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid23283705",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "BRASSICAMIDOPROPYL DIMETHYLAMINE",
+    "namePl": "Brassicamidopropylodimetyloamina",
+    "descriptionPl": "Składnik odżywek z oleju roślinnego. Panel CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "conditioning",
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31170841",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "POLYGLYCERYL-10 LAURATE",
+    "namePl": "Laurynian poliglicerylu-10",
+    "descriptionPl": "Emulgator. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid37279183",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MENTHA PIPERITA LEAF EXTRACT",
+    "synonyms": [
+      "Mentha Piperita (Peppermint) Leaf Extract"
+    ],
+    "namePl": "Ekstrakt z liści mięty pieprzowej",
+    "descriptionPl": "Ekstrakt roślinny. Panel CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid37800357",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "MELALEUCA ALTERNIFOLIA EXTRACT",
+    "namePl": "Ekstrakt z drzewa herbacianego",
+    "descriptionPl": "Ekstrakt roślinny. Panel CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "active"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid42389853",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "AVENA SATIVA PROTEIN EXTRACT",
+    "synonyms": [
+      "Avena Sativa (Oat) Protein Extract"
+    ],
+    "namePl": "Ekstrakt białkowy z owsa",
+    "descriptionPl": "Składnik pochodzący z owsa. Panel CIR: bezpieczny, gdy produkt nie uczula.",
+    "functions": [
+      "conditioning"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid31840550",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-60 HYDROGENATED CASTOR OIL",
+    "namePl": "PEG-60 z uwodornionego oleju rycynowego",
+    "descriptionPl": "Emulgator z oleju rycynowego. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier",
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid25163475",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "PEG-40 CASTOR OIL",
+    "namePl": "PEG-40 z oleju rycynowego",
+    "descriptionPl": "Emulgator z oleju rycynowego. Panel CIR: bezpieczny, gdy produkt nie drażni.",
+    "functions": [
+      "emulsifier",
+      "surfactant"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid25163475",
+      "cirqrt2025"
+    ]
+  },
+  {
+    "inci": "TRITICUM VULGARE GERM OIL",
+    "synonyms": [
+      "Triticum Vulgare (Wheat) Germ Oil",
+      "Wheat Germ Oil"
+    ],
+    "namePl": "Olej z zarodków pszenicy",
+    "descriptionPl": "Olej roślinny natłuszczający. Panel CIR uznał za bezpieczny.",
+    "functions": [
+      "emollient"
+    ],
+    "concerns": [],
+    "sources": [
+      "pmid29243540",
+      "cirqrt2025"
     ]
   }
 ]

@@ -2,7 +2,7 @@ export type Exposure = 'rinse-off' | 'leave-on';
 export type Evidence = 'strong' | 'moderate' | 'weak';
 export type ConcernType = 'irritation' | 'sensitisation' | 'fragrance-allergen' | 'restricted' | 'banned';
 export type Profile =
-  | 'sensitive' | 'fragrance-allergy' | 'eczema' | 'dandruff'
+  | 'sensitive' | 'eczema' | 'dandruff'
   | 'coloured-hair' | 'curly-hair' | 'pregnancy';
 
 export interface Concern {

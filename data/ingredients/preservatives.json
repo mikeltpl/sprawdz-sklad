@@ -70,9 +70,6 @@
         "textPl": "Na unijnej liście alergenów zapachowych wymagających oznaczenia.",
         "sources": [
           "eu1223"
-        ],
-        "profiles": [
-          "fragrance-allergy"
         ]
       }
     ],

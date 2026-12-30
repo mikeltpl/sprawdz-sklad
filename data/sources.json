@@ -1228,5 +1228,23 @@
     "year": 2023,
     "url": "https://pubmed.ncbi.nlm.nih.gov/37776193/",
     "checked": "2026-12-30"
+  },
+  "pmid37800357": {
+    "title": "CIR: Mentha piperita (peppermint)-derived ingredients (abstract)",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37800357/",
+    "checked": "2026-12-30"
+  },
+  "pmid25163475": {
+    "title": "CIR: PEGylated oils (abstract)",
+    "year": 2014,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25163475/",
+    "checked": "2026-12-30"
+  },
+  "pmid17090480": {
+    "title": "CIR: rice-derived ingredients (abstract)",
+    "year": 2006,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17090480/",
+    "checked": "2026-12-30"
   }
 }

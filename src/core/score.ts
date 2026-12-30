@@ -40,7 +40,7 @@ const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
 const RINSE_OFF: Record<Concern['type'], number> = {
   irritation: 0.6,
   sensitisation: 0.7,
-  'fragrance-allergen': 0.6,
+  'fragrance-allergen': 0,
   restricted: 0.7,
   banned: 1,
 };
@@ -49,22 +49,22 @@ export const MIN_COVERAGE = 0.7;
 export const UNWANTED: ReadonlySet<string> = new Set(['PETROLATUM', 'PARAFFIN', 'PARAFFINUM LIQUIDUM']);
 const UNWANTED_PENALTY = 5;
 const POINT = 12;
-const ALLERGEN_CAP = 15;
 
 export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = []): Result {
   let lowDoseSeen = false;
-  let allergenPenalty = 0;
 
   const items = matches.map((match): RatedIngredient => {
     const ing = match.ingredient;
     if (!ing) return { match, rating: 'unknown', concerns: [], profileHits: [], penalty: 0 };
     if (ing.lowDose) lowDoseSeen = true;
     const concerns = ing.concerns.filter((c) => !(c.leaveOnOnly && exposure === 'rinse-off'));
+    // zapach nie obniża wyniku (reakcja zależy od osoby), daje tylko uwagę i ocenę „W porządku”
+    const fragrance = concerns.some((c) => c.type === 'fragrance-allergen');
     const profileHits = new Set<Profile>();
     let points = 0;
     let basePoints = 0;
-    let allergenOnly = concerns.length > 0;
     for (const c of concerns) {
+      if (c.type === 'fragrance-allergen') continue;
       let p = c.severity * EVIDENCE[c.evidence] * (exposure === 'rinse-off' ? RINSE_OFF[c.type] : 1);
       basePoints += p;
       const hits = (c.profiles ?? []).filter((x) => profile.includes(x));
@@ -72,7 +72,6 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
         p *= 2;
         hits.forEach((h) => profileHits.add(h));
       }
-      if (c.type !== 'fragrance-allergen') allergenOnly = false;
       points += p;
     }
 
@@ -86,15 +85,12 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
     else if (goodDetergent) rating = profileHits.size ? 'tradeoff' : 'ok';
     else if (detergent) rating = basePoints <= DETERGENT_FINE && !profileHits.size ? 'tradeoff' : 'caution';
     else if (points > 0) rating = role ? 'tradeoff' : points >= 0.4 ? 'caution' : 'tradeoff';
+    else if (fragrance) rating = 'tradeoff';
 
     const excess = role && rating !== 'avoid' ? Math.max(0, points - (BASELINE[role] ?? 0)) : points;
     // kolejność na liście mówi o ilości tylko powyżej ok. 1%
     let penalty = excess * POINT * (lowDoseSeen && !ing.lowDose ? 0.7 : 1);
     if (goodDetergent && !profileHits.size) penalty = 0;
-    if (allergenOnly) {
-      penalty = Math.min(penalty, ALLERGEN_CAP - allergenPenalty);
-      allergenPenalty += penalty;
-    }
     if (UNWANTED.has(ing.inci)) penalty += UNWANTED_PENALTY;
     return { match, rating, concerns, profileHits: [...profileHits], penalty };
   });
