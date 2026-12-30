@@ -32,10 +32,11 @@ const BASELINE: Record<string, number> = { surfactant: 0.5, preservative: 0.5, '
 
 /**
  * Detergent w produkcie spłukiwanym porównujemy z innymi detergentami, nie z zerem: każdy skuteczny trochę drażni.
- * Łagodne (także Coco-Sulfate) są „Dobre”, poziom SLES to „W porządku”, powyżej (SLS) – „Ostrożnie”.
+ * Łagodne (także Coco-Sulfate) są „Dobre”, SLES i SLS – „Ostrożnie”, z tą samą karą.
  */
 const DETERGENT_GOOD = 0.5;
-const DETERGENT_FINE = 0.65;
+/** Mocne detergenty (SLES, SLS) traktujemy tak samo – decyzja użytkownika: żel z którymkolwiek wychodzi ok. 65. Przy wrażliwej skórze kosztują więcej. */
+const DETERGENT_COST = { general: 35, sensitive: 45 };
 const EVIDENCE = { strong: 1, moderate: 0.7, weak: 0.35 };
 const RINSE_OFF: Record<Concern['type'], number> = {
   irritation: 0.6,
@@ -52,6 +53,7 @@ const POINT = 12;
 
 export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = []): Result {
   let lowDoseSeen = false;
+  let detergentCharged = 0;
 
   const items = matches.map((match): RatedIngredient => {
     const ing = match.ingredient;
@@ -83,14 +85,21 @@ export function rate(matches: Match[], exposure: Exposure, profile: Profile[] = 
     if (banned || points >= 2) rating = 'avoid';
     // przy wrażliwej skórze lub egzemie (profil) dobry detergent spada o stopień
     else if (goodDetergent) rating = profileHits.size ? 'tradeoff' : 'ok';
-    else if (detergent) rating = basePoints <= DETERGENT_FINE && !profileHits.size ? 'tradeoff' : 'caution';
+    else if (detergent) rating = 'caution';
     else if (points > 0) rating = role ? 'tradeoff' : points >= 0.4 ? 'caution' : 'tradeoff';
     else if (fragrance) rating = 'tradeoff';
 
     const excess = role && rating !== 'avoid' ? Math.max(0, points - (BASELINE[role] ?? 0)) : points;
     // kolejność na liście mówi o ilości tylko powyżej ok. 1%
-    let penalty = excess * POINT * (lowDoseSeen && !ing.lowDose ? 0.7 : 1);
+    const position = lowDoseSeen && !ing.lowDose ? 0.7 : 1;
+    let penalty = excess * POINT * position;
     if (goodDetergent && !profileHits.size) penalty = 0;
+    if (detergent && !goodDetergent && !banned) {
+      // liczy się najmocniejszy detergent, kilka się nie sumuje
+      const cost = (profileHits.size ? DETERGENT_COST.sensitive : DETERGENT_COST.general) * position;
+      penalty = Math.max(0, cost - detergentCharged);
+      detergentCharged = Math.max(detergentCharged, cost);
+    }
     if (UNWANTED.has(ing.inci)) penalty += UNWANTED_PENALTY;
     return { match, rating, concerns, profileHits: [...profileHits], penalty };
   });

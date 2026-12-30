@@ -71,16 +71,22 @@ describe('ocena', () => {
       expect(run(harsh[kind]).score).toBeLessThan(70);
     });
   }
-  it('SLS w szamponie to „ostrożnie”, ale nie dyskwalifikacja', () => {
+  it('SLS w szamponie to „ostrożnie” i przeciętna ocena', () => {
     const r = run('Aqua, Sodium Lauryl Sulfate, Glycerin');
     expect(r.items[1]!.rating).toBe('caution');
-    expect(r.verdict).toBe('very-good');
+    expect(r.score).toBe(65);
+    expect(r.verdict).toBe('average');
   });
-  it('w produkcie spłukiwanym Coco-Sulfate jest dobry, SLES w porządku; wrażliwa skóra obniża o stopień', () => {
+  it('SLES kosztuje tyle co SLS, a kilka mocnych detergentów się nie sumuje', () => {
+    expect(run('Aqua, Sodium Laureth Sulfate, Glycerin').score).toBe(65);
+    expect(run('Aqua, Sodium Laureth Sulfate, Ammonium Laureth Sulfate, Glycerin').score).toBe(65);
+    expect(run('Aqua, Sodium Laureth Sulfate, Sodium Lauryl Sulfate, Glycerin').score).toBe(65);
+  });
+  it('w produkcie spłukiwanym Coco-Sulfate jest dobry, SLES to „ostrożnie”', () => {
     const item = (name: string, profile: Profile[] = []) => run(`Aqua, ${name}, Glycerin`, profile).items[1]!;
     expect(item('Sodium Coco-Sulfate')).toMatchObject({ rating: 'ok', penalty: 0 });
     expect(item('Sodium Coco-Sulfate', ['sensitive']).rating).toBe('tradeoff');
-    expect(item('Sodium Laureth Sulfate').rating).toBe('tradeoff');
+    expect(item('Sodium Laureth Sulfate').rating).toBe('caution');
     expect(item('Sodium Laureth Sulfate').penalty).toBeGreaterThan(0);
     expect(item('Sodium Laureth Sulfate', ['sensitive']).rating).toBe('caution');
   });
